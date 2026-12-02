@@ -116,7 +116,9 @@ make skill-check
 
 The Codex and Claude installers update only the Daiku skill, refuse to replace an unrelated skill, and perform atomic updates. Preserve those invariants when changing `scripts/skill/`.
 
-The Model Context Protocol (MCP) server derives one typed tool per runnable leaf command from the Cobra tree. Positional values use the `arguments` array. Flags become typed properties with underscores instead of hyphens. Required Cobra flags remain required in the tool schema.
+The local Model Context Protocol (MCP) server in this repository (`daiku mcp`) requires Premium access. The separate hosted server at `https://mcp.daiku.app/mcp` supports Pro and Premium; see [connection setup](README.md#connect-through-mcp). Hosted tools publish their own schemas and do not use this repository's local profile or credential store.
+
+The local MCP server derives one typed tool per runnable leaf command from the Cobra tree. Positional values use the `arguments` array. Flags become typed properties with underscores instead of hyphens. Required Cobra flags remain required in the tool schema.
 
 MCP calls run existing command handlers in agent mode and use the same profile, credential store, validation, and API clients as the CLI. The server must remain read-only unless its owner passes `--allow-write`; every write call must also pass `confirm: true`. Protocol messages are the only stdout output. Diagnostics go to stderr, and results must redact secret-bearing fields.
 

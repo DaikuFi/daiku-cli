@@ -4,6 +4,8 @@ Use Daiku from your terminal or connect it to an agent. The CLI covers daily fin
 
 Commands work in English. Human output supports English and Spanish. Scripts and agents receive stable JSON.
 
+Daiku Pro users can connect an AI assistant to the [hosted MCP server](#hosted-mcp-pro-and-premium) at `https://mcp.daiku.app/mcp` without installing the CLI. Terminal commands and the local `daiku mcp` server require Premium access.
+
 ## Install Daiku
 
 Install the latest stable release with Homebrew:
@@ -100,7 +102,7 @@ Set `--language es` or `DAIKU_LANG=es` for Spanish human output. Commands, flags
 
 ## Use Daiku from an agent
 
-Daiku supports agents through a portable Agent Skill, deterministic agent mode, and a Model Context Protocol (MCP) server. Authenticate once as a person before using any of them.
+Daiku supports agents through a portable Agent Skill, deterministic agent mode, and hosted or local Model Context Protocol (MCP) connections. Complete the sign-in flow for the connection you choose. Hosted MCP uses the client's browser sign-in; CLI commands and local MCP use `daiku auth login`.
 
 ### Install the Agent Skill
 
@@ -124,13 +126,33 @@ The installers update only the Daiku skill. They refuse to replace an unrelated 
 
 ### Connect through MCP
 
-Point any stdio-compatible MCP client at this command:
+| Connection | Required access | Configuration |
+| --- | --- | --- |
+| Hosted MCP | Pro or Premium | Remote URL: `https://mcp.daiku.app/mcp` |
+| Local MCP via CLI | Premium | Local command: `daiku mcp` |
+
+#### Hosted MCP (Pro and Premium)
+
+Use this option with Pro. In an MCP client that supports remote Streamable HTTP servers and OAuth:
+
+1. Add a remote MCP server or custom connector.
+2. Enter `https://mcp.daiku.app/mcp` as the server URL.
+3. Choose Connect or Sign in, then complete Daiku login and authorize access in the browser.
+4. Use the Daiku tools exposed by that connection.
+
+The hosted connection does not use a local CLI profile or require `daiku auth login`. Let the client's OAuth flow manage credentials; do not paste a CLI access token into the remote connection.
+
+Available tools and their inputs come from the connected server's live schema.
+
+#### Local MCP via CLI (Premium)
+
+After installing the CLI and completing `daiku auth login`, point a stdio-compatible MCP client at this command:
 
 ```sh
 daiku mcp
 ```
 
-The MCP server exposes one typed tool per runnable CLI command. It is read-only by default. Start it with `daiku mcp --allow-write` only when you want write tools available. Each write call must also include `confirm: true`.
+The local MCP server executes CLI commands with the same profile and credentials, so it requires Premium even when called by an MCP client. It exposes one typed tool per runnable CLI command and is read-only by default. Start it with `daiku mcp --allow-write` only when you want write tools available. Each write call must also include `confirm: true`. These local startup flags do not configure the hosted server.
 
 ### Use agent mode directly
 
@@ -222,7 +244,9 @@ Daiku currently covers:
 
 ## Diagnose problems
 
-Run the read-only diagnostic before changing configuration:
+If you have Pro and see “Daiku CLI requires an active Premium subscription” while using MCP, check the client's server configuration. A command entry running `daiku mcp` uses the Premium CLI connection. Replace that entry with the [hosted MCP connection](#hosted-mcp-pro-and-premium) and complete its browser sign-in.
+
+For CLI and local MCP problems, run the read-only diagnostic before changing configuration:
 
 ```sh
 daiku doctor

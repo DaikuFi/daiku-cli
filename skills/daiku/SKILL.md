@@ -11,9 +11,11 @@ Turn the user's request into the smallest safe set of Daiku CLI calls. Preserve 
 
 Run operational commands with `--agent`. It enables stable JSON, disables prompts and terminal styling, and returns breadcrumbs. Read stdout only on exit 0; read the JSON error from stderr otherwise. Preserve the exit code and ignore unknown response fields.
 
-When Daiku MCP tools are available, use the typed tool corresponding to the CLI path instead of spawning the CLI. Apply the same discovery and safety rules. Write tools may be absent unless the MCP owner enabled them, and each write needs `confirm: true` after the user's intent authorizes the resolved mutation.
+When Daiku MCP tools are available, use them instead of spawning the CLI. Read their live schemas for tool names and inputs; hosted tools do not necessarily use CLI flags or positional arguments. Apply the same discovery and safety rules. Local MCP writes require `--allow-write` at startup and `confirm: true` on each call. For hosted tools, follow the live schema's confirmation and preview requirements without adding unsupported arguments. The user's intent must authorize the resolved mutation in either case.
 
-Check `daiku auth status --agent` before authenticated work when session state is unknown. OAuth login requires a person and cannot run in agent mode.
+Hosted MCP at `https://mcp.daiku.app/mcp` supports Pro and Premium access through the MCP client's OAuth sign-in. It needs no CLI installation, profile or `daiku auth login`. The local `daiku mcp` server uses CLI credentials and requires Premium. If a Pro user encounters the CLI subscription error, direct them to configure the hosted URL and sign in through their MCP client.
+
+For CLI or local MCP work, check `daiku auth status --agent` before authenticated work when session state is unknown. OAuth login requires a person and cannot run in agent mode. With hosted MCP, resolve the household and other context through the available MCP tools instead of the CLI commands below.
 
 For household-scoped work, run `daiku households current --agent` when the selected household is unknown. A selected household supplies the default for every `--household` flag. If none is selected, use `households list` and pass the resolved ID explicitly. Do not change the selected household merely to complete a one-off request. Use `households use <name-or-id>` only when the user asks to set or switch the default.
 
