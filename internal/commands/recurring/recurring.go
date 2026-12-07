@@ -489,7 +489,7 @@ func (a generatedAPI) List(ctx context.Context, h string) ([]daikuv1.RecurringEx
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return *r.JSON200, nil
@@ -499,7 +499,7 @@ func (a generatedAPI) Create(ctx context.Context, h string, b daikuv1.RecurringE
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return r.JSON201, nil
@@ -513,7 +513,7 @@ func (a generatedAPI) Update(ctx context.Context, h, id string, b Patch) (*daiku
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return r.JSON200, nil
@@ -523,14 +523,14 @@ func (a generatedAPI) Delete(ctx context.Context, h, id string) error {
 	if e != nil {
 		return apiFailure()
 	}
-	return status(r.StatusCode())
+	return responseError(r.StatusCode(), r.Body)
 }
 func (a generatedAPI) Occurrences(ctx context.Context, h string, p *daikuv1.DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParams) ([]daikuv1.RecurringOccurrence, error) {
 	r, e := a.c.DaikuHouseholdsHouseholdPkRecurringOccurrencesGetWithResponse(ctx, h, p)
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return *r.JSON200, nil
@@ -540,7 +540,7 @@ func (a generatedAPI) Confirm(ctx context.Context, h, id string, b daikuv1.Recur
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return r.JSON200, nil
@@ -550,7 +550,7 @@ func (a generatedAPI) Skip(ctx context.Context, h, id string) (*daikuv1.Recurrin
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return r.JSON200, nil
@@ -560,7 +560,7 @@ func (a generatedAPI) Snooze(ctx context.Context, h, id string, b daikuv1.Recurr
 	if e != nil {
 		return nil, apiFailure()
 	}
-	if e = status(r.StatusCode()); e != nil {
+	if e = responseError(r.StatusCode(), r.Body); e != nil {
 		return nil, e
 	}
 	return r.JSON200, nil

@@ -13,7 +13,7 @@ make build
 ./bin/daiku --help
 ```
 
-Release artifacts and security scans use Go 1.26.7.
+Release artifacts and security scans use Go 1.26.11.
 
 Run the standard checks before opening a pull request:
 

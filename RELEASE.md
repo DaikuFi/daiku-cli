@@ -7,7 +7,7 @@ Daiku releases are prepared by GitHub Actions and remain drafts until a maintain
 Run these checks from the release-candidate commit:
 
 ```sh
-export GOTOOLCHAIN=go1.26.7
+export GOTOOLCHAIN=go1.26.11
 go version
 go install golang.org/x/vuln/cmd/govulncheck@v1.1.4
 make rc-check
@@ -18,7 +18,7 @@ git diff --check
 
 The Go tests use local HTTP servers and fixtures. They verify that bearer credentials stay within the configured API origin, OAuth requests that contain secrets do not follow redirects, forbidden and foreign-resource responses remain typed and redacted, and commands delegate authorization decisions to the API. They do not prove production row-level security policies or a deployed OAuth provider. Complete those checks during backend deployment review without using this repository to mutate production.
 
-GitHub Actions is the release gate. Compatibility tests run with Go 1.25.0. Cross-builds, security scans, release validation, and artifact compilation use Go 1.26.7. CircleCI results are not part of candidate approval.
+GitHub Actions is the release gate. Compatibility tests run with Go 1.25.0. Cross-builds, security scans, release validation, and artifact compilation use Go 1.26.11. CircleCI results are not part of candidate approval.
 
 The release workflow validates its configuration with pinned tooling, creates a GoReleaser snapshot, checks the exact four-archive set against `checksums.txt`, and requires each archive to contain only the `daiku` binary.
 
