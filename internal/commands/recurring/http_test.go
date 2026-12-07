@@ -9,6 +9,7 @@ import (
 	"net/url"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 	"time"
 
@@ -153,5 +154,69 @@ func TestGeneratedRecurringListURL(t *testing.T) {
 	}
 	if got != "GET /api/v1/households/hh_1/recurring/" {
 		t.Fatalf("request=%q", got)
+	}
+}
+
+func TestRecurringValidationReachesCommandOutput(t *testing.T) {
+	for _, body := range []string{
+		`{"account":"An account is required."}`,
+		`{"error":{"status_code":400,"message":"Invalid request.","errors":{"account":["An account is required."]}}}`,
+	} {
+		for _, mode := range []string{"human", "--json", "--agent"} {
+			t.Run(mode+body, func(t *testing.T) {
+				calls := 0
+				api := testRecurringAPI(t, func(w http.ResponseWriter, r *http.Request) {
+					calls++
+					if r.Method != http.MethodPost || r.URL.Path != "/api/v1/households/hh_1/recurring/" {
+						t.Errorf("request=%s %s", r.Method, r.URL.Path)
+					}
+					w.Header().Set("Content-Type", "application/json")
+					w.WriteHeader(http.StatusBadRequest)
+					_, _ = io.WriteString(w, body)
+				})
+				args := []string{"recurring", "create", "--household", "hh_1", "--description", "Rent", "--amount", "100", "--currency", "USD", "--frequency", "monthly", "--type", "expense", "--creation-mode", "confirm", "--day", "5"}
+				if mode != "human" {
+					args = append(args, mode)
+				}
+				code, out, errOut := runSimple(t, api, args...)
+				if code != int(cli.ExitUsage) || out != "" || calls != 1 || !strings.Contains(errOut, "account: An account is required.") || strings.Contains(errOut, "\x1b") {
+					t.Fatalf("code=%d stdout=%q stderr=%q calls=%d", code, out, errOut, calls)
+				}
+				if mode == "human" {
+					return
+				}
+				var envelope struct {
+					OK    bool `json:"ok"`
+					Error struct {
+						Code    string `json:"code"`
+						Details struct {
+							Status int                 `json:"status"`
+							Errors map[string][]string `json:"errors"`
+						} `json:"details"`
+					} `json:"error"`
+				}
+				if err := json.Unmarshal([]byte(errOut), &envelope); err != nil {
+					t.Fatal(err)
+				}
+				if envelope.OK || envelope.Error.Code != "invalid_request" || envelope.Error.Details.Status != 400 || strings.Join(envelope.Error.Details.Errors["account"], "") != "An account is required." {
+					t.Fatalf("envelope=%+v", envelope)
+				}
+			})
+		}
+	}
+}
+
+func TestRecurringUpdatePreservesFieldValidation(t *testing.T) {
+	api := testRecurringAPI(t, func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodPatch || r.URL.Path != "/api/v1/households/hh_1/recurring/rec_1/" {
+			t.Errorf("request=%s %s", r.Method, r.URL.Path)
+		}
+		w.Header().Set("Content-Type", "application/json")
+		w.WriteHeader(http.StatusBadRequest)
+		_, _ = io.WriteString(w, `{"amount":["Amount must be greater than 0."]}`)
+	})
+	code, out, errOut := runSimple(t, api, "recurring", "update", "rec_1", "--household", "hh_1", "--amount", "0", "--json")
+	if code != int(cli.ExitUsage) || out != "" || !strings.Contains(errOut, "amount: Amount must be greater than 0.") {
+		t.Fatalf("code=%d stdout=%q stderr=%q", code, out, errOut)
 	}
 }

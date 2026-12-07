@@ -100,6 +100,8 @@ daiku help projections calculate
 
 Set `--language es` or `DAIKU_LANG=es` for Spanish human output. Commands, flags, and JSON fields stay in English.
 
+Recurring API validation failures return `invalid_request` with exit code `2`. Human output identifies the rejected fields; JSON errors go to stderr and include `error.details.status` and `error.details.errors`. Local MCP exposes the same error. For example, creating a recurring expense without `--account` in a household that uses accounts reports `account: An account is required.` Account-less expenses remain valid in simple households.
+
 ## Use Daiku from an agent
 
 Daiku supports agents through a portable Agent Skill, deterministic agent mode, and hosted or local Model Context Protocol (MCP) connections. Complete the sign-in flow for the connection you choose. Hosted MCP uses the client's browser sign-in; CLI commands and local MCP use `daiku auth login`.
