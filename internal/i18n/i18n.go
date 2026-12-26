@@ -432,6 +432,16 @@ var humanSpanish = map[string]string{
 	"type must not be empty":                                       "type no puede estar vacío",
 	"the request was rejected by the server":                       "el servidor rechazó la solicitud",
 	"the requested portfolio or scenario was not found":            "no se encontró el portafolio o escenario solicitado",
+
+	"Find matching transactions for a cashflow before linking or creating one":                                                                         "Busca movimientos compatibles antes de vincular o crear uno",
+	"Link a transaction to a cashflow. Check candidates first. Use --expense-id or create with --household and --description":                          "Vincula un movimiento al flujo de caja. Revisá los candidatos y usá --expense-id o creá uno con --household y --description",
+	"Replace a cashflow link and keep the previous transaction. Check candidates first. Use --expense-id or create with --household and --description": "Reemplaza el vínculo y conserva el movimiento anterior. Revisá los candidatos y usá --expense-id o creá uno con --household y --description",
+	"Unlink a cashflow side and preserve both records and the account balance":                                                                         "Desvincula un lado del flujo de caja y conserva ambos registros y el saldo",
+	"--side must be cash_in or cash_out":                             "--side debe ser cash_in o cash_out",
+	"asset and cashflow IDs are required":                            "se requieren los identificadores del activo y del flujo de caja",
+	"use a nonempty --expense-id without --account or --description": "usá un --expense-id válido sin --account ni --description",
+	"provide --expense-id or both --household and --description":     "indicá --expense-id o los dos parámetros --household y --description",
+	"--account requires an account ID":                               "--account requiere el identificador de la cuenta",
 }
 
 var householdSpanish = map[string]string{

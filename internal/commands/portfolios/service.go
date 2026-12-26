@@ -18,6 +18,9 @@ type tokenSource interface {
 }
 
 type Service interface {
+	CashflowCandidates(context.Context, string, string, string, string) (*daikuv1.CashFlowCandidates, error)
+	CashflowLink(context.Context, string, string, daikuv1.CashFlowLinkCommandRequest, bool) (*daikuv1.AssetCashFlow, error)
+	CashflowUnlink(context.Context, string, string, string) error
 	PortfolioList(context.Context) ([]daikuv1.PortfolioList, error)
 	PortfolioGet(context.Context, string) (*daikuv1.PublicPortfolio, error)
 	PortfolioCreate(context.Context, daikuv1.PortfolioListRequest) (*daikuv1.PortfolioList, error)
@@ -112,7 +115,7 @@ func apiError(status int, body []byte) error {
 }
 
 func (s generatedService) PortfolioList(ctx context.Context) ([]daikuv1.PortfolioList, error) {
-	r, e := s.c.DaikuPortfoliosGetWithResponse(ctx)
+	r, e := s.c.DaikuPortfoliosGetWithResponse(ctx, nil)
 	if e != nil {
 		return nil, e
 	}
@@ -230,7 +233,7 @@ func (s generatedService) BucketDelete(ctx context.Context, p, id string) error 
 	return nil
 }
 func (s generatedService) AssetList(ctx context.Context, b string) ([]daikuv1.PublicAsset, error) {
-	r, e := s.c.DaikuBucketsBucketPkAssetsGetWithResponse(ctx, b)
+	r, e := s.c.DaikuBucketsBucketPkAssetsGetWithResponse(ctx, b, nil)
 	if e != nil {
 		return nil, e
 	}
@@ -358,6 +361,58 @@ func (s generatedService) HistoryDelete(ctx context.Context, a, id string) error
 	r, e := s.c.DaikuAssetsIdValueHistoryVhPkDeleteWithResponse(ctx, a, id)
 	if e != nil {
 		return e
+	}
+	if r.StatusCode() != 204 {
+		return apiError(r.StatusCode(), r.Body)
+	}
+	return nil
+}
+
+func (s generatedService) CashflowCandidates(ctx context.Context, asset, id, side, query string) (*daikuv1.CashFlowCandidates, error) {
+	params := daikuv1.DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams{
+		Side: daikuv1.DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide(side),
+	}
+	if query != "" {
+		params.Q = &query
+	}
+	r, err := s.c.DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse(ctx, asset, id, &params)
+	if err != nil {
+		return nil, err
+	}
+	if r.JSON200 == nil {
+		return nil, apiError(r.StatusCode(), r.Body)
+	}
+	return r.JSON200, nil
+}
+
+func (s generatedService) CashflowLink(ctx context.Context, asset, id string, body daikuv1.CashFlowLinkCommandRequest, replace bool) (*daikuv1.AssetCashFlow, error) {
+	if replace {
+		r, err := s.c.DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithResponse(ctx, asset, id, body)
+		if err != nil {
+			return nil, err
+		}
+		if r.JSON200 == nil {
+			return nil, apiError(r.StatusCode(), r.Body)
+		}
+		return r.JSON200, nil
+	}
+	r, err := s.c.DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithResponse(ctx, asset, id, body)
+	if err != nil {
+		return nil, err
+	}
+	if r.JSON200 == nil {
+		return nil, apiError(r.StatusCode(), r.Body)
+	}
+	return r.JSON200, nil
+}
+
+func (s generatedService) CashflowUnlink(ctx context.Context, asset, id, side string) error {
+	params := daikuv1.DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams{
+		Side: daikuv1.DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide(side),
+	}
+	r, err := s.c.DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse(ctx, asset, id, &params)
+	if err != nil {
+		return err
 	}
 	if r.StatusCode() != 204 {
 		return apiError(r.StatusCode(), r.Body)

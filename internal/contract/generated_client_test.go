@@ -112,7 +112,7 @@ func TestGeneratedClientDecodesEnrichedExpenseFixture(t *testing.T) {
 	}
 	if expense.TransferPeer == nil ||
 		expense.TransferPeer.Account != "acc_peer" ||
-		expense.TransferPeer.Currency != daikuv1.Currency3e8EnumBRL {
+		expense.TransferPeer.Currency != daikuv1.DashboardCurrency3e8EnumBRL {
 		t.Fatalf("transfer_peer = %#v", expense.TransferPeer)
 	}
 	if expense.CashFlowLink == nil ||

@@ -294,7 +294,7 @@ func validCurrency(value string) bool {
 	return currency.IsSupported(value)
 }
 func ruleRequest(f ruleFlags) daikuv1.CategoryBudgetRequest {
-	currency := daikuv1.Currency3e8Enum(f.currency)
+	currency := daikuv1.DashboardCurrency3e8Enum(f.currency)
 	scope := daikuv1.CategoryBudgetScopeEnum(f.scope)
 	r := daikuv1.CategoryBudgetRequest{Category: f.category, Amount: f.amount, Currency: &currency, Scope: &scope}
 	if f.month != 0 {

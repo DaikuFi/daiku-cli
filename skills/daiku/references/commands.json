@@ -1557,6 +1557,12 @@
       ],
       "subcommands": [
         {
+          "name": "candidates",
+          "path": "daiku assets cashflows candidates",
+          "short": "Find matching transactions for a cashflow before linking or creating one",
+          "runnable": true
+        },
+        {
           "name": "create",
           "path": "daiku assets cashflows create",
           "short": "Create a cashflow",
@@ -1569,9 +1575,27 @@
           "runnable": true
         },
         {
+          "name": "link",
+          "path": "daiku assets cashflows link",
+          "short": "Link a transaction to a cashflow. Check candidates first. Use --expense-id or create with --household and --description",
+          "runnable": true
+        },
+        {
           "name": "list",
           "path": "daiku assets cashflows list",
           "short": "List cashflows, including transaction links",
+          "runnable": true
+        },
+        {
+          "name": "relink",
+          "path": "daiku assets cashflows relink",
+          "short": "Replace a cashflow link and keep the previous transaction. Check candidates first. Use --expense-id or create with --household and --description",
+          "runnable": true
+        },
+        {
+          "name": "unlink",
+          "path": "daiku assets cashflows unlink",
+          "short": "Unlink a cashflow side and preserve both records and the account balance",
           "runnable": true
         },
         {
@@ -1582,6 +1606,84 @@
         }
       ],
       "read_only": false,
+      "requires_input": false
+    },
+    {
+      "name": "candidates",
+      "path": "daiku assets cashflows candidates",
+      "use": "daiku assets cashflows candidates \u003cid\u003e",
+      "short": "Find matching transactions for a cashflow before linking or creating one",
+      "aliases": [],
+      "runnable": true,
+      "flags": [
+        {
+          "name": "agent",
+          "type": "bool",
+          "default": "false",
+          "usage": "enable agent-safe JSON output and disable input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "default": "",
+          "usage": "asset ID",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "help",
+          "shorthand": "h",
+          "type": "bool",
+          "default": "false",
+          "usage": "help for candidates",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "json",
+          "type": "bool",
+          "default": "false",
+          "usage": "write a stable JSON envelope",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "default": "",
+          "usage": "human output language: en or es",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "no-input",
+          "type": "bool",
+          "default": "false",
+          "usage": "disable all interactive input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "q",
+          "type": "string",
+          "default": "",
+          "usage": "filter transaction descriptions",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "default": "",
+          "usage": "cash_in for contributions (expenses), cash_out for returns (income)",
+          "required": true,
+          "inherited": false
+        }
+      ],
+      "subcommands": [],
+      "read_only": true,
       "requires_input": false
     },
     {
@@ -1765,6 +1867,108 @@
       "requires_input": false
     },
     {
+      "name": "link",
+      "path": "daiku assets cashflows link",
+      "use": "daiku assets cashflows link \u003cid\u003e",
+      "short": "Link a transaction to a cashflow. Check candidates first. Use --expense-id or create with --household and --description",
+      "aliases": [],
+      "runnable": true,
+      "flags": [
+        {
+          "name": "account",
+          "type": "string",
+          "default": "",
+          "usage": "account ID to credit or debit for a new transaction",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "agent",
+          "type": "bool",
+          "default": "false",
+          "usage": "enable agent-safe JSON output and disable input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "default": "",
+          "usage": "asset ID",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "default": "",
+          "usage": "new transaction description",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "expense-id",
+          "type": "string",
+          "default": "",
+          "usage": "existing transaction ID; copies its date, amount and currency to the cashflow",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "help",
+          "shorthand": "h",
+          "type": "bool",
+          "default": "false",
+          "usage": "help for link",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "household",
+          "type": "string",
+          "default": "",
+          "usage": "household ID for a new transaction using cashflow values",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "json",
+          "type": "bool",
+          "default": "false",
+          "usage": "write a stable JSON envelope",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "default": "",
+          "usage": "human output language: en or es",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "no-input",
+          "type": "bool",
+          "default": "false",
+          "usage": "disable all interactive input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "default": "",
+          "usage": "cash_in for contributions (expenses), cash_out for returns (income)",
+          "required": true,
+          "inherited": false
+        }
+      ],
+      "subcommands": [],
+      "read_only": false,
+      "requires_input": false
+    },
+    {
       "name": "list",
       "path": "daiku assets cashflows list",
       "use": "daiku assets cashflows list",
@@ -1824,6 +2028,194 @@
       ],
       "subcommands": [],
       "read_only": true,
+      "requires_input": false
+    },
+    {
+      "name": "relink",
+      "path": "daiku assets cashflows relink",
+      "use": "daiku assets cashflows relink \u003cid\u003e",
+      "short": "Replace a cashflow link and keep the previous transaction. Check candidates first. Use --expense-id or create with --household and --description",
+      "aliases": [],
+      "runnable": true,
+      "flags": [
+        {
+          "name": "account",
+          "type": "string",
+          "default": "",
+          "usage": "account ID to credit or debit for a new transaction",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "agent",
+          "type": "bool",
+          "default": "false",
+          "usage": "enable agent-safe JSON output and disable input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "default": "",
+          "usage": "asset ID",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "default": "",
+          "usage": "new transaction description",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "expense-id",
+          "type": "string",
+          "default": "",
+          "usage": "existing transaction ID; copies its date, amount and currency to the cashflow",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "help",
+          "shorthand": "h",
+          "type": "bool",
+          "default": "false",
+          "usage": "help for relink",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "household",
+          "type": "string",
+          "default": "",
+          "usage": "household ID for a new transaction using cashflow values",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "json",
+          "type": "bool",
+          "default": "false",
+          "usage": "write a stable JSON envelope",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "default": "",
+          "usage": "human output language: en or es",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "no-input",
+          "type": "bool",
+          "default": "false",
+          "usage": "disable all interactive input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "default": "",
+          "usage": "cash_in for contributions (expenses), cash_out for returns (income)",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "yes",
+          "type": "bool",
+          "default": "false",
+          "usage": "required for non-interactive replacement after user confirmation",
+          "required": false,
+          "inherited": false
+        }
+      ],
+      "subcommands": [],
+      "read_only": false,
+      "requires_input": false
+    },
+    {
+      "name": "unlink",
+      "path": "daiku assets cashflows unlink",
+      "use": "daiku assets cashflows unlink \u003cid\u003e",
+      "short": "Unlink a cashflow side and preserve both records and the account balance",
+      "aliases": [],
+      "runnable": true,
+      "flags": [
+        {
+          "name": "agent",
+          "type": "bool",
+          "default": "false",
+          "usage": "enable agent-safe JSON output and disable input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "asset",
+          "type": "string",
+          "default": "",
+          "usage": "asset ID",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "help",
+          "shorthand": "h",
+          "type": "bool",
+          "default": "false",
+          "usage": "help for unlink",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "json",
+          "type": "bool",
+          "default": "false",
+          "usage": "write a stable JSON envelope",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "default": "",
+          "usage": "human output language: en or es",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "no-input",
+          "type": "bool",
+          "default": "false",
+          "usage": "disable all interactive input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "default": "",
+          "usage": "cash_in for contributions (expenses), cash_out for returns (income)",
+          "required": true,
+          "inherited": false
+        },
+        {
+          "name": "yes",
+          "type": "bool",
+          "default": "false",
+          "usage": "required for non-interactive unlinking after user confirmation",
+          "required": false,
+          "inherited": false
+        }
+      ],
+      "subcommands": [],
+      "read_only": false,
       "requires_input": false
     },
     {

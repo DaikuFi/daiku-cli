@@ -796,9 +796,9 @@ func accountCurrency(value string) (daikuv1.Currency595Enum, error) {
 	normalized, err := normalizeCurrency(value)
 	return daikuv1.Currency595Enum(normalized), err
 }
-func displayCurrency(value string) (daikuv1.DisplayCurrency3e8Enum, error) {
+func displayCurrency(value string) (daikuv1.DashboardCurrency3e8Enum, error) {
 	normalized, err := normalizeCurrency(value)
-	return daikuv1.DisplayCurrency3e8Enum(normalized), err
+	return daikuv1.DashboardCurrency3e8Enum(normalized), err
 }
 func institutionCountry(value string) (daikuv1.Country806Enum, error) {
 	value = strings.ToUpper(strings.TrimSpace(value))

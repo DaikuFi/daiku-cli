@@ -102,6 +102,20 @@ Set `--language es` or `DAIKU_LANG=es` for Spanish human output. Commands, flags
 
 Recurring API validation failures return `invalid_request` with exit code `2`. Human output identifies the rejected fields; JSON errors go to stderr and include `error.details.status` and `error.details.errors`. Local MCP exposes the same error. For example, creating a recurring expense without `--account` in a household that uses accounts reports `account: An account is required.` Account-less expenses remain valid in simple households.
 
+### Link an asset return to an account
+
+Use `cash_out` for income from the asset and `cash_in` for a contribution paid from an account. Search before creating a transaction. Choose one of the two link commands below.
+
+```sh
+daiku assets cashflows candidates CF_ID --asset ASSET_ID --side cash_out --q Dividend
+daiku assets cashflows link CF_ID --asset ASSET_ID --side cash_out --expense-id EXP_ID
+daiku assets cashflows link CF_ID --asset ASSET_ID --side cash_out --household HH_ID --account ACC_ID --description Dividend
+```
+
+An existing transaction supplies the date, amount and currency. Creating a transaction uses the cashflow values and affects the account balance. Use `relink` with the same options to change the link, or `unlink CF_ID --asset ASSET_ID --side cash_out` to remove it. Both keep the previous transaction.
+
+Local MCP exposes `assets_cashflows_candidates`, `assets_cashflows_link`, `assets_cashflows_relink` and `assets_cashflows_unlink`. Pass the cashflow ID in `arguments` and the asset ID in `asset`. Writes require `--allow-write` and `confirm: true`. For non-interactive replacement or unlinking also pass `yes: true` after confirmation.
+
 ## Use Daiku from an agent
 
 Daiku supports agents through a portable Agent Skill, deterministic agent mode, and hosted or local Model Context Protocol (MCP) connections. Complete the sign-in flow for the connection you choose. Hosted MCP uses the client's browser sign-in; CLI commands and local MCP use `daiku auth login`.

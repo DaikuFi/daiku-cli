@@ -250,7 +250,7 @@ func TestInstallmentListPreservesScheduleJSONAndHumanSummary(t *testing.T) {
 	id := "exp_1"
 	plan := InstallmentPlanResponse{
 		ID: "inp_1", Household: "hh_1", Description: "Laptop", Amount: "1200.00",
-		Currency: daikuv1.Currency3e8EnumBRL, Count: 12, ChargedCount: 1, StartDate: "2026-08-30", IsActive: true,
+		Currency: daikuv1.DashboardCurrency3e8EnumBRL, Count: 12, ChargedCount: 1, StartDate: "2026-08-30", IsActive: true,
 		Schedule: []InstallmentScheduleResponse{{Number: 1, Amount: "100.00", Date: "2026-08-30", Expense: &daikuv1.Expense{Id: &id, Amount: "100.00", Description: "Laptop"}}},
 		Tags:     []daikuv1.Tag{},
 	}
@@ -350,7 +350,7 @@ func TestInstallmentsSendPurchaseTotalAndCount(t *testing.T) {
 	if code != 0 {
 		t.Fatalf("code=%d err=%s", code, stderr)
 	}
-	if svc.installment == nil || svc.installment.Amount != "1200.00" || svc.installment.Installments != 12 || svc.installment.Currency != daikuv1.Currency3e8EnumBRL {
+	if svc.installment == nil || svc.installment.Amount != "1200.00" || svc.installment.Installments != 12 || svc.installment.Currency != daikuv1.DashboardCurrency3e8EnumBRL {
 		t.Fatalf("body=%#v", svc.installment)
 	}
 	if svc.installment.TagIds == nil || len(*svc.installment.TagIds) != 2 {

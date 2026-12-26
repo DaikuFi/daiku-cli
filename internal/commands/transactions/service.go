@@ -37,25 +37,25 @@ type Service interface {
 // shapes. Keeping the adapter here avoids modifying the pinned backend schema
 // while still preserving every charged and scheduled cuota for CLI consumers.
 type InstallmentPlanResponse struct {
-	Account       *string                       `json:"account"`
-	AccountName   *string                       `json:"account_name,omitempty"`
-	Amount        string                        `json:"amount"`
-	Category      *string                       `json:"category"`
-	CategoryEmoji *string                       `json:"category_emoji,omitempty"`
-	CategoryName  *string                       `json:"category_name,omitempty"`
-	ChargedCount  int                           `json:"charged_count"`
-	Count         int                           `json:"count"`
-	CreatedAt     string                        `json:"created_at"`
-	CreatedBy     *string                       `json:"created_by"`
-	Currency      daikuv1.Currency3e8Enum       `json:"currency"`
-	Description   string                        `json:"description"`
-	Household     string                        `json:"household"`
-	ID            string                        `json:"id"`
-	IsActive      bool                          `json:"is_active"`
-	Schedule      []InstallmentScheduleResponse `json:"schedule"`
-	StartDate     string                        `json:"start_date"`
-	Tags          []daikuv1.Tag                 `json:"tags"`
-	UpdatedAt     string                        `json:"updated_at"`
+	Account       *string                          `json:"account"`
+	AccountName   *string                          `json:"account_name,omitempty"`
+	Amount        string                           `json:"amount"`
+	Category      *string                          `json:"category"`
+	CategoryEmoji *string                          `json:"category_emoji,omitempty"`
+	CategoryName  *string                          `json:"category_name,omitempty"`
+	ChargedCount  int                              `json:"charged_count"`
+	Count         int                              `json:"count"`
+	CreatedAt     string                           `json:"created_at"`
+	CreatedBy     *string                          `json:"created_by"`
+	Currency      daikuv1.DashboardCurrency3e8Enum `json:"currency"`
+	Description   string                           `json:"description"`
+	Household     string                           `json:"household"`
+	ID            string                           `json:"id"`
+	IsActive      bool                             `json:"is_active"`
+	Schedule      []InstallmentScheduleResponse    `json:"schedule"`
+	StartDate     string                           `json:"start_date"`
+	Tags          []daikuv1.Tag                    `json:"tags"`
+	UpdatedAt     string                           `json:"updated_at"`
 }
 
 type InstallmentScheduleResponse struct {

@@ -165,9 +165,9 @@ func validCurrency(value string) bool {
 }
 func request(f templateFlags) (daikuv1.RecurringExpenseRequest, error) {
 	r := daikuv1.RecurringExpenseRequest{Description: f.description, Amount: f.amount, DayOfMonth: f.day, Frequency: daikuv1.FrequencyDceEnum(f.frequency)}
-	currency := daikuv1.Currency3e8Enum(f.currency)
+	currency := daikuv1.DashboardCurrency3e8Enum(f.currency)
 	kind := daikuv1.RecurringExpenseTransactionTypeEnum(f.transactionType)
-	mode := daikuv1.CreationModeEnum(f.creationMode)
+	mode := daikuv1.RecurringExpenseCreationModeEnum(f.creationMode)
 	r.Currency = &currency
 	r.TransactionType = &kind
 	r.CreationMode = &mode
