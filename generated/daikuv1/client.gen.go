@@ -41,6 +41,18 @@ const (
 	AccountType621EnumSavings    AccountType621Enum = "savings"
 )
 
+// Defines values for ActionEnum.
+const (
+	AcknowledgeCompletion ActionEnum = "acknowledge_completion"
+	CollapseChecklist     ActionEnum = "collapse_checklist"
+	DismissMilestone      ActionEnum = "dismiss_milestone"
+	Enroll                ActionEnum = "enroll"
+	ExpandChecklist       ActionEnum = "expand_checklist"
+	FinishOrientation     ActionEnum = "finish_orientation"
+	RestoreMilestone      ActionEnum = "restore_milestone"
+	SkipOrientation       ActionEnum = "skip_orientation"
+)
+
 // Defines values for AppliesToEnum.
 const (
 	AppliesToEnumAll     AppliesToEnum = "all"
@@ -81,6 +93,13 @@ const (
 const (
 	BudgetPeriodEnumMonthly BudgetPeriodEnum = "monthly"
 	BudgetPeriodEnumYearly  BudgetPeriodEnum = "yearly"
+)
+
+// Defines values for CaptureStatusEnum.
+const (
+	CaptureStatusEnumDiscarded  CaptureStatusEnum = "discarded"
+	CaptureStatusEnumPending    CaptureStatusEnum = "pending"
+	CaptureStatusEnumRegistered CaptureStatusEnum = "registered"
 )
 
 // Defines values for CashFlowLinkSummarySideEnum.
@@ -433,6 +452,13 @@ const (
 	ExposureWatchKindEnumTicker ExposureWatchKindEnum = "ticker"
 )
 
+// Defines values for FamilyEnum.
+const (
+	Evm    FamilyEnum = "evm"
+	Solana FamilyEnum = "solana"
+	Tron   FamilyEnum = "tron"
+)
+
 // Defines values for ForeignCurrencyTargetEnum.
 const (
 	Primary   ForeignCurrencyTargetEnum = "primary"
@@ -459,6 +485,33 @@ const (
 	HouseholdWithRoleRoleEnumEditor HouseholdWithRoleRoleEnum = "editor"
 	HouseholdWithRoleRoleEnumOwner  HouseholdWithRoleRoleEnum = "owner"
 	HouseholdWithRoleRoleEnumViewer HouseholdWithRoleRoleEnum = "viewer"
+)
+
+// Defines values for Kind005Enum.
+const (
+	Kind005EnumExpense Kind005Enum = "expense"
+	Kind005EnumIncome  Kind005Enum = "income"
+)
+
+// Defines values for Kind0c2Enum.
+const (
+	Direct  Kind0c2Enum = "direct"
+	Forward Kind0c2Enum = "forward"
+)
+
+// Defines values for MailboxSettingsCreationModeEnum.
+const (
+	MailboxSettingsCreationModeEnumAuto    MailboxSettingsCreationModeEnum = "auto"
+	MailboxSettingsCreationModeEnumConfirm MailboxSettingsCreationModeEnum = "confirm"
+)
+
+// Defines values for MilestoneIdEnum.
+const (
+	ConnectMessaging MilestoneIdEnum = "connect_messaging"
+	CreateBudget     MilestoneIdEnum = "create_budget"
+	CreatePortfolio  MilestoneIdEnum = "create_portfolio"
+	CreateRecurring  MilestoneIdEnum = "create_recurring"
+	FirstTransaction MilestoneIdEnum = "first_transaction"
 )
 
 // Defines values for ModeEnum.
@@ -500,6 +553,24 @@ const (
 	PaceStatusEnumOk      PaceStatusEnum = "ok"
 	PaceStatusEnumOver    PaceStatusEnum = "over"
 	PaceStatusEnumWarning PaceStatusEnum = "warning"
+)
+
+// Defines values for PaymentAllocationEnum.
+const (
+	Fifo PaymentAllocationEnum = "fifo"
+)
+
+// Defines values for PermissionEnum.
+const (
+	Edit PermissionEnum = "edit"
+	View PermissionEnum = "view"
+)
+
+// Defines values for PersonInputLanguageEnum.
+const (
+	En PersonInputLanguageEnum = "en"
+	Es PersonInputLanguageEnum = "es"
+	Pt PersonInputLanguageEnum = "pt"
 )
 
 // Defines values for ProfilePreferredThemeEnum.
@@ -570,10 +641,18 @@ const (
 	PublicAccountWriteAccountTypeEnumSavings    PublicAccountWriteAccountTypeEnum = "savings"
 )
 
+// Defines values for ReasonEnum.
+const (
+	Credits     ReasonEnum = "credits"
+	Household   ReasonEnum = "household"
+	Member      ReasonEnum = "member"
+	Unavailable ReasonEnum = "unavailable"
+)
+
 // Defines values for RecurringExpenseCreationModeEnum.
 const (
-	Auto    RecurringExpenseCreationModeEnum = "auto"
-	Confirm RecurringExpenseCreationModeEnum = "confirm"
+	RecurringExpenseCreationModeEnumAuto    RecurringExpenseCreationModeEnum = "auto"
+	RecurringExpenseCreationModeEnumConfirm RecurringExpenseCreationModeEnum = "confirm"
 )
 
 // Defines values for RecurringExpenseTransactionTypeEnum.
@@ -625,11 +704,26 @@ const (
 	Side071EnumCashOut Side071Enum = "cash_out"
 )
 
+// Defines values for SourceEnum.
+const (
+	Ai       SourceEnum = "ai"
+	Ramon    SourceEnum = "ramon"
+	UserRule SourceEnum = "user_rule"
+)
+
 // Defines values for Status1d1Enum.
 const (
 	Status1d1EnumOk      Status1d1Enum = "ok"
 	Status1d1EnumOver    Status1d1Enum = "over"
 	Status1d1EnumWarning Status1d1Enum = "warning"
+)
+
+// Defines values for SyncStatusEnum.
+const (
+	Error   SyncStatusEnum = "error"
+	Idle    SyncStatusEnum = "idle"
+	Success SyncStatusEnum = "success"
+	Syncing SyncStatusEnum = "syncing"
 )
 
 // Defines values for TargetBucketTypeEnum.
@@ -680,6 +774,26 @@ const (
 const (
 	DaikuBucketsBucketPkAssetsGetParamsArchivedAll  DaikuBucketsBucketPkAssetsGetParamsArchived = "all"
 	DaikuBucketsBucketPkAssetsGetParamsArchivedTrue DaikuBucketsBucketPkAssetsGetParamsArchived = "true"
+)
+
+// Defines values for DaikuFinanceEventsIdPostJSONBodyAction.
+const (
+	Alerts  DaikuFinanceEventsIdPostJSONBodyAction = "alerts"
+	Close   DaikuFinanceEventsIdPostJSONBodyAction = "close"
+	Confirm DaikuFinanceEventsIdPostJSONBodyAction = "confirm"
+	Delete  DaikuFinanceEventsIdPostJSONBodyAction = "delete"
+	Extend  DaikuFinanceEventsIdPostJSONBodyAction = "extend"
+	Reissue DaikuFinanceEventsIdPostJSONBodyAction = "reissue"
+	Remove  DaikuFinanceEventsIdPostJSONBodyAction = "remove"
+	Reserve DaikuFinanceEventsIdPostJSONBodyAction = "reserve"
+	Rotate  DaikuFinanceEventsIdPostJSONBodyAction = "rotate"
+	Save    DaikuFinanceEventsIdPostJSONBodyAction = "save"
+	Undo    DaikuFinanceEventsIdPostJSONBodyAction = "undo"
+)
+
+// Defines values for DaikuFinanceEventsIdJoinPostJSONBodyAction.
+const (
+	Join DaikuFinanceEventsIdJoinPostJSONBodyAction = "join"
 )
 
 // Defines values for DaikuHouseholdsGetParamsArchived.
@@ -809,6 +923,19 @@ const (
 	DaikuHouseholdsHouseholdPkExpensesGetParamsTypeTransfer DaikuHouseholdsHouseholdPkExpensesGetParamsType = "transfer"
 )
 
+// Defines values for DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType.
+const (
+	DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsTypeExpense DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType = "expense"
+	DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsTypeIncome  DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType = "income"
+)
+
+// Defines values for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope.
+const (
+	Future DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope = "future"
+	Plan   DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope = "plan"
+	This   DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope = "this"
+)
+
 // Defines values for DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatus.
 const (
 	DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatusAll        DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatus = "all"
@@ -820,8 +947,8 @@ const (
 
 // Defines values for DaikuPortfoliosGetParamsArchived.
 const (
-	DaikuPortfoliosGetParamsArchivedAll  DaikuPortfoliosGetParamsArchived = "all"
-	DaikuPortfoliosGetParamsArchivedTrue DaikuPortfoliosGetParamsArchived = "true"
+	All  DaikuPortfoliosGetParamsArchived = "all"
+	True DaikuPortfoliosGetParamsArchived = "true"
 )
 
 // Defines values for DaikuPortfoliosReportsCurrencyExposureGetParamsCurrency.
@@ -872,6 +999,61 @@ const (
 	DaikuPortfoliosReportsNetWorthGetParamsCurrencyVES DaikuPortfoliosReportsNetWorthGetParamsCurrency = "VES"
 )
 
+// AIUsage Current-month AI usage snapshot for the authenticated user.
+type AIUsage struct {
+	AudioSeconds     string             `json:"audio_seconds"`
+	CompletionTokens int                `json:"completion_tokens"`
+	CostUsd          string             `json:"cost_usd"`
+	LimitUsd         *string            `json:"limit_usd"`
+	Period           openapi_types.Date `json:"period"`
+	PromptTokens     int                `json:"prompt_tokens"`
+	RequestCount     int                `json:"request_count"`
+	UsageByModel     interface{}        `json:"usage_by_model"`
+}
+
+// Account defines model for Account.
+type Account struct {
+	AccountHolder        *string `json:"account_holder,omitempty"`
+	AccountHolderDisplay *string `json:"account_holder_display,omitempty"`
+	AccountNumber        *string `json:"account_number,omitempty"`
+
+	// AccountType * `checking` - Checking
+	// * `savings` - Savings
+	// * `credit_card` - Credit Card
+	// * `loan` - Loan
+	// * `cash` - Cash
+	// * `investment` - Investment
+	// * `other` - Other
+	AccountType *AccountType621Enum `json:"account_type,omitempty"`
+
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
+	// CreatedAt Timestamp when this object was created
+	CreatedAt         *time.Time                `json:"created_at,omitempty"`
+	CreatedBy         *string                   `json:"created_by"`
+	CreditCard        *string                   `json:"credit_card"`
+	CreditCardDetail  *CreditCardSummary        `json:"credit_card_detail"`
+	Currency          *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentBalance    *string                   `json:"current_balance"`
+	Emoji             *string                   `json:"emoji,omitempty"`
+	Group             *string                   `json:"group"`
+	Household         *string                   `json:"household,omitempty"`
+	Id                *string                   `json:"id,omitempty"`
+	Institution       *string                   `json:"institution"`
+	InstitutionDetail *InstitutionSummary       `json:"institution_detail"`
+	IsDefault         *bool                     `json:"is_default,omitempty"`
+	IsSample          *bool                     `json:"is_sample,omitempty"`
+	LinkedAsset       *string                   `json:"linked_asset"`
+	LinkedAssetDetail *LinkedAssetSummary       `json:"linked_asset_detail"`
+	Name              string                    `json:"name"`
+	OpeningBalance    *string                   `json:"opening_balance,omitempty"`
+	SortOrder         *int                      `json:"sort_order,omitempty"`
+
+	// UpdatedAt Timestamp when this object was last updated
+	UpdatedAt *time.Time `json:"updated_at,omitempty"`
+}
+
 // AccountAdjustNoop defines model for AccountAdjustNoop.
 type AccountAdjustNoop struct {
 	Detail string `json:"detail"`
@@ -915,6 +1097,16 @@ type AccountReorderItemRequest struct {
 // * `investment` - Investment
 // * `other` - Other
 type AccountType621Enum string
+
+// ActionEnum * `enroll` - enroll
+// * `finish_orientation` - finish_orientation
+// * `skip_orientation` - skip_orientation
+// * `collapse_checklist` - collapse_checklist
+// * `expand_checklist` - expand_checklist
+// * `acknowledge_completion` - acknowledge_completion
+// * `dismiss_milestone` - dismiss_milestone
+// * `restore_milestone` - restore_milestone
+type ActionEnum string
 
 // AppliesToEnum * `all` - All
 // * `expense` - Expenses
@@ -970,6 +1162,25 @@ type AssetCashFlowRequest_CashInCurrency struct {
 // AssetCashFlowRequest_CashOutCurrency defines model for AssetCashFlowRequest.CashOutCurrency.
 type AssetCashFlowRequest_CashOutCurrency struct {
 	union json.RawMessage
+}
+
+// AssetMoveOptions defines model for AssetMoveOptions.
+type AssetMoveOptions struct {
+	// Asset Stable external asset shape; internal provider metadata is deliberately omitted.
+	Asset               PublicAsset       `json:"asset"`
+	BlockedReason       *string           `json:"blocked_reason"`
+	DependentScenarios  []string          `json:"dependent_scenarios"`
+	Destinations        []MoveDestination `json:"destinations"`
+	SourcePortfolioId   string            `json:"source_portfolio_id"`
+	SourcePortfolioName string            `json:"source_portfolio_name"`
+}
+
+// AssetMoveRequestRequest defines model for AssetMoveRequestRequest.
+type AssetMoveRequestRequest struct {
+	DestinationBucketId    *string `json:"destination_bucket_id,omitempty"`
+	DestinationPortfolioId string  `json:"destination_portfolio_id"`
+	ExpectedBucketId       string  `json:"expected_bucket_id"`
+	NewBucketName          *string `json:"new_bucket_name,omitempty"`
 }
 
 // AssetTypeEnum * `checking` - Checking
@@ -1213,6 +1424,195 @@ type BudgetSummary struct {
 
 // BudgetSummary_PaceStatus defines model for BudgetSummary.PaceStatus.
 type BudgetSummary_PaceStatus struct {
+	union json.RawMessage
+}
+
+// Capture defines model for Capture.
+type Capture struct {
+	Account     *string `json:"account"`
+	Amount      *string `json:"amount,omitempty"`
+	Category    *string `json:"category"`
+	ConfirmedBy *string `json:"confirmed_by"`
+
+	// CreatedAt Timestamp when this object was created
+	CreatedAt           *time.Time          `json:"created_at,omitempty"`
+	Currency            *string             `json:"currency,omitempty"`
+	DateCandidates      *interface{}        `json:"date_candidates,omitempty"`
+	Description         *string             `json:"description,omitempty"`
+	Expense             *string             `json:"expense"`
+	ExpenseDate         *openapi_types.Date `json:"expense_date,omitempty"`
+	Id                  *string             `json:"id,omitempty"`
+	Kind                *Kind005Enum        `json:"kind,omitempty"`
+	MoneyRequiresReview *bool               `json:"money_requires_review,omitempty"`
+	Reference           *string             `json:"reference,omitempty"`
+	Revision            *int                `json:"revision,omitempty"`
+	Status              *CaptureStatusEnum  `json:"status,omitempty"`
+
+	// UpdatedAt Timestamp when this object was last updated
+	UpdatedAt *time.Time `json:"updated_at,omitempty"`
+}
+
+// CaptureRevisionRequest defines model for CaptureRevisionRequest.
+type CaptureRevisionRequest struct {
+	Revision int `json:"revision"`
+}
+
+// CaptureStatusEnum * `pending` - Pending
+// * `registered` - Registered
+// * `discarded` - Discarded
+type CaptureStatusEnum string
+
+// CaptureUsage defines model for CaptureUsage.
+type CaptureUsage struct {
+	Limit    int       `json:"limit"`
+	Reserved int       `json:"reserved"`
+	ResetsAt time.Time `json:"resets_at"`
+	Used     int       `json:"used"`
+}
+
+// CardBalance defines model for CardBalance.
+type CardBalance struct {
+	Account            string  `json:"account"`
+	CreditBalance      *string `json:"credit_balance"`
+	Currency           string  `json:"currency"`
+	Debt               *string `json:"debt"`
+	FutureInstallments *string `json:"future_installments"`
+}
+
+// CardCycle defines model for CardCycle.
+type CardCycle struct {
+	End   openapi_types.Date `json:"end"`
+	Start openapi_types.Date `json:"start"`
+}
+
+// CardRead defines model for CardRead.
+type CardRead struct {
+	AccountHolder *string   `json:"account_holder,omitempty"`
+	Accounts      []Account `json:"accounts"`
+
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt            *time.Time                 `json:"archived_at"`
+	Available             *string                    `json:"available"`
+	Balances              []CardBalance              `json:"balances"`
+	CanDelete             bool                       `json:"can_delete"`
+	CashAvailable         *string                    `json:"cash_available"`
+	CashLimit             *string                    `json:"cash_limit,omitempty"`
+	CashUsed              *string                    `json:"cash_used"`
+	ClosingDay            *int                       `json:"closing_day,omitempty"`
+	Cycle                 CardCycle                  `json:"cycle"`
+	Estimated             bool                       `json:"estimated"`
+	ForeignCurrencyTarget *ForeignCurrencyTargetEnum `json:"foreign_currency_target,omitempty"`
+	FutureInstallments    *string                    `json:"future_installments"`
+	FxAsOf                *openapi_types.Date        `json:"fx_as_of"`
+	Household             *string                    `json:"household,omitempty"`
+	Id                    *string                    `json:"id,omitempty"`
+	InstallmentAvailable  *string                    `json:"installment_available"`
+	InstallmentLimit      *string                    `json:"installment_limit"`
+	InstallmentUsed       *string                    `json:"installment_used"`
+	Institution           *string                    `json:"institution"`
+	LastFour              *string                    `json:"last_four,omitempty"`
+	LimitCurrency         *DashboardCurrency3e8Enum  `json:"limit_currency,omitempty"`
+	MissingCurrencies     []string                   `json:"missing_currencies"`
+	Name                  *string                    `json:"name,omitempty"`
+	Network               *CardRead_Network          `json:"network,omitempty"`
+
+	// PaymentAllocation * `fifo` - fifo
+	PaymentAllocation PaymentAllocationEnum     `json:"payment_allocation"`
+	PrimaryCurrency   *DashboardCurrency3e8Enum `json:"primary_currency,omitempty"`
+	SecondaryCurrency *string                   `json:"secondary_currency"`
+	SharedLimit       *bool                     `json:"shared_limit,omitempty"`
+	Used              *string                   `json:"used"`
+}
+
+// CardRead_Network defines model for CardRead.Network.
+type CardRead_Network struct {
+	union json.RawMessage
+}
+
+// CardWriteRequest defines model for CardWriteRequest.
+type CardWriteRequest struct {
+	AccountHolder *string `json:"account_holder,omitempty"`
+	CashLimit     string  `json:"cash_limit"`
+	ClosingDay    int     `json:"closing_day"`
+
+	// ForeignCurrencyTarget * `primary` - Primary currency
+	// * `secondary` - Secondary currency
+	ForeignCurrencyTarget *ForeignCurrencyTargetEnum `json:"foreign_currency_target,omitempty"`
+	InstallmentLimit      *string                    `json:"installment_limit"`
+	Institution           *string                    `json:"institution"`
+	LastFour              *CardWriteRequest_LastFour `json:"last_four,omitempty"`
+
+	// LimitCurrency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	LimitCurrency    DashboardCurrency3e8Enum  `json:"limit_currency"`
+	Name             string                    `json:"name"`
+	Network          *CardWriteRequest_Network `json:"network,omitempty"`
+	PrimaryAccountId *string                   `json:"primary_account_id"`
+
+	// PrimaryCurrency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	PrimaryCurrency      DashboardCurrency3e8Enum            `json:"primary_currency"`
+	PrimaryOpeningDebt   *string                             `json:"primary_opening_debt,omitempty"`
+	SecondaryAccountId   *string                             `json:"secondary_account_id"`
+	SecondaryCurrency    *CardWriteRequest_SecondaryCurrency `json:"secondary_currency"`
+	SecondaryOpeningDebt *string                             `json:"secondary_opening_debt,omitempty"`
+	SharedLimit          *bool                               `json:"shared_limit,omitempty"`
+}
+
+// CardWriteRequestLastFour0 defines model for .
+type CardWriteRequestLastFour0 = string
+
+// CardWriteRequestLastFour1 defines model for .
+type CardWriteRequestLastFour1 = string
+
+// CardWriteRequest_LastFour defines model for CardWriteRequest.LastFour.
+type CardWriteRequest_LastFour struct {
+	union json.RawMessage
+}
+
+// CardWriteRequest_Network defines model for CardWriteRequest.Network.
+type CardWriteRequest_Network struct {
+	union json.RawMessage
+}
+
+// CardWriteRequest_SecondaryCurrency defines model for CardWriteRequest.SecondaryCurrency.
+type CardWriteRequest_SecondaryCurrency struct {
 	union json.RawMessage
 }
 
@@ -1485,6 +1885,37 @@ type CategoryMoveJob struct {
 // * `failed` - Failed
 type CategoryMoveJobStatusEnum string
 
+// CategoryMovePlan What the confirm dialog renders. Mirrors services.CategoryMovePlan.
+type CategoryMovePlan struct {
+	AccountlessRows           int      `json:"accountless_rows"`
+	Accounts                  *string  `json:"accounts,omitempty"`
+	Blocked                   *string  `json:"blocked,omitempty"`
+	Categories                *string  `json:"categories,omitempty"`
+	ExpenseCount              int      `json:"expense_count"`
+	InstallmentPlansCleared   int      `json:"installment_plans_cleared"`
+	IsClean                   bool     `json:"is_clean"`
+	NameCollisions            []string `json:"name_collisions"`
+	NeedsDecision             bool     `json:"needs_decision"`
+	RecurringTemplatesCleared int      `json:"recurring_templates_cleared"`
+	RulesTravelling           int      `json:"rules_travelling"`
+	SourceHousehold           *string  `json:"source_household,omitempty"`
+	Tags                      *string  `json:"tags,omitempty"`
+	TargetHousehold           *string  `json:"target_household,omitempty"`
+}
+
+// CategoryMoveRequestRequest Body for POST /households/{src}/categories/{id}/move/.
+//
+// Only CHOICES cross the wire — never the resolved plan. The commit re-derives
+// everything from these inputs, which is what makes it impossible for a stale
+// dialog to commit outcomes the server never agreed to.
+type CategoryMoveRequestRequest struct {
+	AccountMappings   *map[string]*string `json:"account_mappings,omitempty"`
+	DryRun            *bool               `json:"dry_run,omitempty"`
+	IdempotencyKey    string              `json:"idempotency_key"`
+	TargetHouseholdId string              `json:"target_household_id"`
+	TargetParentId    *string             `json:"target_parent_id"`
+}
+
 // CategoryReorderItemRequest defines model for CategoryReorderItemRequest.
 type CategoryReorderItemRequest struct {
 	Id        string  `json:"id"`
@@ -1577,6 +2008,23 @@ type CategoryRuleRequest struct {
 	Operator *OperatorEnum `json:"operator,omitempty"`
 	Priority *int          `json:"priority,omitempty"`
 	Value    string        `json:"value"`
+}
+
+// CategorySuggestion defines model for CategorySuggestion.
+type CategorySuggestion struct {
+	AiLimit       *SuggestionLimit           `json:"ai_limit,omitempty"`
+	CategoryEmoji *string                    `json:"category_emoji"`
+	CategoryId    *string                    `json:"category_id"`
+	CategoryName  *string                    `json:"category_name"`
+	Confidence    *float64                   `json:"confidence"`
+	MatchedRuleId *string                    `json:"matched_rule_id"`
+	Source        *CategorySuggestion_Source `json:"source"`
+	Warnings      *[]string                  `json:"warnings,omitempty"`
+}
+
+// CategorySuggestion_Source defines model for CategorySuggestion.Source.
+type CategorySuggestion_Source struct {
+	union json.RawMessage
 }
 
 // Country806Enum * `UY` - Uruguay
@@ -1956,6 +2404,11 @@ type DeletedCount struct {
 	Deleted int `json:"deleted"`
 }
 
+// DescriptionSuggestion defines model for DescriptionSuggestion.
+type DescriptionSuggestion struct {
+	Description string `json:"description"`
+}
+
 // DisplayCurrency43eEnum * `UYU` - UYU
 // * `USD` - USD
 // * `EUR` - EUR
@@ -1970,6 +2423,37 @@ type DrawdownResult struct {
 	Shortfall                  float64  `json:"shortfall"`
 	YearsNeeded                *float64 `json:"yearsNeeded"`
 	YearsPortfolioWouldLast    *float64 `json:"yearsPortfolioWouldLast"`
+}
+
+// EventInputRequest defines model for EventInputRequest.
+type EventInputRequest struct {
+	ClosesAt time.Time `json:"closes_at"`
+
+	// Currency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	Currency    DashboardCurrency3e8Enum `json:"currency"`
+	Name        string                   `json:"name"`
+	Participant PersonInputRequest       `json:"participant"`
+	StartsAt    time.Time                `json:"starts_at"`
+	Zone        string                   `json:"zone"`
 }
 
 // ExchangeRate defines model for ExchangeRate.
@@ -2128,6 +2612,20 @@ type ExpenseListResponse struct {
 // ExpenseListResponse0 defines model for .
 type ExpenseListResponse0 = []Expense
 
+// ExpenseMoveRequestRequest Body for POST /households/{src}/expenses/{id}/move/.
+//
+// Only CHOICES cross the wire — never the resolved plan. The commit re-derives
+// everything from these three inputs, which is what makes it impossible for a
+// stale dialog to commit outcomes the server never agreed to.
+type ExpenseMoveRequestRequest struct {
+	DryRun              *bool   `json:"dry_run,omitempty"`
+	IdempotencyKey      string  `json:"idempotency_key"`
+	MoveInstallmentPlan *bool   `json:"move_installment_plan,omitempty"`
+	TargetAccountId     *string `json:"target_account_id"`
+	TargetCategoryId    *string `json:"target_category_id"`
+	TargetHouseholdId   string  `json:"target_household_id"`
+}
+
 // ExpensePage defines model for ExpensePage.
 type ExpensePage struct {
 	Count    int       `json:"count"`
@@ -2214,6 +2712,27 @@ type ExposureWatch struct {
 // ExposureWatchKindEnum * `ticker` - Ticker
 // * `theme` - Theme
 type ExposureWatchKindEnum string
+
+// ExposureWatchRequest A user's look-through avoid-list entry (a ticker or a theme to be warned of).
+//
+// “value“ is normalised on the model (tickers upper-cased, themes lower-cased),
+// so the client can send it in any case.
+type ExposureWatchRequest struct {
+	IsActive *bool `json:"is_active,omitempty"`
+
+	// Kind * `ticker` - Ticker
+	// * `theme` - Theme
+	Kind  ExposureWatchKindEnum `json:"kind"`
+	Label *string               `json:"label,omitempty"`
+
+	// Value Ticker symbol (e.g. PEP) or theme slug (e.g. armament).
+	Value string `json:"value"`
+}
+
+// FamilyEnum * `evm` - EVM
+// * `solana` - Solana
+// * `tron` - TRON
+type FamilyEnum string
 
 // ForeignCurrencyTargetEnum * `primary` - Primary currency
 // * `secondary` - Secondary currency
@@ -2495,15 +3014,80 @@ type InstitutionSummary struct {
 	Name    string  `json:"name"`
 }
 
+// Kind005Enum * `expense` - Expense
+// * `income` - Income
+type Kind005Enum string
+
+// Kind0c2Enum * `direct` - Direct
+// * `forward` - Forward
+type Kind0c2Enum string
+
 // LinkedAccount defines model for LinkedAccount.
 type LinkedAccount struct {
 	Id   string `json:"id"`
 	Name string `json:"name"`
 }
 
+// LinkedAssetSummary defines model for LinkedAssetSummary.
+type LinkedAssetSummary struct {
+	// AssetId Asset id (`ast_…`).
+	AssetId     string `json:"asset_id"`
+	BucketEmoji string `json:"bucket_emoji"`
+
+	// BucketId Bucket id (`bkt_…`).
+	BucketId   string `json:"bucket_id"`
+	BucketName string `json:"bucket_name"`
+	Name       string `json:"name"`
+
+	// PortfolioId Portfolio id (`prt_…`).
+	PortfolioId   string `json:"portfolio_id"`
+	PortfolioName string `json:"portfolio_name"`
+}
+
+// Mailbox defines model for Mailbox.
+type Mailbox struct {
+	Address         *openapi_types.Email `json:"address"`
+	Available       bool                 `json:"available"`
+	CreationMode    string               `json:"creation_mode"`
+	DefaultAccount  *string              `json:"default_account"`
+	Enabled         bool                 `json:"enabled"`
+	FeatureEnabled  bool                 `json:"feature_enabled"`
+	Id              *string              `json:"id"`
+	PremiumEntitled bool                 `json:"premium_entitled"`
+	Usage           CaptureUsage         `json:"usage"`
+}
+
+// MailboxSettingsCreationModeEnum * `confirm` - Confirm
+// * `auto` - Automatic
+type MailboxSettingsCreationModeEnum string
+
+// MailboxSettingsRequest defines model for MailboxSettingsRequest.
+type MailboxSettingsRequest struct {
+	// CreationMode * `confirm` - Confirm
+	// * `auto` - Automatic
+	CreationMode   *MailboxSettingsCreationModeEnum `json:"creation_mode,omitempty"`
+	DefaultAccount *string                          `json:"default_account"`
+	Enabled        *bool                            `json:"enabled,omitempty"`
+}
+
+// MilestoneIdEnum * `first_transaction` - first_transaction
+// * `connect_messaging` - connect_messaging
+// * `create_budget` - create_budget
+// * `create_recurring` - create_recurring
+// * `create_portfolio` - create_portfolio
+type MilestoneIdEnum string
+
 // ModeEnum * `existing` - existing
 // * `create` - create
 type ModeEnum string
+
+// MoveDestination defines model for MoveDestination.
+type MoveDestination struct {
+	Buckets  []BucketList `json:"buckets"`
+	Id       string       `json:"id"`
+	IsShared bool         `json:"is_shared"`
+	Name     string       `json:"name"`
+}
 
 // NetWorthPoint defines model for NetWorthPoint.
 type NetWorthPoint struct {
@@ -2643,6 +3227,129 @@ type PatchedBucketListRequest struct {
 	SortOrder  *int            `json:"sort_order,omitempty"`
 }
 
+// PatchedCaptureUpdateRequest defines model for PatchedCaptureUpdateRequest.
+type PatchedCaptureUpdateRequest struct {
+	Account  *string `json:"account"`
+	Amount   *string `json:"amount,omitempty"`
+	Category *string `json:"category"`
+
+	// Currency * `UYU` - UYU
+	// * `USD` - USD
+	// * `EUR` - EUR
+	// * `BRL` - BRL
+	// * `GBP` - GBP
+	// * `ARS` - ARS
+	// * `UI` - UI
+	// * `CLP` - CLP
+	// * `COP` - COP
+	// * `MXN` - MXN
+	// * `PEN` - PEN
+	// * `PYG` - PYG
+	// * `BOB` - BOB
+	// * `VES` - VES
+	// * `GTQ` - GTQ
+	// * `HNL` - HNL
+	// * `CRC` - CRC
+	// * `NIO` - NIO
+	// * `PAB` - PAB
+	// * `DOP` - DOP
+	Currency    *Currency595Enum    `json:"currency,omitempty"`
+	Description *string             `json:"description,omitempty"`
+	ExpenseDate *openapi_types.Date `json:"expense_date,omitempty"`
+
+	// Kind * `expense` - Expense
+	// * `income` - Income
+	Kind     *Kind005Enum `json:"kind,omitempty"`
+	Revision *int         `json:"revision,omitempty"`
+}
+
+// PatchedCardWriteRequest defines model for PatchedCardWriteRequest.
+type PatchedCardWriteRequest struct {
+	AccountHolder *string `json:"account_holder,omitempty"`
+	CashLimit     *string `json:"cash_limit,omitempty"`
+	ClosingDay    *int    `json:"closing_day,omitempty"`
+
+	// ForeignCurrencyTarget * `primary` - Primary currency
+	// * `secondary` - Secondary currency
+	ForeignCurrencyTarget *ForeignCurrencyTargetEnum        `json:"foreign_currency_target,omitempty"`
+	InstallmentLimit      *string                           `json:"installment_limit"`
+	Institution           *string                           `json:"institution"`
+	LastFour              *PatchedCardWriteRequest_LastFour `json:"last_four,omitempty"`
+
+	// LimitCurrency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	LimitCurrency    *DashboardCurrency3e8Enum        `json:"limit_currency,omitempty"`
+	Name             *string                          `json:"name,omitempty"`
+	Network          *PatchedCardWriteRequest_Network `json:"network,omitempty"`
+	PrimaryAccountId *string                          `json:"primary_account_id"`
+
+	// PrimaryCurrency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	PrimaryCurrency      *DashboardCurrency3e8Enum                  `json:"primary_currency,omitempty"`
+	PrimaryOpeningDebt   *string                                    `json:"primary_opening_debt,omitempty"`
+	SecondaryAccountId   *string                                    `json:"secondary_account_id"`
+	SecondaryCurrency    *PatchedCardWriteRequest_SecondaryCurrency `json:"secondary_currency"`
+	SecondaryOpeningDebt *string                                    `json:"secondary_opening_debt,omitempty"`
+	SharedLimit          *bool                                      `json:"shared_limit,omitempty"`
+}
+
+// PatchedCardWriteRequestLastFour0 defines model for .
+type PatchedCardWriteRequestLastFour0 = string
+
+// PatchedCardWriteRequestLastFour1 defines model for .
+type PatchedCardWriteRequestLastFour1 = string
+
+// PatchedCardWriteRequest_LastFour defines model for PatchedCardWriteRequest.LastFour.
+type PatchedCardWriteRequest_LastFour struct {
+	union json.RawMessage
+}
+
+// PatchedCardWriteRequest_Network defines model for PatchedCardWriteRequest.Network.
+type PatchedCardWriteRequest_Network struct {
+	union json.RawMessage
+}
+
+// PatchedCardWriteRequest_SecondaryCurrency defines model for PatchedCardWriteRequest.SecondaryCurrency.
+type PatchedCardWriteRequest_SecondaryCurrency struct {
+	union json.RawMessage
+}
+
 // PatchedCategoryBudgetRequest defines model for PatchedCategoryBudgetRequest.
 type PatchedCategoryBudgetRequest struct {
 	Amount   *string `json:"amount,omitempty"`
@@ -2749,6 +3456,43 @@ type PatchedExpenseRequest struct {
 	TransactionType *ExpenseTransactionTypeEnum `json:"transaction_type,omitempty"`
 }
 
+// PatchedExposureWatchRequest A user's look-through avoid-list entry (a ticker or a theme to be warned of).
+//
+// “value“ is normalised on the model (tickers upper-cased, themes lower-cased),
+// so the client can send it in any case.
+type PatchedExposureWatchRequest struct {
+	IsActive *bool `json:"is_active,omitempty"`
+
+	// Kind * `ticker` - Ticker
+	// * `theme` - Theme
+	Kind  *ExposureWatchKindEnum `json:"kind,omitempty"`
+	Label *string                `json:"label,omitempty"`
+
+	// Value Ticker symbol (e.g. PEP) or theme slug (e.g. armament).
+	Value *string `json:"value,omitempty"`
+}
+
+// PatchedGuidanceActionRequest defines model for PatchedGuidanceActionRequest.
+type PatchedGuidanceActionRequest struct {
+	// Action * `enroll` - enroll
+	// * `finish_orientation` - finish_orientation
+	// * `skip_orientation` - skip_orientation
+	// * `collapse_checklist` - collapse_checklist
+	// * `expand_checklist` - expand_checklist
+	// * `acknowledge_completion` - acknowledge_completion
+	// * `dismiss_milestone` - dismiss_milestone
+	// * `restore_milestone` - restore_milestone
+	Action *ActionEnum `json:"action,omitempty"`
+
+	// MilestoneId * `first_transaction` - first_transaction
+	// * `connect_messaging` - connect_messaging
+	// * `create_budget` - create_budget
+	// * `create_recurring` - create_recurring
+	// * `create_portfolio` - create_portfolio
+	MilestoneId *MilestoneIdEnum `json:"milestone_id,omitempty"`
+	Version     *int             `json:"version,omitempty"`
+}
+
 // PatchedHouseholdRequest defines model for PatchedHouseholdRequest.
 type PatchedHouseholdRequest struct {
 	DefaultAccountsByCurrency *map[string]string `json:"default_accounts_by_currency,omitempty"`
@@ -2780,6 +3524,13 @@ type PatchedHouseholdRequest struct {
 	UseBuiltinCategoryRules *bool                     `json:"use_builtin_category_rules,omitempty"`
 }
 
+// PatchedInstallmentCuotaUpdateRequest defines model for PatchedInstallmentCuotaUpdateRequest.
+type PatchedInstallmentCuotaUpdateRequest struct {
+	Amount      *string             `json:"amount,omitempty"`
+	Date        *openapi_types.Date `json:"date,omitempty"`
+	Description *string             `json:"description,omitempty"`
+}
+
 // PatchedInstallmentPlanUpdateRequest Body for PATCH /households/<hh>/installment-plans/<id>/.
 //
 // “amount“ is the BASE purchase amount, exactly as on create — never a
@@ -2799,6 +3550,15 @@ type PatchedInstallmentPlanUpdateRequest struct {
 	Category    *string `json:"category"`
 	Currency    *string `json:"currency,omitempty"`
 	Description *string `json:"description,omitempty"`
+}
+
+// PatchedMailboxSettingsRequest defines model for PatchedMailboxSettingsRequest.
+type PatchedMailboxSettingsRequest struct {
+	// CreationMode * `confirm` - Confirm
+	// * `auto` - Automatic
+	CreationMode   *MailboxSettingsCreationModeEnum `json:"creation_mode,omitempty"`
+	DefaultAccount *string                          `json:"default_account"`
+	Enabled        *bool                            `json:"enabled,omitempty"`
 }
 
 // PatchedPortfolioListRequest Adds the caller's effective “permission“ on a portfolio.
@@ -2867,6 +3627,15 @@ type PatchedPublicAccountGroupRequest struct {
 	Emoji     *string `json:"emoji,omitempty"`
 	Name      *string `json:"name,omitempty"`
 	SortOrder *int    `json:"sort_order,omitempty"`
+}
+
+// PatchedPublicAccountPageRequest Authenticated management serializer for a user's public account pages.
+type PatchedPublicAccountPageRequest struct {
+	AccountIds  *[]string `json:"account_ids,omitempty"`
+	Description *string   `json:"description,omitempty"`
+	IsActive    *bool     `json:"is_active,omitempty"`
+	Slug        *string   `json:"slug,omitempty"`
+	Title       *string   `json:"title,omitempty"`
 }
 
 // PatchedPublicAccountWriteRequest defines model for PatchedPublicAccountWriteRequest.
@@ -3086,12 +3855,83 @@ type PatchedRecurringExpenseRequest struct {
 	TransactionType *RecurringExpenseTransactionTypeEnum `json:"transaction_type,omitempty"`
 }
 
+// PatchedSavedViewRequest defines model for PatchedSavedViewRequest.
+type PatchedSavedViewRequest struct {
+	Config *struct {
+		Account    *string `json:"account,omitempty"`
+		AllHistory *bool   `json:"allHistory,omitempty"`
+		Category   *string `json:"category,omitempty"`
+		Kind       *string `json:"kind,omitempty"`
+		Ordering   *string `json:"ordering,omitempty"`
+		Q          *string `json:"q,omitempty"`
+		Type       *string `json:"type,omitempty"`
+	} `json:"config,omitempty"`
+	Name *string `json:"name,omitempty"`
+}
+
+// PatchedSourceSettingsRequest defines model for PatchedSourceSettingsRequest.
+type PatchedSourceSettingsRequest struct {
+	Address        *openapi_types.Email `json:"address,omitempty"`
+	AllowAutomatic *bool                `json:"allow_automatic,omitempty"`
+	DefaultAccount *string              `json:"default_account"`
+	Enabled        *bool                `json:"enabled,omitempty"`
+
+	// Kind * `direct` - Direct
+	// * `forward` - Forward
+	Kind *Kind0c2Enum `json:"kind,omitempty"`
+}
+
 // PatchedUpdateMemberRoleRequest defines model for PatchedUpdateMemberRoleRequest.
 type PatchedUpdateMemberRoleRequest struct {
 	// Role * `admin` - admin
 	// * `editor` - editor
 	// * `viewer` - viewer
 	Role *Role43bEnum `json:"role,omitempty"`
+}
+
+// PatchedWalletIntegrationRequest defines model for PatchedWalletIntegrationRequest.
+type PatchedWalletIntegrationRequest struct {
+	IsActive     *bool                   `json:"is_active,omitempty"`
+	WalletInputs *[]WalletAddressRequest `json:"wallet_inputs,omitempty"`
+}
+
+// PaymentAllocationEnum * `fifo` - fifo
+type PaymentAllocationEnum string
+
+// PendingInstallmentPlan Bounded schedule projection; never fetches or serializes Expense history.
+type PendingInstallmentPlan struct {
+	Account     *string                   `json:"account"`
+	AccountName *string                   `json:"account_name"`
+	Count       *int                      `json:"count,omitempty"`
+	Currency    *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Description *string                   `json:"description,omitempty"`
+	Household   *string                   `json:"household,omitempty"`
+	Id          *string                   `json:"id,omitempty"`
+	IsActive    *bool                     `json:"is_active,omitempty"`
+	Schedule    *string                   `json:"schedule,omitempty"`
+}
+
+// PendingInstallmentPlanPage defines model for PendingInstallmentPlanPage.
+type PendingInstallmentPlanPage struct {
+	Count    int                      `json:"count"`
+	Next     *string                  `json:"next"`
+	Previous *string                  `json:"previous"`
+	Results  []PendingInstallmentPlan `json:"results"`
+}
+
+// PermissionEnum * `view` - View
+// * `edit` - Edit
+type PermissionEnum string
+
+// PersonInputLanguageEnum * `en` - en
+// * `es` - es
+// * `pt` - pt
+type PersonInputLanguageEnum string
+
+// PersonInputRequest defines model for PersonInputRequest.
+type PersonInputRequest struct {
+	Language *PersonInputLanguageEnum `json:"language,omitempty"`
+	Name     string                   `json:"name"`
 }
 
 // PlannedBudgetCategory defines model for PlannedBudgetCategory.
@@ -3273,6 +4113,28 @@ type PortfolioListRequest struct {
 	Emoji           *string                   `json:"emoji,omitempty"`
 	IsDefault       *bool                     `json:"is_default,omitempty"`
 	Name            string                    `json:"name"`
+}
+
+// PortfolioShare defines model for PortfolioShare.
+type PortfolioShare struct {
+	// CreatedAt Timestamp when this object was created
+	CreatedAt *time.Time `json:"created_at,omitempty"`
+	Id        *string    `json:"id,omitempty"`
+
+	// Permission * `view` - View
+	// * `edit` - Edit
+	Permission       *PermissionEnum `json:"permission,omitempty"`
+	Portfolio        *string         `json:"portfolio,omitempty"`
+	SharedWith       string          `json:"shared_with"`
+	SharedWithDetail *User           `json:"shared_with_detail,omitempty"`
+}
+
+// PortfolioShareRequest defines model for PortfolioShareRequest.
+type PortfolioShareRequest struct {
+	// Permission * `view` - View
+	// * `edit` - Edit
+	Permission *PermissionEnum `json:"permission,omitempty"`
+	SharedWith string          `json:"shared_with"`
 }
 
 // PortfolioTotals defines model for PortfolioTotals.
@@ -4256,6 +5118,32 @@ type PublicAccountGroupRequest struct {
 	SortOrder *int    `json:"sort_order,omitempty"`
 }
 
+// PublicAccountPage Authenticated management serializer for a user's public account pages.
+type PublicAccountPage struct {
+	Accounts *[]PublicPageAccount `json:"accounts,omitempty"`
+
+	// CreatedAt Timestamp when this object was created
+	CreatedAt   *time.Time `json:"created_at,omitempty"`
+	Description *string    `json:"description,omitempty"`
+	Id          *string    `json:"id,omitempty"`
+	IsActive    *bool      `json:"is_active,omitempty"`
+	PublicUrl   *string    `json:"public_url,omitempty"`
+	Slug        string     `json:"slug"`
+	Title       *string    `json:"title,omitempty"`
+
+	// UpdatedAt Timestamp when this object was last updated
+	UpdatedAt *time.Time `json:"updated_at,omitempty"`
+}
+
+// PublicAccountPageRequest Authenticated management serializer for a user's public account pages.
+type PublicAccountPageRequest struct {
+	AccountIds  *[]string `json:"account_ids,omitempty"`
+	Description *string   `json:"description,omitempty"`
+	IsActive    *bool     `json:"is_active,omitempty"`
+	Slug        string    `json:"slug"`
+	Title       *string   `json:"title,omitempty"`
+}
+
 // PublicAccountWriteAccountTypeEnum * `checking` - checking
 // * `savings` - savings
 // * `credit_card` - credit_card
@@ -4600,6 +5488,52 @@ type PublicFinancialInstitutionRequest_Country struct {
 	union json.RawMessage
 }
 
+// PublicPageAccount Account shape shown to the *authenticated owner* while editing a page.
+//
+// This is the management view (owner sees their own data), so it may include
+// the account number/holder. It is NOT used for the public endpoint.
+type PublicPageAccount struct {
+	AccountHolderDisplay *string `json:"account_holder_display,omitempty"`
+	AccountNumber        *string `json:"account_number,omitempty"`
+
+	// AccountType * `checking` - Checking
+	// * `savings` - Savings
+	// * `credit_card` - Credit Card
+	// * `loan` - Loan
+	// * `cash` - Cash
+	// * `investment` - Investment
+	// * `other` - Other
+	AccountType *AccountType621Enum `json:"account_type,omitempty"`
+
+	// Currency * `UYU` - Uruguayan Peso
+	// * `USD` - US Dollar
+	// * `EUR` - Euro
+	// * `BRL` - Brazilian Real
+	// * `GBP` - British Pound
+	// * `ARS` - Argentine Peso
+	// * `UI` - Unidad Indexada
+	// * `CLP` - Chilean Peso
+	// * `COP` - Colombian Peso
+	// * `MXN` - Mexican Peso
+	// * `PEN` - Peruvian Sol
+	// * `PYG` - Paraguayan Guaraní
+	// * `BOB` - Bolivian Boliviano
+	// * `VES` - Venezuelan Bolívar Soberano
+	// * `GTQ` - Guatemalan Quetzal
+	// * `HNL` - Honduran Lempira
+	// * `CRC` - Costa Rican Colón
+	// * `NIO` - Nicaraguan Córdoba
+	// * `PAB` - Panamanian Balboa
+	// * `DOP` - Dominican Peso
+	Currency          *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Emoji             *string                   `json:"emoji,omitempty"`
+	Household         string                    `json:"household"`
+	Id                *string                   `json:"id,omitempty"`
+	Institution       *string                   `json:"institution"`
+	InstitutionDetail *string                   `json:"institution_detail,omitempty"`
+	Name              string                    `json:"name"`
+}
+
 // PublicPortfolio Adds the caller's effective “permission“ on a portfolio.
 //
 // “owner“ when they own it, otherwise the share's own permission
@@ -4667,6 +5601,12 @@ type PublicTagRequest struct {
 	Color *string `json:"color,omitempty"`
 	Name  string  `json:"name"`
 }
+
+// ReasonEnum * `credits` - credits
+// * `member` - member
+// * `household` - household
+// * `unavailable` - unavailable
+type ReasonEnum string
 
 // RecurringExpense Adds read-only “brand_name“ / “brand_logo_url“ to a serializer.
 //
@@ -4865,6 +5805,25 @@ type RecurringOccurrenceSnoozeRequestRequest struct {
 // * `superseded` - Superseded
 type RecurringOccurrenceStatusEnum string
 
+// ResourceLimit defines model for ResourceLimit.
+type ResourceLimit struct {
+	CanAdd   bool    `json:"can_add"`
+	Limit    *int    `json:"limit"`
+	Period   *string `json:"period"`
+	Resource string  `json:"resource"`
+	Used     int     `json:"used"`
+}
+
+// ResourceStatus defines model for ResourceStatus.
+type ResourceStatus struct {
+	CanManage bool            `json:"can_manage"`
+	Enforced  bool            `json:"enforced"`
+	Limits    []ResourceLimit `json:"limits"`
+	Plan      string          `json:"plan"`
+	Scope     string          `json:"scope"`
+	ScopeId   string          `json:"scope_id"`
+}
+
 // RetirementResult defines model for RetirementResult.
 type RetirementResult struct {
 	AnnualExpenses               float64        `json:"annualExpenses"`
@@ -4956,6 +5915,20 @@ type SavedView struct {
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
 }
 
+// SavedViewRequest defines model for SavedViewRequest.
+type SavedViewRequest struct {
+	Config *struct {
+		Account    *string `json:"account,omitempty"`
+		AllHistory *bool   `json:"allHistory,omitempty"`
+		Category   *string `json:"category,omitempty"`
+		Kind       *string `json:"kind,omitempty"`
+		Ordering   *string `json:"ordering,omitempty"`
+		Q          *string `json:"q,omitempty"`
+		Type       *string `json:"type,omitempty"`
+	} `json:"config,omitempty"`
+	Name string `json:"name"`
+}
+
 // Scope625Enum * `monthly` - monthly
 // * `yearly` - yearly
 type Scope625Enum string
@@ -4969,10 +5942,58 @@ type Scope6feEnum string
 // * `cash_out` - cash_out
 type Side071Enum string
 
+// Source defines model for Source.
+type Source struct {
+	Address        openapi_types.Email `json:"address"`
+	AllowAutomatic *bool               `json:"allow_automatic,omitempty"`
+	DefaultAccount *string             `json:"default_account"`
+	Enabled        *bool               `json:"enabled,omitempty"`
+	Id             *string             `json:"id,omitempty"`
+
+	// Kind * `direct` - Direct
+	// * `forward` - Forward
+	Kind Kind0c2Enum `json:"kind"`
+}
+
+// SourceEnum * `user_rule` - user_rule
+// * `ramon` - ramon
+// * `ai` - ai
+type SourceEnum string
+
+// SourceSettingsRequest defines model for SourceSettingsRequest.
+type SourceSettingsRequest struct {
+	Address        openapi_types.Email `json:"address"`
+	AllowAutomatic *bool               `json:"allow_automatic,omitempty"`
+	DefaultAccount *string             `json:"default_account"`
+	Enabled        *bool               `json:"enabled,omitempty"`
+
+	// Kind * `direct` - Direct
+	// * `forward` - Forward
+	Kind Kind0c2Enum `json:"kind"`
+}
+
 // Status1d1Enum * `ok` - ok
 // * `warning` - warning
 // * `over` - over
 type Status1d1Enum string
+
+// SuggestionLimit defines model for SuggestionLimit.
+type SuggestionLimit struct {
+	ProCredits *int `json:"pro_credits,omitempty"`
+
+	// Reason * `credits` - credits
+	// * `member` - member
+	// * `household` - household
+	// * `unavailable` - unavailable
+	Reason  ReasonEnum `json:"reason"`
+	RenewAt *time.Time `json:"renew_at,omitempty"`
+}
+
+// SyncStatusEnum * `idle` - Idle
+// * `syncing` - Syncing
+// * `success` - Success
+// * `error` - Error
+type SyncStatusEnum string
 
 // Tag defines model for Tag.
 type Tag struct {
@@ -5093,6 +6114,49 @@ type User struct {
 // * `redacted` - redacted
 type VisibilityEnum string
 
+// WalletAddress defines model for WalletAddress.
+type WalletAddress struct {
+	Address string `json:"address"`
+
+	// Family * `evm` - EVM
+	// * `solana` - Solana
+	// * `tron` - TRON
+	Family        FamilyEnum   `json:"family"`
+	Id            *string      `json:"id,omitempty"`
+	Label         string       `json:"label"`
+	NetworkStatus *interface{} `json:"network_status,omitempty"`
+	Networks      []string     `json:"networks"`
+}
+
+// WalletAddressRequest defines model for WalletAddressRequest.
+type WalletAddressRequest struct {
+	Address string `json:"address"`
+
+	// Family * `evm` - EVM
+	// * `solana` - Solana
+	// * `tron` - TRON
+	Family   FamilyEnum `json:"family"`
+	Label    string     `json:"label"`
+	Networks []string   `json:"networks"`
+}
+
+// WalletIntegration defines model for WalletIntegration.
+type WalletIntegration struct {
+	ErrorMessage  *string         `json:"error_message,omitempty"`
+	Id            *string         `json:"id,omitempty"`
+	IsActive      *bool           `json:"is_active,omitempty"`
+	LastSyncAt    *time.Time      `json:"last_sync_at"`
+	SyncStartedAt *time.Time      `json:"sync_started_at"`
+	SyncStatus    *SyncStatusEnum `json:"sync_status,omitempty"`
+	WalletInputs  []WalletAddress `json:"wallet_inputs"`
+}
+
+// WalletIntegrationRequest defines model for WalletIntegrationRequest.
+type WalletIntegrationRequest struct {
+	IsActive     *bool                  `json:"is_active,omitempty"`
+	WalletInputs []WalletAddressRequest `json:"wallet_inputs"`
+}
+
 // DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams defines parameters for DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet.
 type DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams struct {
 	// Q Search transaction descriptions.
@@ -5111,6 +6175,26 @@ type DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams struct {
 // DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide defines parameters for DaikuAssetsIdCashflowsCfPkTransactionLinkDelete.
 type DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide string
 
+// DaikuAssetsIdValueDaysGetParams defines parameters for DaikuAssetsIdValueDaysGet.
+type DaikuAssetsIdValueDaysGetParams struct {
+	Limit  *int    `form:"limit,omitempty" json:"limit,omitempty"`
+	Cursor *string `form:"cursor,omitempty" json:"cursor,omitempty"`
+}
+
+// DaikuAssetsIdValueSeriesGetParams defines parameters for DaikuAssetsIdValueSeriesGet.
+type DaikuAssetsIdValueSeriesGetParams struct {
+	Period *int `form:"period,omitempty" json:"period,omitempty"`
+}
+
+// DaikuBillingResourceLimitsGetParams defines parameters for DaikuBillingResourceLimitsGet.
+type DaikuBillingResourceLimitsGetParams struct {
+	// HouseholdId Household capacity; mutually exclusive with portfolio_id.
+	HouseholdId *string `form:"household_id,omitempty" json:"household_id,omitempty"`
+
+	// PortfolioId Portfolio capacity; mutually exclusive with household_id.
+	PortfolioId *string `form:"portfolio_id,omitempty" json:"portfolio_id,omitempty"`
+}
+
 // DaikuBucketsBucketPkAssetsGetParams defines parameters for DaikuBucketsBucketPkAssetsGet.
 type DaikuBucketsBucketPkAssetsGetParams struct {
 	// Archived Default: active records. `true`: archived only; `all`: both.
@@ -5127,6 +6211,138 @@ type DaikuExchangeRatesGetParams struct {
 
 	// HistoryDays Return daily rates for 1–90 calendar days ending on the latest available date. Cannot be combined with date.
 	HistoryDays *int `form:"history_days,omitempty" json:"history_days,omitempty"`
+}
+
+// DaikuFinanceBcuQuoteGetParams defines parameters for DaikuFinanceBcuQuoteGet.
+type DaikuFinanceBcuQuoteGetParams struct {
+	Currency    string  `form:"currency" json:"currency"`
+	Date        string  `form:"date" json:"date"`
+	Fallback    *string `form:"fallback,omitempty" json:"fallback,omitempty"`
+	ExpressedAs *string `form:"expressed_as,omitempty" json:"expressed_as,omitempty"`
+	Criterion   *string `form:"criterion,omitempty" json:"criterion,omitempty"`
+	Rate        *string `form:"rate,omitempty" json:"rate,omitempty"`
+}
+
+// DaikuFinanceEventsIdPostJSONBody defines parameters for DaikuFinanceEventsIdPost.
+type DaikuFinanceEventsIdPostJSONBody struct {
+	Action        DaikuFinanceEventsIdPostJSONBodyAction `json:"action"`
+	Amount        *string                                `json:"amount,omitempty"`
+	ClosesAt      *string                                `json:"closes_at,omitempty"`
+	Description   *string                                `json:"description,omitempty"`
+	Id            *string                                `json:"id,omitempty"`
+	Included      *[]string                              `json:"included,omitempty"`
+	Language      *string                                `json:"language,omitempty"`
+	Name          *string                                `json:"name,omitempty"`
+	ParticipantId *string                                `json:"participant_id,omitempty"`
+	Payer         *string                                `json:"payer,omitempty"`
+	RequestId     *string                                `json:"request_id,omitempty"`
+	Version       *int                                   `json:"version,omitempty"`
+}
+
+// DaikuFinanceEventsIdPostJSONBodyAction defines parameters for DaikuFinanceEventsIdPost.
+type DaikuFinanceEventsIdPostJSONBodyAction string
+
+// DaikuFinanceEventsIdJoinPostJSONBody defines parameters for DaikuFinanceEventsIdJoinPost.
+type DaikuFinanceEventsIdJoinPostJSONBody struct {
+	Action   DaikuFinanceEventsIdJoinPostJSONBodyAction `json:"action"`
+	Language *string                                    `json:"language,omitempty"`
+	Name     string                                     `json:"name"`
+	Token    string                                     `json:"token"`
+}
+
+// DaikuFinanceEventsIdJoinPostJSONBodyAction defines parameters for DaikuFinanceEventsIdJoinPost.
+type DaikuFinanceEventsIdJoinPostJSONBodyAction string
+
+// DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost.
+type DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONBody struct {
+	LinkedAsset string `json:"linked_asset"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost.
+type DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONBody struct {
+	Ids []string `json:"ids"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesCommitPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONBody struct {
+	AccountMappings  *string `json:"account_mappings,omitempty"`
+	CategoryMappings *string `json:"category_mappings,omitempty"`
+	ContentBase64    *string `json:"content_base64,omitempty"`
+	ContentType      *string `json:"content_type,omitempty"`
+	DateFrom         *string `json:"date_from,omitempty"`
+	DateTo           *string `json:"date_to,omitempty"`
+	DefaultAccountId *string `json:"default_account_id,omitempty"`
+	DefaultCurrency  *string `json:"default_currency,omitempty"`
+	DraftId          *string `json:"draft_id,omitempty"`
+	Filename         *string `json:"filename,omitempty"`
+	Source           *string `json:"source,omitempty"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesDetectPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONBody struct {
+	ContentBase64 string  `json:"content_base64"`
+	ContentType   *string `json:"content_type,omitempty"`
+	Filename      string  `json:"filename"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONBody struct {
+	ContentBase64           string  `json:"content_base64"`
+	ContentType             *string `json:"content_type,omitempty"`
+	Filename                string  `json:"filename"`
+	Source                  *string `json:"source,omitempty"`
+	SupportsSourceSelection *string `json:"supports_source_selection,omitempty"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONBody struct {
+	ContentBase64 string  `json:"content_base64"`
+	ContentType   *string `json:"content_type,omitempty"`
+	Filename      string  `json:"filename"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost.
+type DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONBody struct {
+	ContentBase64 string  `json:"content_base64"`
+	ContentType   *string `json:"content_type,omitempty"`
+	Filename      string  `json:"filename"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONBody struct {
+	AccountBalances   *string `json:"account_balances,omitempty"`
+	AccountMappings   *string `json:"account_mappings,omitempty"`
+	CategoryMappings  *string `json:"category_mappings,omitempty"`
+	ContentBase64     string  `json:"content_base64"`
+	ContentType       *string `json:"content_type,omitempty"`
+	DateFrom          *string `json:"date_from,omitempty"`
+	DateTo            *string `json:"date_to,omitempty"`
+	DefaultCurrency   *string `json:"default_currency,omitempty"`
+	Filename          string  `json:"filename"`
+	IgnoreAccountData *string `json:"ignore_account_data,omitempty"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost.
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONBody struct {
+	ContentBase64 string  `json:"content_base64"`
+	ContentType   *string `json:"content_type,omitempty"`
+	Filename      string  `json:"filename"`
+}
+
+// DaikuFinanceHouseholdsHouseholdPkInvitePostJSONBody defines parameters for DaikuFinanceHouseholdsHouseholdPkInvitePost.
+type DaikuFinanceHouseholdsHouseholdPkInvitePostJSONBody struct {
+	Email string `json:"email"`
+	Role  string `json:"role"`
+}
+
+// DaikuFinanceInvitationsAcceptPostJSONBody defines parameters for DaikuFinanceInvitationsAcceptPost.
+type DaikuFinanceInvitationsAcceptPostJSONBody struct {
+	Token string `json:"token"`
+}
+
+// DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONBody defines parameters for DaikuFinancePortfoliosPortfolioPkConnectionsPost.
+type DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONBody struct {
+	Connection string `json:"connection"`
 }
 
 // DaikuHouseholdsGetParams defines parameters for DaikuHouseholdsGet.
@@ -5158,6 +6374,17 @@ type DaikuHouseholdsHouseholdPkAccountsBulkPostJSONBody = []PublicAccountWriteRe
 
 // DaikuHouseholdsHouseholdPkAccountsReorderPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkAccountsReorderPost.
 type DaikuHouseholdsHouseholdPkAccountsReorderPostJSONBody = []AccountReorderItemRequest
+
+// DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost.
+type DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONBody struct {
+	BucketId    *string `json:"bucket_id,omitempty"`
+	PortfolioId string  `json:"portfolio_id"`
+}
+
+// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONBody defines parameters for DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch.
+type DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONBody struct {
+	BucketId string `json:"bucket_id"`
+}
 
 // DaikuHouseholdsHouseholdPkBudgetsPlannedGetParams defines parameters for DaikuHouseholdsHouseholdPkBudgetsPlannedGet.
 type DaikuHouseholdsHouseholdPkBudgetsPlannedGetParams struct {
@@ -5205,8 +6432,20 @@ type DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived string
 // DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkCategoriesBulkPost.
 type DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONBody = []CategoryRequest
 
+// DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkCategoriesCopyFromPost.
+type DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONBody struct {
+	SourceHousehold string `json:"source_household"`
+}
+
 // DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkCategoriesReorderPost.
 type DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONBody = []CategoryReorderItemRequest
+
+// DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams defines parameters for DaikuHouseholdsHouseholdPkCategoryBudgetsGet.
+type DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams struct {
+	Category *string `form:"category,omitempty" json:"category,omitempty"`
+	Scope    *string `form:"scope,omitempty" json:"scope,omitempty"`
+	Year     *int    `form:"year,omitempty" json:"year,omitempty"`
+}
 
 // DaikuHouseholdsHouseholdPkExpensesGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesGet.
 type DaikuHouseholdsHouseholdPkExpensesGetParams struct {
@@ -5253,7 +6492,8 @@ type DaikuHouseholdsHouseholdPkExpensesGetParams struct {
 	Type *DaikuHouseholdsHouseholdPkExpensesGetParamsType `form:"type,omitempty" json:"type,omitempty"`
 
 	// Year Filter by year, e.g. 2026.
-	Year *int `form:"year,omitempty" json:"year,omitempty"`
+	Year       *int    `form:"year,omitempty" json:"year,omitempty"`
+	CreditCard *string `form:"credit_card,omitempty" json:"credit_card,omitempty"`
 }
 
 // DaikuHouseholdsHouseholdPkExpensesGetParamsCurrency defines parameters for DaikuHouseholdsHouseholdPkExpensesGet.
@@ -5262,16 +6502,111 @@ type DaikuHouseholdsHouseholdPkExpensesGetParamsCurrency string
 // DaikuHouseholdsHouseholdPkExpensesGetParamsType defines parameters for DaikuHouseholdsHouseholdPkExpensesGet.
 type DaikuHouseholdsHouseholdPkExpensesGetParamsType string
 
+// DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost.
+type DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONBody struct {
+	Account string `json:"account"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet.
+type DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams struct {
+	// Q At least two letters of a description.
+	Q    *string                                                                `form:"q,omitempty" json:"q,omitempty"`
+	Type *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType `form:"type,omitempty" json:"type,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType defines parameters for DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet.
+type DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParamsType string
+
+// DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet.
+type DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams struct {
+	Account  *string `form:"account,omitempty" json:"account,omitempty"`
+	Page     *int    `form:"page,omitempty" json:"page,omitempty"`
+	PageSize *int    `form:"page_size,omitempty" json:"page_size,omitempty"`
+	Q        *string `form:"q,omitempty" json:"q,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONBody defines parameters for DaikuHouseholdsHouseholdPkExpensesParseVoicePost.
+type DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONBody struct {
+	Transcript string `json:"transcript"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesStatsGet.
+type DaikuHouseholdsHouseholdPkExpensesStatsGetParams struct {
+	// DateFrom Inclusive range start; requires date_to. Overrides year/month.
+	DateFrom *openapi_types.Date `form:"date_from,omitempty" json:"date_from,omitempty"`
+
+	// DateTo Inclusive range end; requires date_from.
+	DateTo *openapi_types.Date `form:"date_to,omitempty" json:"date_to,omitempty"`
+
+	// Month Month 1–12, or `all` for the full year (defaults to current month).
+	Month *string `form:"month,omitempty" json:"month,omitempty"`
+
+	// Year Year, e.g. 2026 (defaults to current year).
+	Year   *int    `form:"year,omitempty" json:"year,omitempty"`
+	Rollup *string `form:"rollup,omitempty" json:"rollup,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet.
+type DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams struct {
+	Year          *int      `form:"year,omitempty" json:"year,omitempty"`
+	IncludeFuture *int      `form:"include_future,omitempty" json:"include_future,omitempty"`
+	Split         *string   `form:"split,omitempty" json:"split,omitempty"`
+	Tag           *[]string `form:"tag,omitempty" json:"tag,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet.
+type DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams struct {
+	Dimension *string   `form:"dimension,omitempty" json:"dimension,omitempty"`
+	Tag       *[]string `form:"tag,omitempty" json:"tag,omitempty"`
+	Months    *int      `form:"months,omitempty" json:"months,omitempty"`
+	End       *string   `form:"end,omitempty" json:"end,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesStatsTrendGet.
+type DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams struct {
+	Months *string `form:"months,omitempty" json:"months,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost.
+type DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONBody struct {
+	AllowAi         *bool   `json:"allow_ai,omitempty"`
+	Description     string  `json:"description"`
+	TransactionType *string `json:"transaction_type,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost.
+type DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONBody struct {
+	Description string `json:"description"`
+}
+
 // DaikuHouseholdsHouseholdPkExpensesIdDeleteParams defines parameters for DaikuHouseholdsHouseholdPkExpensesIdDelete.
 type DaikuHouseholdsHouseholdPkExpensesIdDeleteParams struct {
 	// Scope For a row that is part of an installment plan: 'this' (default) deletes only this cuota, 'future' deletes it and every later one and stops the plan from charging any more, 'plan' deletes the whole purchase. Ignored for ordinary rows.
 	Scope *string `form:"scope,omitempty" json:"scope,omitempty"`
 }
 
+// DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams defines parameters for DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet.
+type DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams struct {
+	WindowDays *int `form:"window_days,omitempty" json:"window_days,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams defines parameters for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete.
+type DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams struct {
+	Scope *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope `form:"scope,omitempty" json:"scope,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope defines parameters for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete.
+type DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParamsScope string
+
 // DaikuHouseholdsHouseholdPkInstitutionsGetParams defines parameters for DaikuHouseholdsHouseholdPkInstitutionsGet.
 type DaikuHouseholdsHouseholdPkInstitutionsGetParams struct {
 	// Country Narrow the predefined list to a single country (ISO alpha-2). Omit to return predefined institutions from every country.
 	Country *string `form:"country,omitempty" json:"country,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkMembersGetParams defines parameters for DaikuHouseholdsHouseholdPkMembersGet.
+type DaikuHouseholdsHouseholdPkMembersGetParams struct {
+	IncludeSuspended *bool `form:"include_suspended,omitempty" json:"include_suspended,omitempty"`
 }
 
 // DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParams defines parameters for DaikuHouseholdsHouseholdPkRecurringOccurrencesGet.
@@ -5303,6 +6638,18 @@ type DaikuPortfoliosExposureWatchesGetParams struct {
 	Search *string `form:"search,omitempty" json:"search,omitempty"`
 }
 
+// DaikuPortfoliosLinkableAssetsGetParams defines parameters for DaikuPortfoliosLinkableAssetsGet.
+type DaikuPortfoliosLinkableAssetsGetParams struct {
+	ExcludeAccount *string `form:"exclude_account,omitempty" json:"exclude_account,omitempty"`
+}
+
+// DaikuPortfoliosReportsCompositionGetParams defines parameters for DaikuPortfoliosReportsCompositionGet.
+type DaikuPortfoliosReportsCompositionGetParams struct {
+	Portfolio *string `form:"portfolio,omitempty" json:"portfolio,omitempty"`
+	Currency  *string `form:"currency,omitempty" json:"currency,omitempty"`
+	GroupBy   *string `form:"group_by,omitempty" json:"group_by,omitempty"`
+}
+
 // DaikuPortfoliosReportsCurrencyExposureGetParams defines parameters for DaikuPortfoliosReportsCurrencyExposureGet.
 type DaikuPortfoliosReportsCurrencyExposureGetParams struct {
 	// Currency Display currency. Defaults to USD.
@@ -5317,6 +6664,25 @@ type DaikuPortfoliosReportsCurrencyExposureGetParams struct {
 
 // DaikuPortfoliosReportsCurrencyExposureGetParamsCurrency defines parameters for DaikuPortfoliosReportsCurrencyExposureGet.
 type DaikuPortfoliosReportsCurrencyExposureGetParamsCurrency string
+
+// DaikuPortfoliosReportsExposureGetParams defines parameters for DaikuPortfoliosReportsExposureGet.
+type DaikuPortfoliosReportsExposureGetParams struct {
+	Portfolio *string `form:"portfolio,omitempty" json:"portfolio,omitempty"`
+	Currency  *string `form:"currency,omitempty" json:"currency,omitempty"`
+}
+
+// DaikuPortfoliosReportsHealthGetParams defines parameters for DaikuPortfoliosReportsHealthGet.
+type DaikuPortfoliosReportsHealthGetParams struct {
+	Portfolio *string `form:"portfolio,omitempty" json:"portfolio,omitempty"`
+	Currency  *string `form:"currency,omitempty" json:"currency,omitempty"`
+}
+
+// DaikuPortfoliosReportsInsightsSummaryPostJSONBody defines parameters for DaikuPortfoliosReportsInsightsSummaryPost.
+type DaikuPortfoliosReportsInsightsSummaryPostJSONBody struct {
+	Currency  *string `json:"currency,omitempty"`
+	Language  *string `json:"language,omitempty"`
+	Portfolio *string `json:"portfolio,omitempty"`
+}
 
 // DaikuPortfoliosReportsNetWorthGetParams defines parameters for DaikuPortfoliosReportsNetWorthGet.
 type DaikuPortfoliosReportsNetWorthGetParams struct {
@@ -5336,6 +6702,101 @@ type DaikuPortfoliosReportsNetWorthGetParams struct {
 // DaikuPortfoliosReportsNetWorthGetParamsCurrency defines parameters for DaikuPortfoliosReportsNetWorthGet.
 type DaikuPortfoliosReportsNetWorthGetParamsCurrency string
 
+// DaikuPortfoliosReportsNetworthBreakdownGetParams defines parameters for DaikuPortfoliosReportsNetworthBreakdownGet.
+type DaikuPortfoliosReportsNetworthBreakdownGetParams struct {
+	Currency *string `form:"currency,omitempty" json:"currency,omitempty"`
+	Period   *string `form:"period,omitempty" json:"period,omitempty"`
+}
+
+// DaikuPortfoliosReportsNetworthScopePutJSONBody defines parameters for DaikuPortfoliosReportsNetworthScopePut.
+type DaikuPortfoliosReportsNetworthScopePutJSONBody struct {
+	Included   bool   `json:"included"`
+	TargetId   string `json:"target_id"`
+	TargetType string `json:"target_type"`
+}
+
+// DaikuPortfoliosReportsNewsGetParams defines parameters for DaikuPortfoliosReportsNewsGet.
+type DaikuPortfoliosReportsNewsGetParams struct {
+	Portfolio *string `form:"portfolio,omitempty" json:"portfolio,omitempty"`
+	Currency  *string `form:"currency,omitempty" json:"currency,omitempty"`
+	Lang      *string `form:"lang,omitempty" json:"lang,omitempty"`
+}
+
+// DaikuPortfoliosIdTotalsGetParams defines parameters for DaikuPortfoliosIdTotalsGet.
+type DaikuPortfoliosIdTotalsGetParams struct {
+	DisplayCurrency *string `form:"display_currency,omitempty" json:"display_currency,omitempty"`
+}
+
+// DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams defines parameters for DaikuPortfoliosPortfolioPkScenariosIdCalculateGet.
+type DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams struct {
+	DisplayCurrency *string `form:"display_currency,omitempty" json:"display_currency,omitempty"`
+}
+
+// DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams defines parameters for DaikuPortfoliosPortfolioPkScenariosIdRetirementGet.
+type DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams struct {
+	DisplayCurrency *string  `form:"display_currency,omitempty" json:"display_currency,omitempty"`
+	WithdrawalRate  *float32 `form:"withdrawal_rate,omitempty" json:"withdrawal_rate,omitempty"`
+	ExpectedReturn  *float32 `form:"expected_return,omitempty" json:"expected_return,omitempty"`
+	LifeExpectancy  *float32 `form:"life_expectancy,omitempty" json:"life_expectancy,omitempty"`
+}
+
+// DaikuPricesCryptoBulkGetParams defines parameters for DaikuPricesCryptoBulkGet.
+type DaikuPricesCryptoBulkGetParams struct {
+	// Symbols Comma-separated crypto symbols, e.g. `BTC,ETH,SOL`.
+	Symbols string `form:"symbols" json:"symbols"`
+}
+
+// DaikuPricesCryptoQuoteGetParams defines parameters for DaikuPricesCryptoQuoteGet.
+type DaikuPricesCryptoQuoteGetParams struct {
+	// Symbol Crypto symbol, e.g. `BTC`.
+	Symbol string `form:"symbol" json:"symbol"`
+}
+
+// DaikuPricesCryptoSearchGetParams defines parameters for DaikuPricesCryptoSearchGet.
+type DaikuPricesCryptoSearchGetParams struct {
+	// Q Search text matched against crypto symbols and names.
+	Q string `form:"q" json:"q"`
+}
+
+// DaikuPricesHistoryGetParams defines parameters for DaikuPricesHistoryGet.
+type DaikuPricesHistoryGetParams struct {
+	// From Start date `YYYY-MM-DD` (defaults to one year ago).
+	From *openapi_types.Date `form:"from,omitempty" json:"from,omitempty"`
+
+	// Symbol Ticker symbol.
+	Symbol string `form:"symbol" json:"symbol"`
+}
+
+// DaikuPricesNewsGetParams defines parameters for DaikuPricesNewsGet.
+type DaikuPricesNewsGetParams struct {
+	// Lang UI language for localized news (`en`, `es`, `pt`; default `en`). Falls back to English when the localized feed is empty.
+	Lang *string `form:"lang,omitempty" json:"lang,omitempty"`
+
+	// Limit Max number of articles to return (1–20, default 8).
+	Limit *int `form:"limit,omitempty" json:"limit,omitempty"`
+
+	// Symbol Ticker symbol, e.g. `AAPL`.
+	Symbol string `form:"symbol" json:"symbol"`
+}
+
+// DaikuPricesQuoteGetParams defines parameters for DaikuPricesQuoteGet.
+type DaikuPricesQuoteGetParams struct {
+	// Symbol Ticker symbol, e.g. `AAPL`.
+	Symbol string `form:"symbol" json:"symbol"`
+}
+
+// DaikuPricesSearchGetParams defines parameters for DaikuPricesSearchGet.
+type DaikuPricesSearchGetParams struct {
+	// Q Search text matched against ticker symbols and company names.
+	Q string `form:"q" json:"q"`
+}
+
+// DaikuAccountPagesPostJSONRequestBody defines body for DaikuAccountPagesPost for application/json ContentType.
+type DaikuAccountPagesPostJSONRequestBody = PublicAccountPageRequest
+
+// DaikuAccountPagesIdPatchJSONRequestBody defines body for DaikuAccountPagesIdPatch for application/json ContentType.
+type DaikuAccountPagesIdPatchJSONRequestBody = PatchedPublicAccountPageRequest
+
 // DaikuAssetsIdCashflowsPostJSONRequestBody defines body for DaikuAssetsIdCashflowsPost for application/json ContentType.
 type DaikuAssetsIdCashflowsPostJSONRequestBody = AssetCashFlowRequest
 
@@ -5348,6 +6809,9 @@ type DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody = CashFlowLin
 // DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody defines body for DaikuAssetsIdCashflowsCfPkTransactionLinkPost for application/json ContentType.
 type DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody = CashFlowLinkCommandRequest
 
+// DaikuAssetsIdMovePostJSONRequestBody defines body for DaikuAssetsIdMovePost for application/json ContentType.
+type DaikuAssetsIdMovePostJSONRequestBody = AssetMoveRequestRequest
+
 // DaikuAssetsIdValueHistoryPostJSONRequestBody defines body for DaikuAssetsIdValueHistoryPost for application/json ContentType.
 type DaikuAssetsIdValueHistoryPostJSONRequestBody = AssetValueHistoryRequest
 
@@ -5359,6 +6823,57 @@ type DaikuBucketsBucketPkAssetsPostJSONRequestBody = PublicAssetRequest
 
 // DaikuBucketsBucketPkAssetsIdPatchJSONRequestBody defines body for DaikuBucketsBucketPkAssetsIdPatch for application/json ContentType.
 type DaikuBucketsBucketPkAssetsIdPatchJSONRequestBody = PatchedPublicAssetRequest
+
+// DaikuFinanceEventsPostJSONRequestBody defines body for DaikuFinanceEventsPost for application/json ContentType.
+type DaikuFinanceEventsPostJSONRequestBody = EventInputRequest
+
+// DaikuFinanceEventsIdPostJSONRequestBody defines body for DaikuFinanceEventsIdPost for application/json ContentType.
+type DaikuFinanceEventsIdPostJSONRequestBody DaikuFinanceEventsIdPostJSONBody
+
+// DaikuFinanceEventsIdJoinPostJSONRequestBody defines body for DaikuFinanceEventsIdJoinPost for application/json ContentType.
+type DaikuFinanceEventsIdJoinPostJSONRequestBody DaikuFinanceEventsIdJoinPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesCommitPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesDetectPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONBody
+
+// DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody defines body for DaikuFinanceHouseholdsHouseholdPkInvitePost for application/json ContentType.
+type DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody DaikuFinanceHouseholdsHouseholdPkInvitePostJSONBody
+
+// DaikuFinanceInvitationsAcceptPostJSONRequestBody defines body for DaikuFinanceInvitationsAcceptPost for application/json ContentType.
+type DaikuFinanceInvitationsAcceptPostJSONRequestBody DaikuFinanceInvitationsAcceptPostJSONBody
+
+// DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody defines body for DaikuFinancePortfoliosPortfolioPkConnectionsPost for application/json ContentType.
+type DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONBody
+
+// DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody defines body for DaikuFinancePortfoliosPortfolioPkWalletPatch for application/json ContentType.
+type DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody = PatchedWalletIntegrationRequest
+
+// DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody defines body for DaikuFinancePortfoliosPortfolioPkWalletPost for application/json ContentType.
+type DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody = WalletIntegrationRequest
 
 // DaikuHouseholdsPostJSONRequestBody defines body for DaikuHouseholdsPost for application/json ContentType.
 type DaikuHouseholdsPostJSONRequestBody = HouseholdRequest
@@ -5390,17 +6905,29 @@ type DaikuHouseholdsHouseholdPkAccountsIdPatchJSONRequestBody = PatchedPublicAcc
 // DaikuHouseholdsHouseholdPkAccountsIdAdjustPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkAccountsIdAdjustPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkAccountsIdAdjustPostJSONRequestBody = AccountAdjustRequestRequest
 
+// DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONBody
+
+// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONBody
+
 // DaikuHouseholdsHouseholdPkCategoriesPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoriesPostJSONRequestBody = PublicCategoryRequest
 
 // DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesBulkPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONRequestBody = DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONBody
 
+// DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesCopyFromPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONBody
+
 // DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesReorderPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONRequestBody = DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONBody
 
 // DaikuHouseholdsHouseholdPkCategoriesIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesIdPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoriesIdPatchJSONRequestBody = PatchedPublicCategoryRequest
+
+// DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoriesIdMovePost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody = CategoryMoveRequestRequest
 
 // DaikuHouseholdsHouseholdPkCategoryBudgetsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoryBudgetsPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoryBudgetsPostJSONRequestBody = CategoryBudgetRequest
@@ -5414,8 +6941,38 @@ type DaikuHouseholdsHouseholdPkCategoryRulesPostJSONRequestBody = CategoryRuleRe
 // DaikuHouseholdsHouseholdPkCategoryRulesIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCategoryRulesIdPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkCategoryRulesIdPatchJSONRequestBody = PatchedCategoryRuleRequest
 
+// DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCreditCardsPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody = CardWriteRequest
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkCreditCardsIdPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody = PatchedCardWriteRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody = PatchedCaptureUpdateRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody = CaptureRevisionRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody = CaptureRevisionRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody = PatchedMailboxSettingsRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody = MailboxSettingsRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody = SourceSettingsRequest
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody = PatchedSourceSettingsRequest
+
 // DaikuHouseholdsHouseholdPkExpensesPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkExpensesPostJSONRequestBody = ExpenseRequest
+
+// DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONBody
 
 // DaikuHouseholdsHouseholdPkExpensesBulkPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesBulkPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkExpensesBulkPatchJSONRequestBody = PatchedExpenseBulkUpdateRequestRequest
@@ -5426,14 +6983,32 @@ type DaikuHouseholdsHouseholdPkExpensesBulkPostJSONRequestBody = ExpenseBulkCrea
 // DaikuHouseholdsHouseholdPkExpensesInstallmentsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesInstallmentsPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkExpensesInstallmentsPostJSONRequestBody = InstallmentCreateRequestRequest
 
+// DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesParseVoicePost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONBody
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONBody
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONBody
+
 // DaikuHouseholdsHouseholdPkExpensesIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesIdPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkExpensesIdPatchJSONRequestBody = PatchedExpenseRequest
 
 // DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostJSONRequestBody = TransferConvertRequestRequest
 
+// DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkExpensesIdMovePost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody = ExpenseMoveRequestRequest
+
+// DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkGuidancePatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody = PatchedGuidanceActionRequest
+
 // DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkInstallmentPlansIdPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchJSONRequestBody = PatchedInstallmentPlanUpdateRequest
+
+// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody = PatchedInstallmentCuotaUpdateRequest
 
 // DaikuHouseholdsHouseholdPkInstitutionsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkInstitutionsPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkInstitutionsPostJSONRequestBody = PublicFinancialInstitutionRequest
@@ -5456,6 +7031,12 @@ type DaikuHouseholdsHouseholdPkRecurringOccurrencesIdSnoozePostJSONRequestBody =
 // DaikuHouseholdsHouseholdPkRecurringIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkRecurringIdPatch for application/json ContentType.
 type DaikuHouseholdsHouseholdPkRecurringIdPatchJSONRequestBody = PatchedRecurringExpenseRequest
 
+// DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkSavedViewsPost for application/json ContentType.
+type DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody = SavedViewRequest
+
+// DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody defines body for DaikuHouseholdsHouseholdPkSavedViewsIdPatch for application/json ContentType.
+type DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody = PatchedSavedViewRequest
+
 // DaikuHouseholdsHouseholdPkTagsPostJSONRequestBody defines body for DaikuHouseholdsHouseholdPkTagsPost for application/json ContentType.
 type DaikuHouseholdsHouseholdPkTagsPostJSONRequestBody = PublicTagRequest
 
@@ -5474,6 +7055,18 @@ type DaikuHouseholdsIdModePostJSONRequestBody = HouseholdModeRequest
 // DaikuPortfoliosPostJSONRequestBody defines body for DaikuPortfoliosPost for application/json ContentType.
 type DaikuPortfoliosPostJSONRequestBody = PortfolioListRequest
 
+// DaikuPortfoliosExposureWatchesPostJSONRequestBody defines body for DaikuPortfoliosExposureWatchesPost for application/json ContentType.
+type DaikuPortfoliosExposureWatchesPostJSONRequestBody = ExposureWatchRequest
+
+// DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody defines body for DaikuPortfoliosExposureWatchesIdPatch for application/json ContentType.
+type DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody = PatchedExposureWatchRequest
+
+// DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody defines body for DaikuPortfoliosReportsInsightsSummaryPost for application/json ContentType.
+type DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody DaikuPortfoliosReportsInsightsSummaryPostJSONBody
+
+// DaikuPortfoliosReportsNetworthScopePutJSONRequestBody defines body for DaikuPortfoliosReportsNetworthScopePut for application/json ContentType.
+type DaikuPortfoliosReportsNetworthScopePutJSONRequestBody DaikuPortfoliosReportsNetworthScopePutJSONBody
+
 // DaikuPortfoliosIdPatchJSONRequestBody defines body for DaikuPortfoliosIdPatch for application/json ContentType.
 type DaikuPortfoliosIdPatchJSONRequestBody = PatchedPortfolioListRequest
 
@@ -5488,6 +7081,9 @@ type DaikuPortfoliosPortfolioPkScenariosPostJSONRequestBody = ProjectionScenario
 
 // DaikuPortfoliosPortfolioPkScenariosIdPatchJSONRequestBody defines body for DaikuPortfoliosPortfolioPkScenariosIdPatch for application/json ContentType.
 type DaikuPortfoliosPortfolioPkScenariosIdPatchJSONRequestBody = PatchedProjectionScenarioRequest
+
+// DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody defines body for DaikuPortfoliosPortfolioPkSharesPost for application/json ContentType.
+type DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody = PortfolioShareRequest
 
 // DaikuScenariosScenarioPkRulesPostJSONRequestBody defines body for DaikuScenariosScenarioPkRulesPost for application/json ContentType.
 type DaikuScenariosScenarioPkRulesPostJSONRequestBody = ProjectionRuleRequest
@@ -5909,6 +7505,316 @@ func (t *BudgetSummary_PaceStatus) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsNetworkEnum returns the union data inside the CardRead_Network as a NetworkEnum
+func (t CardRead_Network) AsNetworkEnum() (NetworkEnum, error) {
+	var body NetworkEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNetworkEnum overwrites any union data inside the CardRead_Network as the provided NetworkEnum
+func (t *CardRead_Network) FromNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNetworkEnum performs a merge with any union data inside the CardRead_Network, using the provided NetworkEnum
+func (t *CardRead_Network) MergeNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CardRead_Network as a BlankEnum
+func (t CardRead_Network) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CardRead_Network as the provided BlankEnum
+func (t *CardRead_Network) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CardRead_Network, using the provided BlankEnum
+func (t *CardRead_Network) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CardRead_Network) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CardRead_Network) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsCardWriteRequestLastFour0 returns the union data inside the CardWriteRequest_LastFour as a CardWriteRequestLastFour0
+func (t CardWriteRequest_LastFour) AsCardWriteRequestLastFour0() (CardWriteRequestLastFour0, error) {
+	var body CardWriteRequestLastFour0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCardWriteRequestLastFour0 overwrites any union data inside the CardWriteRequest_LastFour as the provided CardWriteRequestLastFour0
+func (t *CardWriteRequest_LastFour) FromCardWriteRequestLastFour0(v CardWriteRequestLastFour0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCardWriteRequestLastFour0 performs a merge with any union data inside the CardWriteRequest_LastFour, using the provided CardWriteRequestLastFour0
+func (t *CardWriteRequest_LastFour) MergeCardWriteRequestLastFour0(v CardWriteRequestLastFour0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsCardWriteRequestLastFour1 returns the union data inside the CardWriteRequest_LastFour as a CardWriteRequestLastFour1
+func (t CardWriteRequest_LastFour) AsCardWriteRequestLastFour1() (CardWriteRequestLastFour1, error) {
+	var body CardWriteRequestLastFour1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromCardWriteRequestLastFour1 overwrites any union data inside the CardWriteRequest_LastFour as the provided CardWriteRequestLastFour1
+func (t *CardWriteRequest_LastFour) FromCardWriteRequestLastFour1(v CardWriteRequestLastFour1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeCardWriteRequestLastFour1 performs a merge with any union data inside the CardWriteRequest_LastFour, using the provided CardWriteRequestLastFour1
+func (t *CardWriteRequest_LastFour) MergeCardWriteRequestLastFour1(v CardWriteRequestLastFour1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CardWriteRequest_LastFour) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CardWriteRequest_LastFour) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsNetworkEnum returns the union data inside the CardWriteRequest_Network as a NetworkEnum
+func (t CardWriteRequest_Network) AsNetworkEnum() (NetworkEnum, error) {
+	var body NetworkEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNetworkEnum overwrites any union data inside the CardWriteRequest_Network as the provided NetworkEnum
+func (t *CardWriteRequest_Network) FromNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNetworkEnum performs a merge with any union data inside the CardWriteRequest_Network, using the provided NetworkEnum
+func (t *CardWriteRequest_Network) MergeNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CardWriteRequest_Network as a BlankEnum
+func (t CardWriteRequest_Network) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CardWriteRequest_Network as the provided BlankEnum
+func (t *CardWriteRequest_Network) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CardWriteRequest_Network, using the provided BlankEnum
+func (t *CardWriteRequest_Network) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CardWriteRequest_Network) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CardWriteRequest_Network) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsDashboardCurrency3e8Enum returns the union data inside the CardWriteRequest_SecondaryCurrency as a DashboardCurrency3e8Enum
+func (t CardWriteRequest_SecondaryCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDashboardCurrency3e8Enum overwrites any union data inside the CardWriteRequest_SecondaryCurrency as the provided DashboardCurrency3e8Enum
+func (t *CardWriteRequest_SecondaryCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the CardWriteRequest_SecondaryCurrency, using the provided DashboardCurrency3e8Enum
+func (t *CardWriteRequest_SecondaryCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsNullEnum returns the union data inside the CardWriteRequest_SecondaryCurrency as a NullEnum
+func (t CardWriteRequest_SecondaryCurrency) AsNullEnum() (NullEnum, error) {
+	var body NullEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNullEnum overwrites any union data inside the CardWriteRequest_SecondaryCurrency as the provided NullEnum
+func (t *CardWriteRequest_SecondaryCurrency) FromNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNullEnum performs a merge with any union data inside the CardWriteRequest_SecondaryCurrency, using the provided NullEnum
+func (t *CardWriteRequest_SecondaryCurrency) MergeNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CardWriteRequest_SecondaryCurrency) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CardWriteRequest_SecondaryCurrency) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsSourceEnum returns the union data inside the CategorySuggestion_Source as a SourceEnum
+func (t CategorySuggestion_Source) AsSourceEnum() (SourceEnum, error) {
+	var body SourceEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromSourceEnum overwrites any union data inside the CategorySuggestion_Source as the provided SourceEnum
+func (t *CategorySuggestion_Source) FromSourceEnum(v SourceEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeSourceEnum performs a merge with any union data inside the CategorySuggestion_Source, using the provided SourceEnum
+func (t *CategorySuggestion_Source) MergeSourceEnum(v SourceEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsNullEnum returns the union data inside the CategorySuggestion_Source as a NullEnum
+func (t CategorySuggestion_Source) AsNullEnum() (NullEnum, error) {
+	var body NullEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNullEnum overwrites any union data inside the CategorySuggestion_Source as the provided NullEnum
+func (t *CategorySuggestion_Source) FromNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNullEnum performs a merge with any union data inside the CategorySuggestion_Source, using the provided NullEnum
+func (t *CategorySuggestion_Source) MergeNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CategorySuggestion_Source) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CategorySuggestion_Source) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsNetworkEnum returns the union data inside the CreditCardSummary_Network as a NetworkEnum
 func (t CreditCardSummary_Network) AsNetworkEnum() (NetworkEnum, error) {
 	var body NetworkEnum
@@ -6205,6 +8111,192 @@ func (t PatchedAssetCashFlowRequest_CashOutCurrency) MarshalJSON() ([]byte, erro
 }
 
 func (t *PatchedAssetCashFlowRequest_CashOutCurrency) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsPatchedCardWriteRequestLastFour0 returns the union data inside the PatchedCardWriteRequest_LastFour as a PatchedCardWriteRequestLastFour0
+func (t PatchedCardWriteRequest_LastFour) AsPatchedCardWriteRequestLastFour0() (PatchedCardWriteRequestLastFour0, error) {
+	var body PatchedCardWriteRequestLastFour0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchedCardWriteRequestLastFour0 overwrites any union data inside the PatchedCardWriteRequest_LastFour as the provided PatchedCardWriteRequestLastFour0
+func (t *PatchedCardWriteRequest_LastFour) FromPatchedCardWriteRequestLastFour0(v PatchedCardWriteRequestLastFour0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchedCardWriteRequestLastFour0 performs a merge with any union data inside the PatchedCardWriteRequest_LastFour, using the provided PatchedCardWriteRequestLastFour0
+func (t *PatchedCardWriteRequest_LastFour) MergePatchedCardWriteRequestLastFour0(v PatchedCardWriteRequestLastFour0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsPatchedCardWriteRequestLastFour1 returns the union data inside the PatchedCardWriteRequest_LastFour as a PatchedCardWriteRequestLastFour1
+func (t PatchedCardWriteRequest_LastFour) AsPatchedCardWriteRequestLastFour1() (PatchedCardWriteRequestLastFour1, error) {
+	var body PatchedCardWriteRequestLastFour1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromPatchedCardWriteRequestLastFour1 overwrites any union data inside the PatchedCardWriteRequest_LastFour as the provided PatchedCardWriteRequestLastFour1
+func (t *PatchedCardWriteRequest_LastFour) FromPatchedCardWriteRequestLastFour1(v PatchedCardWriteRequestLastFour1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergePatchedCardWriteRequestLastFour1 performs a merge with any union data inside the PatchedCardWriteRequest_LastFour, using the provided PatchedCardWriteRequestLastFour1
+func (t *PatchedCardWriteRequest_LastFour) MergePatchedCardWriteRequestLastFour1(v PatchedCardWriteRequestLastFour1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchedCardWriteRequest_LastFour) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchedCardWriteRequest_LastFour) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsNetworkEnum returns the union data inside the PatchedCardWriteRequest_Network as a NetworkEnum
+func (t PatchedCardWriteRequest_Network) AsNetworkEnum() (NetworkEnum, error) {
+	var body NetworkEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNetworkEnum overwrites any union data inside the PatchedCardWriteRequest_Network as the provided NetworkEnum
+func (t *PatchedCardWriteRequest_Network) FromNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNetworkEnum performs a merge with any union data inside the PatchedCardWriteRequest_Network, using the provided NetworkEnum
+func (t *PatchedCardWriteRequest_Network) MergeNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the PatchedCardWriteRequest_Network as a BlankEnum
+func (t PatchedCardWriteRequest_Network) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the PatchedCardWriteRequest_Network as the provided BlankEnum
+func (t *PatchedCardWriteRequest_Network) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the PatchedCardWriteRequest_Network, using the provided BlankEnum
+func (t *PatchedCardWriteRequest_Network) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchedCardWriteRequest_Network) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchedCardWriteRequest_Network) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsDashboardCurrency3e8Enum returns the union data inside the PatchedCardWriteRequest_SecondaryCurrency as a DashboardCurrency3e8Enum
+func (t PatchedCardWriteRequest_SecondaryCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromDashboardCurrency3e8Enum overwrites any union data inside the PatchedCardWriteRequest_SecondaryCurrency as the provided DashboardCurrency3e8Enum
+func (t *PatchedCardWriteRequest_SecondaryCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the PatchedCardWriteRequest_SecondaryCurrency, using the provided DashboardCurrency3e8Enum
+func (t *PatchedCardWriteRequest_SecondaryCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsNullEnum returns the union data inside the PatchedCardWriteRequest_SecondaryCurrency as a NullEnum
+func (t PatchedCardWriteRequest_SecondaryCurrency) AsNullEnum() (NullEnum, error) {
+	var body NullEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNullEnum overwrites any union data inside the PatchedCardWriteRequest_SecondaryCurrency as the provided NullEnum
+func (t *PatchedCardWriteRequest_SecondaryCurrency) FromNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNullEnum performs a merge with any union data inside the PatchedCardWriteRequest_SecondaryCurrency, using the provided NullEnum
+func (t *PatchedCardWriteRequest_SecondaryCurrency) MergeNullEnum(v NullEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t PatchedCardWriteRequest_SecondaryCurrency) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *PatchedCardWriteRequest_SecondaryCurrency) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -6778,6 +8870,31 @@ func WithRequestEditorFn(fn RequestEditorFn) ClientOption {
 
 // The interface specification for the client above.
 type ClientInterface interface {
+	// DaikuAccountPagesGet request
+	DaikuAccountPagesGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAccountPagesPostWithBody request with any body
+	DaikuAccountPagesPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuAccountPagesPost(ctx context.Context, body DaikuAccountPagesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAccountPagesEligibleAccountsGet request
+	DaikuAccountPagesEligibleAccountsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAccountPagesIdDelete request
+	DaikuAccountPagesIdDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAccountPagesIdGet request
+	DaikuAccountPagesIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAccountPagesIdPatchWithBody request with any body
+	DaikuAccountPagesIdPatchWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuAccountPagesIdPatch(ctx context.Context, id string, body DaikuAccountPagesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAiUsageMeGet request
+	DaikuAiUsageMeGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuAssetsIdCashflowsGet request
 	DaikuAssetsIdCashflowsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6810,6 +8927,20 @@ type ClientInterface interface {
 
 	DaikuAssetsIdCashflowsCfPkTransactionLinkPost(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuAssetsIdMoveGet request
+	DaikuAssetsIdMoveGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdMovePostWithBody request with any body
+	DaikuAssetsIdMovePostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuAssetsIdMovePost(ctx context.Context, id string, body DaikuAssetsIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdReturnsGet request
+	DaikuAssetsIdReturnsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdValueDaysGet request
+	DaikuAssetsIdValueDaysGet(ctx context.Context, id string, params *DaikuAssetsIdValueDaysGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuAssetsIdValueHistoryGet request
 	DaikuAssetsIdValueHistoryGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6825,6 +8956,12 @@ type ClientInterface interface {
 	DaikuAssetsIdValueHistoryVhPkPatchWithBody(ctx context.Context, id string, vhPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuAssetsIdValueHistoryVhPkPatch(ctx context.Context, id string, vhPk string, body DaikuAssetsIdValueHistoryVhPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdValueSeriesGet request
+	DaikuAssetsIdValueSeriesGet(ctx context.Context, id string, params *DaikuAssetsIdValueSeriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuBillingResourceLimitsGet request
+	DaikuBillingResourceLimitsGet(ctx context.Context, params *DaikuBillingResourceLimitsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuBucketsBucketPkAssetsGet request
 	DaikuBucketsBucketPkAssetsGet(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6850,6 +8987,115 @@ type ClientInterface interface {
 
 	// DaikuExchangeRatesGet request
 	DaikuExchangeRatesGet(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceBcuCurrenciesGet request
+	DaikuFinanceBcuCurrenciesGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceBcuQuoteGet request
+	DaikuFinanceBcuQuoteGet(ctx context.Context, params *DaikuFinanceBcuQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsGet request
+	DaikuFinanceEventsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsPostWithBody request with any body
+	DaikuFinanceEventsPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceEventsPost(ctx context.Context, body DaikuFinanceEventsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsIdGet request
+	DaikuFinanceEventsIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsIdPostWithBody request with any body
+	DaikuFinanceEventsIdPostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceEventsIdPost(ctx context.Context, id string, body DaikuFinanceEventsIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsIdInvitationPost request
+	DaikuFinanceEventsIdInvitationPost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceEventsIdJoinPostWithBody request with any body
+	DaikuFinanceEventsIdJoinPostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceEventsIdJoinPost(ctx context.Context, id string, body DaikuFinanceEventsIdJoinPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost(ctx context.Context, householdPk string, id string, body DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesCommitPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesDetectPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkInvitePostWithBody request with any body
+	DaikuFinanceHouseholdsHouseholdPkInvitePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceHouseholdsHouseholdPkInvitePost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinanceInvitationsAcceptPostWithBody request with any body
+	DaikuFinanceInvitationsAcceptPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinanceInvitationsAcceptPost(ctx context.Context, body DaikuFinanceInvitationsAcceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkConnectionsGet request
+	DaikuFinancePortfoliosPortfolioPkConnectionsGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBody request with any body
+	DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinancePortfoliosPortfolioPkConnectionsPost(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletDelete request
+	DaikuFinancePortfoliosPortfolioPkWalletDelete(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletGet request
+	DaikuFinancePortfoliosPortfolioPkWalletGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletPatchWithBody request with any body
+	DaikuFinancePortfoliosPortfolioPkWalletPatchWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinancePortfoliosPortfolioPkWalletPatch(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletPostWithBody request with any body
+	DaikuFinancePortfoliosPortfolioPkWalletPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuFinancePortfoliosPortfolioPkWalletPost(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsGet request
 	DaikuHouseholdsGet(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6919,6 +9165,19 @@ type ClientInterface interface {
 	// DaikuHouseholdsHouseholdPkAccountsIdArchivePost request
 	DaikuHouseholdsHouseholdPkAccountsIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDelete request
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost request
 	DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6944,6 +9203,11 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkCategoriesBulkPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkCategoriesCopyFromPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBody request with any body
 	DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6960,11 +9224,16 @@ type ClientInterface interface {
 	// DaikuHouseholdsHouseholdPkCategoriesIdArchivePost request
 	DaikuHouseholdsHouseholdPkCategoriesIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBody request with any body
+	DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkCategoriesIdMovePost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost request
 	DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsGet request
-	DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsPostWithBody request with any body
 	DaikuHouseholdsHouseholdPkCategoryBudgetsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6998,6 +9267,84 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkCategoryRulesIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoryRulesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkCreditCardsGet request
+	DaikuHouseholdsHouseholdPkCreditCardsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkCreditCardsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkCreditCardsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdDelete request
+	DaikuHouseholdsHouseholdPkCreditCardsIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdGet request
+	DaikuHouseholdsHouseholdPkCreditCardsIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkCreditCardsIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDelete request
+	DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdRestorePost request
+	DaikuHouseholdsHouseholdPkCreditCardsIdRestorePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxGet request
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGet request
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxGet request
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePost request
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePost(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesGet request
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDelete request
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesDelete request
 	DaikuHouseholdsHouseholdPkExpensesDelete(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -7009,6 +9356,11 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesBulkPatchWithBody request with any body
 	DaikuHouseholdsHouseholdPkExpensesBulkPatchWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -7019,6 +9371,9 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesBulkPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesBulkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet request
+	DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesInstallmentsGet request
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -7026,6 +9381,48 @@ type ClientInterface interface {
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesInstallmentsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet request
+	DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBody request with any body
+	DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkExpensesParseVoicePost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesDelete request
+	DaikuHouseholdsHouseholdPkExpensesSamplesDelete(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesGet request
+	DaikuHouseholdsHouseholdPkExpensesSamplesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesPost request
+	DaikuHouseholdsHouseholdPkExpensesSamplesPost(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsGet request
+	DaikuHouseholdsHouseholdPkExpensesStatsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet request
+	DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet request
+	DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsTrendGet request
+	DaikuHouseholdsHouseholdPkExpensesStatsTrendGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesUnassignedCountGet request
+	DaikuHouseholdsHouseholdPkExpensesUnassignedCountGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkExpensesIdDelete request
 	DaikuHouseholdsHouseholdPkExpensesIdDelete(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7043,11 +9440,27 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBody request with any body
+	DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkExpensesIdMovePost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet request
-	DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPost request
 	DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkGuidanceGet request
+	DaikuHouseholdsHouseholdPkGuidanceGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkGuidancePatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkGuidancePatchWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkGuidancePatch(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkImportDraftsIdGet request
+	DaikuHouseholdsHouseholdPkImportDraftsIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkInstallmentPlansIdGet request
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7056,6 +9469,14 @@ type ClientInterface interface {
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete request
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete(ctx context.Context, householdPk string, id string, number int, params *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBody(ctx context.Context, householdPk string, id string, number int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch(ctx context.Context, householdPk string, id string, number int, body DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkInstitutionsGet request
 	DaikuHouseholdsHouseholdPkInstitutionsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkInstitutionsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7074,7 +9495,7 @@ type ClientInterface interface {
 	DaikuHouseholdsHouseholdPkInstitutionsIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkInstitutionsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkMembersGet request
-	DaikuHouseholdsHouseholdPkMembersGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuHouseholdsHouseholdPkMembersGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkMembersGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkMembersIdDelete request
 	DaikuHouseholdsHouseholdPkMembersIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7121,6 +9542,19 @@ type ClientInterface interface {
 
 	// DaikuHouseholdsHouseholdPkSavedViewsGet request
 	DaikuHouseholdsHouseholdPkSavedViewsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsPostWithBody request with any body
+	DaikuHouseholdsHouseholdPkSavedViewsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkSavedViewsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsIdDelete request
+	DaikuHouseholdsHouseholdPkSavedViewsIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBody request with any body
+	DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuHouseholdsHouseholdPkSavedViewsIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkTagsGet request
 	DaikuHouseholdsHouseholdPkTagsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7176,14 +9610,58 @@ type ClientInterface interface {
 	// DaikuPortfoliosExposureWatchesGet request
 	DaikuPortfoliosExposureWatchesGet(ctx context.Context, params *DaikuPortfoliosExposureWatchesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuPortfoliosExposureWatchesPostWithBody request with any body
+	DaikuPortfoliosExposureWatchesPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuPortfoliosExposureWatchesPost(ctx context.Context, body DaikuPortfoliosExposureWatchesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosExposureWatchesIdDelete request
+	DaikuPortfoliosExposureWatchesIdDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuPortfoliosExposureWatchesIdGet request
 	DaikuPortfoliosExposureWatchesIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosExposureWatchesIdPatchWithBody request with any body
+	DaikuPortfoliosExposureWatchesIdPatchWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuPortfoliosExposureWatchesIdPatch(ctx context.Context, id string, body DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosLinkableAssetsGet request
+	DaikuPortfoliosLinkableAssetsGet(ctx context.Context, params *DaikuPortfoliosLinkableAssetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsCompositionGet request
+	DaikuPortfoliosReportsCompositionGet(ctx context.Context, params *DaikuPortfoliosReportsCompositionGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosReportsCurrencyExposureGet request
 	DaikuPortfoliosReportsCurrencyExposureGet(ctx context.Context, params *DaikuPortfoliosReportsCurrencyExposureGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuPortfoliosReportsExposureGet request
+	DaikuPortfoliosReportsExposureGet(ctx context.Context, params *DaikuPortfoliosReportsExposureGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsHealthGet request
+	DaikuPortfoliosReportsHealthGet(ctx context.Context, params *DaikuPortfoliosReportsHealthGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsInsightsSummaryPostWithBody request with any body
+	DaikuPortfoliosReportsInsightsSummaryPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuPortfoliosReportsInsightsSummaryPost(ctx context.Context, body DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuPortfoliosReportsNetWorthGet request
 	DaikuPortfoliosReportsNetWorthGet(ctx context.Context, params *DaikuPortfoliosReportsNetWorthGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsNetworthBreakdownGet request
+	DaikuPortfoliosReportsNetworthBreakdownGet(ctx context.Context, params *DaikuPortfoliosReportsNetworthBreakdownGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsNetworthScopeGet request
+	DaikuPortfoliosReportsNetworthScopeGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsNetworthScopePutWithBody request with any body
+	DaikuPortfoliosReportsNetworthScopePutWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuPortfoliosReportsNetworthScopePut(ctx context.Context, body DaikuPortfoliosReportsNetworthScopePutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosReportsNewsGet request
+	DaikuPortfoliosReportsNewsGet(ctx context.Context, params *DaikuPortfoliosReportsNewsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosIdDelete request
 	DaikuPortfoliosIdDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7203,7 +9681,7 @@ type ClientInterface interface {
 	DaikuPortfoliosIdHoldingsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosIdTotalsGet request
-	DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, params *DaikuPortfoliosIdTotalsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosIdUnarchivePost request
 	DaikuPortfoliosIdUnarchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7241,10 +9719,42 @@ type ClientInterface interface {
 	DaikuPortfoliosPortfolioPkScenariosIdPatch(ctx context.Context, portfolioPk string, id string, body DaikuPortfoliosPortfolioPkScenariosIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosPortfolioPkScenariosIdCalculateGet request
-	DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosPortfolioPkScenariosIdRetirementGet request
-	DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosPortfolioPkSharesGet request
+	DaikuPortfoliosPortfolioPkSharesGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosPortfolioPkSharesPostWithBody request with any body
+	DaikuPortfoliosPortfolioPkSharesPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuPortfoliosPortfolioPkSharesPost(ctx context.Context, portfolioPk string, body DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosPortfolioPkSharesIdDelete request
+	DaikuPortfoliosPortfolioPkSharesIdDelete(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesCryptoBulkGet request
+	DaikuPricesCryptoBulkGet(ctx context.Context, params *DaikuPricesCryptoBulkGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesCryptoQuoteGet request
+	DaikuPricesCryptoQuoteGet(ctx context.Context, params *DaikuPricesCryptoQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesCryptoSearchGet request
+	DaikuPricesCryptoSearchGet(ctx context.Context, params *DaikuPricesCryptoSearchGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesHistoryGet request
+	DaikuPricesHistoryGet(ctx context.Context, params *DaikuPricesHistoryGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesNewsGet request
+	DaikuPricesNewsGet(ctx context.Context, params *DaikuPricesNewsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesQuoteGet request
+	DaikuPricesQuoteGet(ctx context.Context, params *DaikuPricesQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPricesSearchGet request
+	DaikuPricesSearchGet(ctx context.Context, params *DaikuPricesSearchGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuRuleTypesGet request
 	DaikuRuleTypesGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7264,6 +9774,114 @@ type ClientInterface interface {
 	DaikuScenariosScenarioPkRulesIdPatchWithBody(ctx context.Context, scenarioPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuScenariosScenarioPkRulesIdPatch(ctx context.Context, scenarioPk string, id string, body DaikuScenariosScenarioPkRulesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+}
+
+func (c *Client) DaikuAccountPagesGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesPostRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesPost(ctx context.Context, body DaikuAccountPagesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesPostRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesEligibleAccountsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesEligibleAccountsGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesIdDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesIdDeleteRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesIdGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesIdPatchWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesIdPatchRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAccountPagesIdPatch(ctx context.Context, id string, body DaikuAccountPagesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAccountPagesIdPatchRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAiUsageMeGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAiUsageMeGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
 }
 
 func (c *Client) DaikuAssetsIdCashflowsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
@@ -7410,6 +10028,66 @@ func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkPost(ctx context.Conte
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuAssetsIdMoveGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdMoveGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdMovePostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdMovePostRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdMovePost(ctx context.Context, id string, body DaikuAssetsIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdMovePostRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdReturnsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdReturnsGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdValueDaysGet(ctx context.Context, id string, params *DaikuAssetsIdValueDaysGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdValueDaysGetRequest(c.Server, id, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuAssetsIdValueHistoryGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuAssetsIdValueHistoryGetRequest(c.Server, id)
 	if err != nil {
@@ -7472,6 +10150,30 @@ func (c *Client) DaikuAssetsIdValueHistoryVhPkPatchWithBody(ctx context.Context,
 
 func (c *Client) DaikuAssetsIdValueHistoryVhPkPatch(ctx context.Context, id string, vhPk string, body DaikuAssetsIdValueHistoryVhPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuAssetsIdValueHistoryVhPkPatchRequest(c.Server, id, vhPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdValueSeriesGet(ctx context.Context, id string, params *DaikuAssetsIdValueSeriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdValueSeriesGetRequest(c.Server, id, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuBillingResourceLimitsGet(ctx context.Context, params *DaikuBillingResourceLimitsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuBillingResourceLimitsGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -7580,6 +10282,510 @@ func (c *Client) DaikuBucketsBucketPkAssetsIdUnarchivePost(ctx context.Context, 
 
 func (c *Client) DaikuExchangeRatesGet(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuExchangeRatesGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceBcuCurrenciesGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceBcuCurrenciesGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceBcuQuoteGet(ctx context.Context, params *DaikuFinanceBcuQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceBcuQuoteGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsPostRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsPost(ctx context.Context, body DaikuFinanceEventsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsPostRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdPostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdPostRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdPost(ctx context.Context, id string, body DaikuFinanceEventsIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdPostRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdInvitationPost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdInvitationPostRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdJoinPostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdJoinPostRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceEventsIdJoinPost(ctx context.Context, id string, body DaikuFinanceEventsIdJoinPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceEventsIdJoinPostRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost(ctx context.Context, householdPk string, id string, body DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesCommitPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesDetectPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkInvitePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceHouseholdsHouseholdPkInvitePost(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceInvitationsAcceptPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceInvitationsAcceptPostRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinanceInvitationsAcceptPost(ctx context.Context, body DaikuFinanceInvitationsAcceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinanceInvitationsAcceptPostRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkConnectionsGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkConnectionsGetRequest(c.Server, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequestWithBody(c.Server, portfolioPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkConnectionsPost(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequest(c.Server, portfolioPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletDelete(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletDeleteRequest(c.Server, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletGetRequest(c.Server, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletPatchWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequestWithBody(c.Server, portfolioPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletPatch(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequest(c.Server, portfolioPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletPostRequestWithBody(c.Server, portfolioPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuFinancePortfoliosPortfolioPkWalletPost(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuFinancePortfoliosPortfolioPkWalletPostRequest(c.Server, portfolioPk, body)
 	if err != nil {
 		return nil, err
 	}
@@ -7902,6 +11108,66 @@ func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdArchivePost(ctx context.Con
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest(c.Server, householdPk, id)
 	if err != nil {
@@ -8010,6 +11276,30 @@ func (c *Client) DaikuHouseholdsHouseholdPkCategoriesBulkPost(ctx context.Contex
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesCopyFromPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkCategoriesReorderPostRequestWithBody(c.Server, householdPk, contentType, body)
 	if err != nil {
@@ -8082,6 +11372,30 @@ func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdArchivePost(ctx context.C
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdMovePost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest(c.Server, householdPk, id)
 	if err != nil {
@@ -8094,8 +11408,8 @@ func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx context
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest(c.Server, householdPk)
+func (c *Client) DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest(c.Server, householdPk, params)
 	if err != nil {
 		return nil, err
 	}
@@ -8250,6 +11564,354 @@ func (c *Client) DaikuHouseholdsHouseholdPkCategoryRulesIdPatch(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdDeleteRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdGetRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCreditCardsIdRestorePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePost(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkExpensesDelete(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkExpensesDeleteRequest(c.Server, householdPk)
 	if err != nil {
@@ -8288,6 +11950,30 @@ func (c *Client) DaikuHouseholdsHouseholdPkExpensesPostWithBody(ctx context.Cont
 
 func (c *Client) DaikuHouseholdsHouseholdPkExpensesPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkExpensesPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequest(c.Server, householdPk, body)
 	if err != nil {
 		return nil, err
 	}
@@ -8346,6 +12032,18 @@ func (c *Client) DaikuHouseholdsHouseholdPkExpensesBulkPost(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkExpensesInstallmentsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkExpensesInstallmentsGetRequest(c.Server, householdPk)
 	if err != nil {
@@ -8372,6 +12070,186 @@ func (c *Client) DaikuHouseholdsHouseholdPkExpensesInstallmentsPostWithBody(ctx 
 
 func (c *Client) DaikuHouseholdsHouseholdPkExpensesInstallmentsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesInstallmentsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkExpensesInstallmentsPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesParseVoicePost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSamplesDelete(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSamplesDeleteRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSamplesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSamplesGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSamplesPost(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSamplesPostRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesStatsGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesStatsGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesStatsTrendGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesStatsTrendGetRequest(c.Server, householdPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesUnassignedCountGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetRequest(c.Server, householdPk)
 	if err != nil {
 		return nil, err
 	}
@@ -8454,8 +12332,32 @@ func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPost(ctx c
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest(c.Server, householdPk, id)
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdMovePost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest(c.Server, householdPk, id, params)
 	if err != nil {
 		return nil, err
 	}
@@ -8468,6 +12370,54 @@ func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx c
 
 func (c *Client) DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkGuidanceGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkGuidanceGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkGuidancePatchWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkGuidancePatchRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkGuidancePatch(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkGuidancePatchRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkImportDraftsIdGet(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkImportDraftsIdGetRequest(c.Server, householdPk, id)
 	if err != nil {
 		return nil, err
 	}
@@ -8504,6 +12454,42 @@ func (c *Client) DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchWithBody(ctx c
 
 func (c *Client) DaikuHouseholdsHouseholdPkInstallmentPlansIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkInstallmentPlansIdPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete(ctx context.Context, householdPk string, id string, number int, params *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteRequest(c.Server, householdPk, id, number, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBody(ctx context.Context, householdPk string, id string, number int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequestWithBody(c.Server, householdPk, id, number, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch(ctx context.Context, householdPk string, id string, number int, body DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequest(c.Server, householdPk, id, number, body)
 	if err != nil {
 		return nil, err
 	}
@@ -8586,8 +12572,8 @@ func (c *Client) DaikuHouseholdsHouseholdPkInstitutionsIdPatch(ctx context.Conte
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuHouseholdsHouseholdPkMembersGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuHouseholdsHouseholdPkMembersGetRequest(c.Server, householdPk)
+func (c *Client) DaikuHouseholdsHouseholdPkMembersGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkMembersGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkMembersGetRequest(c.Server, householdPk, params)
 	if err != nil {
 		return nil, err
 	}
@@ -8792,6 +12778,66 @@ func (c *Client) DaikuHouseholdsHouseholdPkRecurringIdPatch(ctx context.Context,
 
 func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsGetRequest(c.Server, householdPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsPostRequestWithBody(c.Server, householdPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsPost(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsPostRequest(c.Server, householdPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsIdDelete(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsIdDeleteRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequestWithBody(c.Server, householdPk, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkSavedViewsIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequest(c.Server, householdPk, id, body)
 	if err != nil {
 		return nil, err
 	}
@@ -9042,8 +13088,92 @@ func (c *Client) DaikuPortfoliosExposureWatchesGet(ctx context.Context, params *
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuPortfoliosExposureWatchesPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosExposureWatchesPostRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosExposureWatchesPost(ctx context.Context, body DaikuPortfoliosExposureWatchesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosExposureWatchesPostRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosExposureWatchesIdDelete(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosExposureWatchesIdDeleteRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuPortfoliosExposureWatchesIdGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuPortfoliosExposureWatchesIdGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosExposureWatchesIdPatchWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosExposureWatchesIdPatchRequestWithBody(c.Server, id, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosExposureWatchesIdPatch(ctx context.Context, id string, body DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosExposureWatchesIdPatchRequest(c.Server, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosLinkableAssetsGet(ctx context.Context, params *DaikuPortfoliosLinkableAssetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosLinkableAssetsGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsCompositionGet(ctx context.Context, params *DaikuPortfoliosReportsCompositionGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsCompositionGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -9066,8 +13196,116 @@ func (c *Client) DaikuPortfoliosReportsCurrencyExposureGet(ctx context.Context, 
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuPortfoliosReportsExposureGet(ctx context.Context, params *DaikuPortfoliosReportsExposureGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsExposureGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsHealthGet(ctx context.Context, params *DaikuPortfoliosReportsHealthGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsHealthGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsInsightsSummaryPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsInsightsSummaryPostRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsInsightsSummaryPost(ctx context.Context, body DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsInsightsSummaryPostRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuPortfoliosReportsNetWorthGet(ctx context.Context, params *DaikuPortfoliosReportsNetWorthGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuPortfoliosReportsNetWorthGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsNetworthBreakdownGet(ctx context.Context, params *DaikuPortfoliosReportsNetworthBreakdownGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsNetworthBreakdownGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsNetworthScopeGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsNetworthScopeGetRequest(c.Server)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsNetworthScopePutWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsNetworthScopePutRequestWithBody(c.Server, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsNetworthScopePut(ctx context.Context, body DaikuPortfoliosReportsNetworthScopePutJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsNetworthScopePutRequest(c.Server, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosReportsNewsGet(ctx context.Context, params *DaikuPortfoliosReportsNewsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosReportsNewsGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -9150,8 +13388,8 @@ func (c *Client) DaikuPortfoliosIdHoldingsGet(ctx context.Context, id string, re
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuPortfoliosIdTotalsGetRequest(c.Server, id)
+func (c *Client) DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, params *DaikuPortfoliosIdTotalsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosIdTotalsGetRequest(c.Server, id, params)
 	if err != nil {
 		return nil, err
 	}
@@ -9318,8 +13556,8 @@ func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdPatch(ctx context.Context,
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(c.Server, portfolioPk, id)
+func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(c.Server, portfolioPk, id, params)
 	if err != nil {
 		return nil, err
 	}
@@ -9330,8 +13568,140 @@ func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx context.C
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest(c.Server, portfolioPk, id)
+func (c *Client) DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest(c.Server, portfolioPk, id, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosPortfolioPkSharesGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkSharesGetRequest(c.Server, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosPortfolioPkSharesPostWithBody(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkSharesPostRequestWithBody(c.Server, portfolioPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosPortfolioPkSharesPost(ctx context.Context, portfolioPk string, body DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkSharesPostRequest(c.Server, portfolioPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosPortfolioPkSharesIdDelete(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosPortfolioPkSharesIdDeleteRequest(c.Server, portfolioPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesCryptoBulkGet(ctx context.Context, params *DaikuPricesCryptoBulkGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesCryptoBulkGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesCryptoQuoteGet(ctx context.Context, params *DaikuPricesCryptoQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesCryptoQuoteGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesCryptoSearchGet(ctx context.Context, params *DaikuPricesCryptoSearchGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesCryptoSearchGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesHistoryGet(ctx context.Context, params *DaikuPricesHistoryGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesHistoryGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesNewsGet(ctx context.Context, params *DaikuPricesNewsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesNewsGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesQuoteGet(ctx context.Context, params *DaikuPricesQuoteGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesQuoteGetRequest(c.Server, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPricesSearchGet(ctx context.Context, params *DaikuPricesSearchGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPricesSearchGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -9424,6 +13794,242 @@ func (c *Client) DaikuScenariosScenarioPkRulesIdPatch(ctx context.Context, scena
 		return nil, err
 	}
 	return c.Client.Do(req)
+}
+
+// NewDaikuAccountPagesGetRequest generates requests for DaikuAccountPagesGet
+func NewDaikuAccountPagesGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAccountPagesPostRequest calls the generic DaikuAccountPagesPost builder with application/json body
+func NewDaikuAccountPagesPostRequest(server string, body DaikuAccountPagesPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuAccountPagesPostRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuAccountPagesPostRequestWithBody generates requests for DaikuAccountPagesPost with any type of body
+func NewDaikuAccountPagesPostRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuAccountPagesEligibleAccountsGetRequest generates requests for DaikuAccountPagesEligibleAccountsGet
+func NewDaikuAccountPagesEligibleAccountsGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/eligible-accounts/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAccountPagesIdDeleteRequest generates requests for DaikuAccountPagesIdDelete
+func NewDaikuAccountPagesIdDeleteRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAccountPagesIdGetRequest generates requests for DaikuAccountPagesIdGet
+func NewDaikuAccountPagesIdGetRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAccountPagesIdPatchRequest calls the generic DaikuAccountPagesIdPatch builder with application/json body
+func NewDaikuAccountPagesIdPatchRequest(server string, id string, body DaikuAccountPagesIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuAccountPagesIdPatchRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewDaikuAccountPagesIdPatchRequestWithBody generates requests for DaikuAccountPagesIdPatch with any type of body
+func NewDaikuAccountPagesIdPatchRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/account-pages/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuAiUsageMeGetRequest generates requests for DaikuAiUsageMeGet
+func NewDaikuAiUsageMeGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/ai-usage/me/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
 }
 
 // NewDaikuAssetsIdCashflowsGetRequest generates requests for DaikuAssetsIdCashflowsGet
@@ -9844,6 +14450,193 @@ func NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequestWithBody(server stri
 	return req, nil
 }
 
+// NewDaikuAssetsIdMoveGetRequest generates requests for DaikuAssetsIdMoveGet
+func NewDaikuAssetsIdMoveGetRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/move/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdMovePostRequest calls the generic DaikuAssetsIdMovePost builder with application/json body
+func NewDaikuAssetsIdMovePostRequest(server string, id string, body DaikuAssetsIdMovePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuAssetsIdMovePostRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewDaikuAssetsIdMovePostRequestWithBody generates requests for DaikuAssetsIdMovePost with any type of body
+func NewDaikuAssetsIdMovePostRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/move/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdReturnsGetRequest generates requests for DaikuAssetsIdReturnsGet
+func NewDaikuAssetsIdReturnsGetRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/returns/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdValueDaysGetRequest generates requests for DaikuAssetsIdValueDaysGet
+func NewDaikuAssetsIdValueDaysGetRequest(server string, id string, params *DaikuAssetsIdValueDaysGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/value-days/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "limit", runtime.ParamLocationQuery, *params.Limit); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Cursor != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "cursor", runtime.ParamLocationQuery, *params.Cursor); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuAssetsIdValueHistoryGetRequest generates requests for DaikuAssetsIdValueHistoryGet
 func NewDaikuAssetsIdValueHistoryGetRequest(server string, id string) (*http.Request, error) {
 	var err error
@@ -10016,6 +14809,127 @@ func NewDaikuAssetsIdValueHistoryVhPkPatchRequestWithBody(server string, id stri
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdValueSeriesGetRequest generates requests for DaikuAssetsIdValueSeriesGet
+func NewDaikuAssetsIdValueSeriesGetRequest(server string, id string, params *DaikuAssetsIdValueSeriesGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/value-series/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Period != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "period", runtime.ParamLocationQuery, *params.Period); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuBillingResourceLimitsGetRequest generates requests for DaikuBillingResourceLimitsGet
+func NewDaikuBillingResourceLimitsGetRequest(server string, params *DaikuBillingResourceLimitsGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/billing/resource-limits/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.HouseholdId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "household_id", runtime.ParamLocationQuery, *params.HouseholdId); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.PortfolioId != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio_id", runtime.ParamLocationQuery, *params.PortfolioId); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -10361,6 +15275,1143 @@ func NewDaikuExchangeRatesGetRequest(server string, params *DaikuExchangeRatesGe
 	if err != nil {
 		return nil, err
 	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceBcuCurrenciesGetRequest generates requests for DaikuFinanceBcuCurrenciesGet
+func NewDaikuFinanceBcuCurrenciesGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/bcu/currencies/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceBcuQuoteGetRequest generates requests for DaikuFinanceBcuQuoteGet
+func NewDaikuFinanceBcuQuoteGetRequest(server string, params *DaikuFinanceBcuQuoteGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/bcu/quote/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, params.Currency); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "date", runtime.ParamLocationQuery, params.Date); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		if params.Fallback != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "fallback", runtime.ParamLocationQuery, *params.Fallback); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.ExpressedAs != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "expressed_as", runtime.ParamLocationQuery, *params.ExpressedAs); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Criterion != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "criterion", runtime.ParamLocationQuery, *params.Criterion); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Rate != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "rate", runtime.ParamLocationQuery, *params.Rate); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsGetRequest generates requests for DaikuFinanceEventsGet
+func NewDaikuFinanceEventsGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsPostRequest calls the generic DaikuFinanceEventsPost builder with application/json body
+func NewDaikuFinanceEventsPostRequest(server string, body DaikuFinanceEventsPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceEventsPostRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceEventsPostRequestWithBody generates requests for DaikuFinanceEventsPost with any type of body
+func NewDaikuFinanceEventsPostRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsIdGetRequest generates requests for DaikuFinanceEventsIdGet
+func NewDaikuFinanceEventsIdGetRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsIdPostRequest calls the generic DaikuFinanceEventsIdPost builder with application/json body
+func NewDaikuFinanceEventsIdPostRequest(server string, id string, body DaikuFinanceEventsIdPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceEventsIdPostRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceEventsIdPostRequestWithBody generates requests for DaikuFinanceEventsIdPost with any type of body
+func NewDaikuFinanceEventsIdPostRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsIdInvitationPostRequest generates requests for DaikuFinanceEventsIdInvitationPost
+func NewDaikuFinanceEventsIdInvitationPostRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/%s/invitation/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinanceEventsIdJoinPostRequest calls the generic DaikuFinanceEventsIdJoinPost builder with application/json body
+func NewDaikuFinanceEventsIdJoinPostRequest(server string, id string, body DaikuFinanceEventsIdJoinPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceEventsIdJoinPostRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceEventsIdJoinPostRequestWithBody generates requests for DaikuFinanceEventsIdJoinPost with any type of body
+func NewDaikuFinanceEventsIdJoinPostRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/events/%s/join/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequest(server string, householdPk string, id string, body DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/accounts/%s/link-existing/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/expenses/delete-selected/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesCommitPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesCommitPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesCommitPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/commit/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesDetectPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesDetectPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesDetectPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/detect/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/preview/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/receipt/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/transcribe/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/zcuentas-commit/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/files/zcuentas-preview/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequest calls the generic DaikuFinanceHouseholdsHouseholdPkInvitePost builder with application/json body
+func NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequest(server string, householdPk string, body DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequestWithBody generates requests for DaikuFinanceHouseholdsHouseholdPkInvitePost with any type of body
+func NewDaikuFinanceHouseholdsHouseholdPkInvitePostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/households/%s/invite/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinanceInvitationsAcceptPostRequest calls the generic DaikuFinanceInvitationsAcceptPost builder with application/json body
+func NewDaikuFinanceInvitationsAcceptPostRequest(server string, body DaikuFinanceInvitationsAcceptPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinanceInvitationsAcceptPostRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuFinanceInvitationsAcceptPostRequestWithBody generates requests for DaikuFinanceInvitationsAcceptPost with any type of body
+func NewDaikuFinanceInvitationsAcceptPostRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/invitations/accept/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkConnectionsGetRequest generates requests for DaikuFinancePortfoliosPortfolioPkConnectionsGet
+func NewDaikuFinancePortfoliosPortfolioPkConnectionsGetRequest(server string, portfolioPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/connections/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequest calls the generic DaikuFinancePortfoliosPortfolioPkConnectionsPost builder with application/json body
+func NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequest(server string, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequestWithBody(server, portfolioPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequestWithBody generates requests for DaikuFinancePortfoliosPortfolioPkConnectionsPost with any type of body
+func NewDaikuFinancePortfoliosPortfolioPkConnectionsPostRequestWithBody(server string, portfolioPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/connections/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletDeleteRequest generates requests for DaikuFinancePortfoliosPortfolioPkWalletDelete
+func NewDaikuFinancePortfoliosPortfolioPkWalletDeleteRequest(server string, portfolioPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/wallet/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletGetRequest generates requests for DaikuFinancePortfoliosPortfolioPkWalletGet
+func NewDaikuFinancePortfoliosPortfolioPkWalletGetRequest(server string, portfolioPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/wallet/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequest calls the generic DaikuFinancePortfoliosPortfolioPkWalletPatch builder with application/json body
+func NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequest(server string, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequestWithBody(server, portfolioPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequestWithBody generates requests for DaikuFinancePortfoliosPortfolioPkWalletPatch with any type of body
+func NewDaikuFinancePortfoliosPortfolioPkWalletPatchRequestWithBody(server string, portfolioPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/wallet/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletPostRequest calls the generic DaikuFinancePortfoliosPortfolioPkWalletPost builder with application/json body
+func NewDaikuFinancePortfoliosPortfolioPkWalletPostRequest(server string, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuFinancePortfoliosPortfolioPkWalletPostRequestWithBody(server, portfolioPk, "application/json", bodyReader)
+}
+
+// NewDaikuFinancePortfoliosPortfolioPkWalletPostRequestWithBody generates requests for DaikuFinancePortfoliosPortfolioPkWalletPost with any type of body
+func NewDaikuFinancePortfoliosPortfolioPkWalletPostRequestWithBody(server string, portfolioPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/finance/portfolios/%s/wallet/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -11104,6 +17155,155 @@ func NewDaikuHouseholdsHouseholdPkAccountsIdArchivePostRequest(server string, ho
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequest calls the generic DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost with any type of body
+func NewDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/accounts/%s/link-to-portfolio/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteRequest generates requests for DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDelete
+func NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/accounts/%s/linked-asset/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequest calls the generic DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/accounts/%s/linked-asset/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest generates requests for DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost
 func NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
 	var err error
@@ -11575,6 +17775,53 @@ func NewDaikuHouseholdsHouseholdPkCategoriesBulkPostRequestWithBody(server strin
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequest calls the generic DaikuHouseholdsHouseholdPkCategoriesCopyFromPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkCategoriesCopyFromPost with any type of body
+func NewDaikuHouseholdsHouseholdPkCategoriesCopyFromPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/categories/copy-from/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkCategoriesReorderPostRequest calls the generic DaikuHouseholdsHouseholdPkCategoriesReorderPost builder with application/json body
 func NewDaikuHouseholdsHouseholdPkCategoriesReorderPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesReorderPostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -11758,6 +18005,60 @@ func NewDaikuHouseholdsHouseholdPkCategoriesIdArchivePostRequest(server string, 
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequest calls the generic DaikuHouseholdsHouseholdPkCategoriesIdMovePost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkCategoriesIdMovePost with any type of body
+func NewDaikuHouseholdsHouseholdPkCategoriesIdMovePostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/categories/%s/move/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest generates requests for DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost
 func NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
 	var err error
@@ -11800,7 +18101,7 @@ func NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest(server string
 }
 
 // NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest generates requests for DaikuHouseholdsHouseholdPkCategoryBudgetsGet
-func NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest(server string, householdPk string) (*http.Request, error) {
+func NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -11823,6 +18124,60 @@ func NewDaikuHouseholdsHouseholdPkCategoryBudgetsGetRequest(server string, house
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Category != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "category", runtime.ParamLocationQuery, *params.Category); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Scope != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "scope", runtime.ParamLocationQuery, *params.Scope); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Year != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "year", runtime.ParamLocationQuery, *params.Year); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -12192,6 +18547,880 @@ func NewDaikuHouseholdsHouseholdPkCategoryRulesIdPatchRequestWithBody(server str
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkCreditCardsGetRequest generates requests for DaikuHouseholdsHouseholdPkCreditCardsGet
+func NewDaikuHouseholdsHouseholdPkCreditCardsGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsPostRequest calls the generic DaikuHouseholdsHouseholdPkCreditCardsPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkCreditCardsPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkCreditCardsPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkCreditCardsPost with any type of body
+func NewDaikuHouseholdsHouseholdPkCreditCardsPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdDeleteRequest generates requests for DaikuHouseholdsHouseholdPkCreditCardsIdDelete
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdDeleteRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdGetRequest generates requests for DaikuHouseholdsHouseholdPkCreditCardsIdGet
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdGetRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequest calls the generic DaikuHouseholdsHouseholdPkCreditCardsIdPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkCreditCardsIdPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdPatchRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteRequest generates requests for DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDelete
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/%s/permanent-delete/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostRequest generates requests for DaikuHouseholdsHouseholdPkCreditCardsIdRestorePost
+func NewDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/credit-cards/%s/restore/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxGetRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureInboxGet
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/inbox/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGet
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/inbox/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/inbox/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/inbox/%s/confirm/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/inbox/%s/discard/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureMailboxGet
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/mailbox/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/mailbox/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/mailbox/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePost
+func NewDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/mailbox/rotate/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureSourcesGet
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/sources/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/sources/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteRequest generates requests for DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDelete
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/sources/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequest calls the generic DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/email-capture/sources/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkExpensesDeleteRequest generates requests for DaikuHouseholdsHouseholdPkExpensesDelete
 func NewDaikuHouseholdsHouseholdPkExpensesDeleteRequest(server string, householdPk string) (*http.Request, error) {
 	var err error
@@ -12495,6 +19724,22 @@ func NewDaikuHouseholdsHouseholdPkExpensesGetRequest(server string, householdPk 
 
 		}
 
+		if params.CreditCard != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "credit_card", runtime.ParamLocationQuery, *params.CreditCard); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
 		queryURL.RawQuery = queryValues.Encode()
 	}
 
@@ -12534,6 +19779,53 @@ func NewDaikuHouseholdsHouseholdPkExpensesPostRequestWithBody(server string, hou
 	}
 
 	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequest calls the generic DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost with any type of body
+func NewDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/assign-unassigned/", pathParam0)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -12647,6 +19939,78 @@ func NewDaikuHouseholdsHouseholdPkExpensesBulkPostRequestWithBody(server string,
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet
+func NewDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/description-suggestions/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Q != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "q", runtime.ParamLocationQuery, *params.Q); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Type != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "type", runtime.ParamLocationQuery, *params.Type); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkExpensesInstallmentsGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesInstallmentsGet
 func NewDaikuHouseholdsHouseholdPkExpensesInstallmentsGetRequest(server string, householdPk string) (*http.Request, error) {
 	var err error
@@ -12724,6 +20088,771 @@ func NewDaikuHouseholdsHouseholdPkExpensesInstallmentsPostRequestWithBody(server
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet
+func NewDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/installments/pending/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Account != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "account", runtime.ParamLocationQuery, *params.Account); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Page != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "page", runtime.ParamLocationQuery, *params.Page); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.PageSize != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "page_size", runtime.ParamLocationQuery, *params.PageSize); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Q != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "q", runtime.ParamLocationQuery, *params.Q); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequest calls the generic DaikuHouseholdsHouseholdPkExpensesParseVoicePost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkExpensesParseVoicePost with any type of body
+func NewDaikuHouseholdsHouseholdPkExpensesParseVoicePostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/parse-voice/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSamplesDeleteRequest generates requests for DaikuHouseholdsHouseholdPkExpensesSamplesDelete
+func NewDaikuHouseholdsHouseholdPkExpensesSamplesDeleteRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/samples/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSamplesGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesSamplesGet
+func NewDaikuHouseholdsHouseholdPkExpensesSamplesGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/samples/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSamplesPostRequest generates requests for DaikuHouseholdsHouseholdPkExpensesSamplesPost
+func NewDaikuHouseholdsHouseholdPkExpensesSamplesPostRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/samples/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesStatsGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesStatsGet
+func NewDaikuHouseholdsHouseholdPkExpensesStatsGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/stats/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.DateFrom != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "date_from", runtime.ParamLocationQuery, *params.DateFrom); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.DateTo != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "date_to", runtime.ParamLocationQuery, *params.DateTo); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Month != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "month", runtime.ParamLocationQuery, *params.Month); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Year != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "year", runtime.ParamLocationQuery, *params.Year); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Rollup != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "rollup", runtime.ParamLocationQuery, *params.Rollup); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet
+func NewDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/stats/annual/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Year != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "year", runtime.ParamLocationQuery, *params.Year); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.IncludeFuture != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "include_future", runtime.ParamLocationQuery, *params.IncludeFuture); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Split != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "split", runtime.ParamLocationQuery, *params.Split); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Tag != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "tag", runtime.ParamLocationQuery, *params.Tag); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet
+func NewDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/stats/series/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Dimension != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "dimension", runtime.ParamLocationQuery, *params.Dimension); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Tag != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "tag", runtime.ParamLocationQuery, *params.Tag); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Months != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "months", runtime.ParamLocationQuery, *params.Months); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.End != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "end", runtime.ParamLocationQuery, *params.End); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesStatsTrendGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesStatsTrendGet
+func NewDaikuHouseholdsHouseholdPkExpensesStatsTrendGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/stats/trend/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Months != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "months", runtime.ParamLocationQuery, *params.Months); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequest calls the generic DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost with any type of body
+func NewDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/suggest-category/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequest calls the generic DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost with any type of body
+func NewDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/suggest-rule-concept/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesUnassignedCountGet
+func NewDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/unassigned-count/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -12940,8 +21069,62 @@ func NewDaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostRequestWithBody
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequest calls the generic DaikuHouseholdsHouseholdPkExpensesIdMovePost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkExpensesIdMovePost with any type of body
+func NewDaikuHouseholdsHouseholdPkExpensesIdMovePostRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/expenses/%s/move/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest generates requests for DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet
-func NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest(server string, householdPk string, id string) (*http.Request, error) {
+func NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest(server string, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -12971,6 +21154,28 @@ func NewDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetRequest(server 
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.WindowDays != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "window_days", runtime.ParamLocationQuery, *params.WindowDays); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -13015,6 +21220,128 @@ func NewDaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostRequest(server str
 	}
 
 	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkGuidanceGetRequest generates requests for DaikuHouseholdsHouseholdPkGuidanceGet
+func NewDaikuHouseholdsHouseholdPkGuidanceGetRequest(server string, householdPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/guidance/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkGuidancePatchRequest calls the generic DaikuHouseholdsHouseholdPkGuidancePatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkGuidancePatchRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkGuidancePatchRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkGuidancePatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkGuidancePatch with any type of body
+func NewDaikuHouseholdsHouseholdPkGuidancePatchRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/guidance/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkImportDraftsIdGetRequest generates requests for DaikuHouseholdsHouseholdPkImportDraftsIdGet
+func NewDaikuHouseholdsHouseholdPkImportDraftsIdGetRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/import/drafts/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
 	if err != nil {
 		return nil, err
 	}
@@ -13098,6 +21425,137 @@ func NewDaikuHouseholdsHouseholdPkInstallmentPlansIdPatchRequestWithBody(server 
 	}
 
 	operationPath := fmt.Sprintf("/api/v1/households/%s/installment-plans/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteRequest generates requests for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete
+func NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteRequest(server string, householdPk string, id string, number int, params *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam2 string
+
+	pathParam2, err = runtime.StyleParamWithLocation("simple", false, "number", runtime.ParamLocationPath, number)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/installment-plans/%s/cuotas/%s/", pathParam0, pathParam1, pathParam2)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Scope != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "scope", runtime.ParamLocationQuery, *params.Scope); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequest calls the generic DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequest(server string, householdPk string, id string, number int, body DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequestWithBody(server, householdPk, id, number, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchRequestWithBody(server string, householdPk string, id string, number int, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam2 string
+
+	pathParam2, err = runtime.StyleParamWithLocation("simple", false, "number", runtime.ParamLocationPath, number)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/installment-plans/%s/cuotas/%s/", pathParam0, pathParam1, pathParam2)
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -13316,7 +21774,7 @@ func NewDaikuHouseholdsHouseholdPkInstitutionsIdPatchRequestWithBody(server stri
 }
 
 // NewDaikuHouseholdsHouseholdPkMembersGetRequest generates requests for DaikuHouseholdsHouseholdPkMembersGet
-func NewDaikuHouseholdsHouseholdPkMembersGetRequest(server string, householdPk string) (*http.Request, error) {
+func NewDaikuHouseholdsHouseholdPkMembersGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkMembersGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -13339,6 +21797,28 @@ func NewDaikuHouseholdsHouseholdPkMembersGetRequest(server string, householdPk s
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.IncludeSuspended != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "include_suspended", runtime.ParamLocationQuery, *params.IncludeSuspended); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -13889,6 +22369,148 @@ func NewDaikuHouseholdsHouseholdPkSavedViewsGetRequest(server string, householdP
 	if err != nil {
 		return nil, err
 	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkSavedViewsPostRequest calls the generic DaikuHouseholdsHouseholdPkSavedViewsPost builder with application/json body
+func NewDaikuHouseholdsHouseholdPkSavedViewsPostRequest(server string, householdPk string, body DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkSavedViewsPostRequestWithBody(server, householdPk, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkSavedViewsPostRequestWithBody generates requests for DaikuHouseholdsHouseholdPkSavedViewsPost with any type of body
+func NewDaikuHouseholdsHouseholdPkSavedViewsPostRequestWithBody(server string, householdPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/saved-views/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkSavedViewsIdDeleteRequest generates requests for DaikuHouseholdsHouseholdPkSavedViewsIdDelete
+func NewDaikuHouseholdsHouseholdPkSavedViewsIdDeleteRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/saved-views/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequest calls the generic DaikuHouseholdsHouseholdPkSavedViewsIdPatch builder with application/json body
+func NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequest(server string, householdPk string, id string, body DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequestWithBody(server, householdPk, id, "application/json", bodyReader)
+}
+
+// NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequestWithBody generates requests for DaikuHouseholdsHouseholdPkSavedViewsIdPatch with any type of body
+func NewDaikuHouseholdsHouseholdPkSavedViewsIdPatchRequestWithBody(server string, householdPk string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/saved-views/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
 
 	return req, nil
 }
@@ -14516,6 +23138,80 @@ func NewDaikuPortfoliosExposureWatchesGetRequest(server string, params *DaikuPor
 	return req, nil
 }
 
+// NewDaikuPortfoliosExposureWatchesPostRequest calls the generic DaikuPortfoliosExposureWatchesPost builder with application/json body
+func NewDaikuPortfoliosExposureWatchesPostRequest(server string, body DaikuPortfoliosExposureWatchesPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuPortfoliosExposureWatchesPostRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuPortfoliosExposureWatchesPostRequestWithBody generates requests for DaikuPortfoliosExposureWatchesPost with any type of body
+func NewDaikuPortfoliosExposureWatchesPostRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/exposure-watches/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosExposureWatchesIdDeleteRequest generates requests for DaikuPortfoliosExposureWatchesIdDelete
+func NewDaikuPortfoliosExposureWatchesIdDeleteRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/exposure-watches/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuPortfoliosExposureWatchesIdGetRequest generates requests for DaikuPortfoliosExposureWatchesIdGet
 func NewDaikuPortfoliosExposureWatchesIdGetRequest(server string, id string) (*http.Request, error) {
 	var err error
@@ -14540,6 +23236,183 @@ func NewDaikuPortfoliosExposureWatchesIdGetRequest(server string, id string) (*h
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosExposureWatchesIdPatchRequest calls the generic DaikuPortfoliosExposureWatchesIdPatch builder with application/json body
+func NewDaikuPortfoliosExposureWatchesIdPatchRequest(server string, id string, body DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuPortfoliosExposureWatchesIdPatchRequestWithBody(server, id, "application/json", bodyReader)
+}
+
+// NewDaikuPortfoliosExposureWatchesIdPatchRequestWithBody generates requests for DaikuPortfoliosExposureWatchesIdPatch with any type of body
+func NewDaikuPortfoliosExposureWatchesIdPatchRequestWithBody(server string, id string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/exposure-watches/%s/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosLinkableAssetsGetRequest generates requests for DaikuPortfoliosLinkableAssetsGet
+func NewDaikuPortfoliosLinkableAssetsGetRequest(server string, params *DaikuPortfoliosLinkableAssetsGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/linkable-assets/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.ExcludeAccount != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "exclude_account", runtime.ParamLocationQuery, *params.ExcludeAccount); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsCompositionGetRequest generates requests for DaikuPortfoliosReportsCompositionGet
+func NewDaikuPortfoliosReportsCompositionGetRequest(server string, params *DaikuPortfoliosReportsCompositionGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/composition/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Portfolio != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio", runtime.ParamLocationQuery, *params.Portfolio); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, *params.Currency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.GroupBy != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "group_by", runtime.ParamLocationQuery, *params.GroupBy); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -14631,6 +23504,176 @@ func NewDaikuPortfoliosReportsCurrencyExposureGetRequest(server string, params *
 	return req, nil
 }
 
+// NewDaikuPortfoliosReportsExposureGetRequest generates requests for DaikuPortfoliosReportsExposureGet
+func NewDaikuPortfoliosReportsExposureGetRequest(server string, params *DaikuPortfoliosReportsExposureGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/exposure/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Portfolio != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio", runtime.ParamLocationQuery, *params.Portfolio); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, *params.Currency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsHealthGetRequest generates requests for DaikuPortfoliosReportsHealthGet
+func NewDaikuPortfoliosReportsHealthGetRequest(server string, params *DaikuPortfoliosReportsHealthGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/health/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Portfolio != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio", runtime.ParamLocationQuery, *params.Portfolio); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, *params.Currency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsInsightsSummaryPostRequest calls the generic DaikuPortfoliosReportsInsightsSummaryPost builder with application/json body
+func NewDaikuPortfoliosReportsInsightsSummaryPostRequest(server string, body DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuPortfoliosReportsInsightsSummaryPostRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuPortfoliosReportsInsightsSummaryPostRequestWithBody generates requests for DaikuPortfoliosReportsInsightsSummaryPost with any type of body
+func NewDaikuPortfoliosReportsInsightsSummaryPostRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/insights/summary/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuPortfoliosReportsNetWorthGetRequest generates requests for DaikuPortfoliosReportsNetWorthGet
 func NewDaikuPortfoliosReportsNetWorthGetRequest(server string, params *DaikuPortfoliosReportsNetWorthGetParams) (*http.Request, error) {
 	var err error
@@ -14704,6 +23747,219 @@ func NewDaikuPortfoliosReportsNetWorthGetRequest(server string, params *DaikuPor
 		if params.Portfolio != nil {
 
 			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio", runtime.ParamLocationQuery, *params.Portfolio); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsNetworthBreakdownGetRequest generates requests for DaikuPortfoliosReportsNetworthBreakdownGet
+func NewDaikuPortfoliosReportsNetworthBreakdownGetRequest(server string, params *DaikuPortfoliosReportsNetworthBreakdownGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/networth-breakdown/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, *params.Currency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Period != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "period", runtime.ParamLocationQuery, *params.Period); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsNetworthScopeGetRequest generates requests for DaikuPortfoliosReportsNetworthScopeGet
+func NewDaikuPortfoliosReportsNetworthScopeGetRequest(server string) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/networth-scope/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsNetworthScopePutRequest calls the generic DaikuPortfoliosReportsNetworthScopePut builder with application/json body
+func NewDaikuPortfoliosReportsNetworthScopePutRequest(server string, body DaikuPortfoliosReportsNetworthScopePutJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuPortfoliosReportsNetworthScopePutRequestWithBody(server, "application/json", bodyReader)
+}
+
+// NewDaikuPortfoliosReportsNetworthScopePutRequestWithBody generates requests for DaikuPortfoliosReportsNetworthScopePut with any type of body
+func NewDaikuPortfoliosReportsNetworthScopePutRequestWithBody(server string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/networth-scope/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PUT", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosReportsNewsGetRequest generates requests for DaikuPortfoliosReportsNewsGet
+func NewDaikuPortfoliosReportsNewsGetRequest(server string, params *DaikuPortfoliosReportsNewsGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/reports/news/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Portfolio != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "portfolio", runtime.ParamLocationQuery, *params.Portfolio); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Currency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "currency", runtime.ParamLocationQuery, *params.Currency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Lang != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "lang", runtime.ParamLocationQuery, *params.Lang); err != nil {
 				return nil, err
 			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
 				return nil, err
@@ -14912,7 +24168,7 @@ func NewDaikuPortfoliosIdHoldingsGetRequest(server string, id string) (*http.Req
 }
 
 // NewDaikuPortfoliosIdTotalsGetRequest generates requests for DaikuPortfoliosIdTotalsGet
-func NewDaikuPortfoliosIdTotalsGetRequest(server string, id string) (*http.Request, error) {
+func NewDaikuPortfoliosIdTotalsGetRequest(server string, id string, params *DaikuPortfoliosIdTotalsGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -14935,6 +24191,28 @@ func NewDaikuPortfoliosIdTotalsGetRequest(server string, id string) (*http.Reque
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.DisplayCurrency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "display_currency", runtime.ParamLocationQuery, *params.DisplayCurrency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -15332,7 +24610,7 @@ func NewDaikuPortfoliosPortfolioPkScenariosIdPatchRequestWithBody(server string,
 }
 
 // NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest generates requests for DaikuPortfoliosPortfolioPkScenariosIdCalculateGet
-func NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(server string, portfolioPk string, id string) (*http.Request, error) {
+func NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(server string, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -15364,6 +24642,28 @@ func NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(server string, 
 		return nil, err
 	}
 
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.DisplayCurrency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "display_currency", runtime.ParamLocationQuery, *params.DisplayCurrency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
 	if err != nil {
 		return nil, err
@@ -15373,7 +24673,7 @@ func NewDaikuPortfoliosPortfolioPkScenariosIdCalculateGetRequest(server string, 
 }
 
 // NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest generates requests for DaikuPortfoliosPortfolioPkScenariosIdRetirementGet
-func NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest(server string, portfolioPk string, id string) (*http.Request, error) {
+func NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest(server string, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -15403,6 +24703,561 @@ func NewDaikuPortfoliosPortfolioPkScenariosIdRetirementGetRequest(server string,
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.DisplayCurrency != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "display_currency", runtime.ParamLocationQuery, *params.DisplayCurrency); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.WithdrawalRate != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "withdrawal_rate", runtime.ParamLocationQuery, *params.WithdrawalRate); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.ExpectedReturn != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "expected_return", runtime.ParamLocationQuery, *params.ExpectedReturn); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.LifeExpectancy != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "life_expectancy", runtime.ParamLocationQuery, *params.LifeExpectancy); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosPortfolioPkSharesGetRequest generates requests for DaikuPortfoliosPortfolioPkSharesGet
+func NewDaikuPortfoliosPortfolioPkSharesGetRequest(server string, portfolioPk string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/%s/shares/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosPortfolioPkSharesPostRequest calls the generic DaikuPortfoliosPortfolioPkSharesPost builder with application/json body
+func NewDaikuPortfoliosPortfolioPkSharesPostRequest(server string, portfolioPk string, body DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuPortfoliosPortfolioPkSharesPostRequestWithBody(server, portfolioPk, "application/json", bodyReader)
+}
+
+// NewDaikuPortfoliosPortfolioPkSharesPostRequestWithBody generates requests for DaikuPortfoliosPortfolioPkSharesPost with any type of body
+func NewDaikuPortfoliosPortfolioPkSharesPostRequestWithBody(server string, portfolioPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/%s/shares/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosPortfolioPkSharesIdDeleteRequest generates requests for DaikuPortfoliosPortfolioPkSharesIdDelete
+func NewDaikuPortfoliosPortfolioPkSharesIdDeleteRequest(server string, portfolioPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "portfolio_pk", runtime.ParamLocationPath, portfolioPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/%s/shares/%s/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesCryptoBulkGetRequest generates requests for DaikuPricesCryptoBulkGet
+func NewDaikuPricesCryptoBulkGetRequest(server string, params *DaikuPricesCryptoBulkGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/crypto/bulk/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "symbols", runtime.ParamLocationQuery, params.Symbols); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesCryptoQuoteGetRequest generates requests for DaikuPricesCryptoQuoteGet
+func NewDaikuPricesCryptoQuoteGetRequest(server string, params *DaikuPricesCryptoQuoteGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/crypto/quote/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "symbol", runtime.ParamLocationQuery, params.Symbol); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesCryptoSearchGetRequest generates requests for DaikuPricesCryptoSearchGet
+func NewDaikuPricesCryptoSearchGetRequest(server string, params *DaikuPricesCryptoSearchGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/crypto/search/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "q", runtime.ParamLocationQuery, params.Q); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesHistoryGetRequest generates requests for DaikuPricesHistoryGet
+func NewDaikuPricesHistoryGetRequest(server string, params *DaikuPricesHistoryGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/history/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.From != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "from", runtime.ParamLocationQuery, *params.From); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "symbol", runtime.ParamLocationQuery, params.Symbol); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesNewsGetRequest generates requests for DaikuPricesNewsGet
+func NewDaikuPricesNewsGetRequest(server string, params *DaikuPricesNewsGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/news/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Lang != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "lang", runtime.ParamLocationQuery, *params.Lang); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if params.Limit != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "limit", runtime.ParamLocationQuery, *params.Limit); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "symbol", runtime.ParamLocationQuery, params.Symbol); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesQuoteGetRequest generates requests for DaikuPricesQuoteGet
+func NewDaikuPricesQuoteGetRequest(server string, params *DaikuPricesQuoteGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/quote/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "symbol", runtime.ParamLocationQuery, params.Symbol); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPricesSearchGetRequest generates requests for DaikuPricesSearchGet
+func NewDaikuPricesSearchGetRequest(server string, params *DaikuPricesSearchGetParams) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/prices/search/")
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "q", runtime.ParamLocationQuery, params.Q); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -15659,6 +25514,31 @@ func WithBaseURL(baseURL string) ClientOption {
 
 // ClientWithResponsesInterface is the interface specification for the client with responses above.
 type ClientWithResponsesInterface interface {
+	// DaikuAccountPagesGetWithResponse request
+	DaikuAccountPagesGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAccountPagesGetResponse, error)
+
+	// DaikuAccountPagesPostWithBodyWithResponse request with any body
+	DaikuAccountPagesPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAccountPagesPostResponse, error)
+
+	DaikuAccountPagesPostWithResponse(ctx context.Context, body DaikuAccountPagesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAccountPagesPostResponse, error)
+
+	// DaikuAccountPagesEligibleAccountsGetWithResponse request
+	DaikuAccountPagesEligibleAccountsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAccountPagesEligibleAccountsGetResponse, error)
+
+	// DaikuAccountPagesIdDeleteWithResponse request
+	DaikuAccountPagesIdDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdDeleteResponse, error)
+
+	// DaikuAccountPagesIdGetWithResponse request
+	DaikuAccountPagesIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdGetResponse, error)
+
+	// DaikuAccountPagesIdPatchWithBodyWithResponse request with any body
+	DaikuAccountPagesIdPatchWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdPatchResponse, error)
+
+	DaikuAccountPagesIdPatchWithResponse(ctx context.Context, id string, body DaikuAccountPagesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdPatchResponse, error)
+
+	// DaikuAiUsageMeGetWithResponse request
+	DaikuAiUsageMeGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAiUsageMeGetResponse, error)
+
 	// DaikuAssetsIdCashflowsGetWithResponse request
 	DaikuAssetsIdCashflowsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsGetResponse, error)
 
@@ -15691,6 +25571,20 @@ type ClientWithResponsesInterface interface {
 
 	DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error)
 
+	// DaikuAssetsIdMoveGetWithResponse request
+	DaikuAssetsIdMoveGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMoveGetResponse, error)
+
+	// DaikuAssetsIdMovePostWithBodyWithResponse request with any body
+	DaikuAssetsIdMovePostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMovePostResponse, error)
+
+	DaikuAssetsIdMovePostWithResponse(ctx context.Context, id string, body DaikuAssetsIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMovePostResponse, error)
+
+	// DaikuAssetsIdReturnsGetWithResponse request
+	DaikuAssetsIdReturnsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdReturnsGetResponse, error)
+
+	// DaikuAssetsIdValueDaysGetWithResponse request
+	DaikuAssetsIdValueDaysGetWithResponse(ctx context.Context, id string, params *DaikuAssetsIdValueDaysGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueDaysGetResponse, error)
+
 	// DaikuAssetsIdValueHistoryGetWithResponse request
 	DaikuAssetsIdValueHistoryGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryGetResponse, error)
 
@@ -15706,6 +25600,12 @@ type ClientWithResponsesInterface interface {
 	DaikuAssetsIdValueHistoryVhPkPatchWithBodyWithResponse(ctx context.Context, id string, vhPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryVhPkPatchResponse, error)
 
 	DaikuAssetsIdValueHistoryVhPkPatchWithResponse(ctx context.Context, id string, vhPk string, body DaikuAssetsIdValueHistoryVhPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryVhPkPatchResponse, error)
+
+	// DaikuAssetsIdValueSeriesGetWithResponse request
+	DaikuAssetsIdValueSeriesGetWithResponse(ctx context.Context, id string, params *DaikuAssetsIdValueSeriesGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueSeriesGetResponse, error)
+
+	// DaikuBillingResourceLimitsGetWithResponse request
+	DaikuBillingResourceLimitsGetWithResponse(ctx context.Context, params *DaikuBillingResourceLimitsGetParams, reqEditors ...RequestEditorFn) (*DaikuBillingResourceLimitsGetResponse, error)
 
 	// DaikuBucketsBucketPkAssetsGetWithResponse request
 	DaikuBucketsBucketPkAssetsGetWithResponse(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsGetResponse, error)
@@ -15731,6 +25631,115 @@ type ClientWithResponsesInterface interface {
 
 	// DaikuExchangeRatesGetWithResponse request
 	DaikuExchangeRatesGetWithResponse(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*DaikuExchangeRatesGetResponse, error)
+
+	// DaikuFinanceBcuCurrenciesGetWithResponse request
+	DaikuFinanceBcuCurrenciesGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuFinanceBcuCurrenciesGetResponse, error)
+
+	// DaikuFinanceBcuQuoteGetWithResponse request
+	DaikuFinanceBcuQuoteGetWithResponse(ctx context.Context, params *DaikuFinanceBcuQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuFinanceBcuQuoteGetResponse, error)
+
+	// DaikuFinanceEventsGetWithResponse request
+	DaikuFinanceEventsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsGetResponse, error)
+
+	// DaikuFinanceEventsPostWithBodyWithResponse request with any body
+	DaikuFinanceEventsPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsPostResponse, error)
+
+	DaikuFinanceEventsPostWithResponse(ctx context.Context, body DaikuFinanceEventsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsPostResponse, error)
+
+	// DaikuFinanceEventsIdGetWithResponse request
+	DaikuFinanceEventsIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdGetResponse, error)
+
+	// DaikuFinanceEventsIdPostWithBodyWithResponse request with any body
+	DaikuFinanceEventsIdPostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdPostResponse, error)
+
+	DaikuFinanceEventsIdPostWithResponse(ctx context.Context, id string, body DaikuFinanceEventsIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdPostResponse, error)
+
+	// DaikuFinanceEventsIdInvitationPostWithResponse request
+	DaikuFinanceEventsIdInvitationPostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdInvitationPostResponse, error)
+
+	// DaikuFinanceEventsIdJoinPostWithBodyWithResponse request with any body
+	DaikuFinanceEventsIdJoinPostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdJoinPostResponse, error)
+
+	DaikuFinanceEventsIdJoinPostWithResponse(ctx context.Context, id string, body DaikuFinanceEventsIdJoinPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdJoinPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse, error)
+
+	// DaikuFinanceHouseholdsHouseholdPkInvitePostWithBodyWithResponse request with any body
+	DaikuFinanceHouseholdsHouseholdPkInvitePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkInvitePostResponse, error)
+
+	DaikuFinanceHouseholdsHouseholdPkInvitePostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkInvitePostResponse, error)
+
+	// DaikuFinanceInvitationsAcceptPostWithBodyWithResponse request with any body
+	DaikuFinanceInvitationsAcceptPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceInvitationsAcceptPostResponse, error)
+
+	DaikuFinanceInvitationsAcceptPostWithResponse(ctx context.Context, body DaikuFinanceInvitationsAcceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceInvitationsAcceptPostResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkConnectionsGetWithResponse request
+	DaikuFinancePortfoliosPortfolioPkConnectionsGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBodyWithResponse request with any body
+	DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse, error)
+
+	DaikuFinancePortfoliosPortfolioPkConnectionsPostWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletDeleteWithResponse request
+	DaikuFinancePortfoliosPortfolioPkWalletDeleteWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletGetWithResponse request
+	DaikuFinancePortfoliosPortfolioPkWalletGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletGetResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletPatchWithBodyWithResponse request with any body
+	DaikuFinancePortfoliosPortfolioPkWalletPatchWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPatchResponse, error)
+
+	DaikuFinancePortfoliosPortfolioPkWalletPatchWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPatchResponse, error)
+
+	// DaikuFinancePortfoliosPortfolioPkWalletPostWithBodyWithResponse request with any body
+	DaikuFinancePortfoliosPortfolioPkWalletPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPostResponse, error)
+
+	DaikuFinancePortfoliosPortfolioPkWalletPostWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPostResponse, error)
 
 	// DaikuHouseholdsGetWithResponse request
 	DaikuHouseholdsGetWithResponse(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsGetResponse, error)
@@ -15800,6 +25809,19 @@ type ClientWithResponsesInterface interface {
 	// DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse request
 	DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse, error)
+
 	// DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse request
 	DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error)
 
@@ -15825,6 +25847,11 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkCategoriesBulkPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesBulkPostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse, error)
+
 	// DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBodyWithResponse request with any body
 	DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesReorderPostResponse, error)
 
@@ -15841,11 +25868,16 @@ type ClientWithResponsesInterface interface {
 	// DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse request
 	DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse, error)
+
+	DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse, error)
+
 	// DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse request
 	DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse request
-	DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse, error)
+	DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsPostWithBodyWithResponse request with any body
 	DaikuHouseholdsHouseholdPkCategoryBudgetsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsPostResponse, error)
@@ -15879,6 +25911,84 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkCategoryRulesIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoryRulesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryRulesIdPatchResponse, error)
 
+	// DaikuHouseholdsHouseholdPkCreditCardsGetWithResponse request
+	DaikuHouseholdsHouseholdPkCreditCardsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkCreditCardsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkCreditCardsPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkCreditCardsIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdGetWithResponse request
+	DaikuHouseholdsHouseholdPkCreditCardsIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostWithResponse request
+	DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxGetWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse request
 	DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesDeleteResponse, error)
 
@@ -15890,6 +26000,11 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesPostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesBulkPatchWithBodyWithResponse request with any body
 	DaikuHouseholdsHouseholdPkExpensesBulkPatchWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesBulkPatchResponse, error)
 
@@ -15900,6 +26015,9 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesBulkPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesBulkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesBulkPostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesInstallmentsGetWithResponse request
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse, error)
 
@@ -15907,6 +26025,48 @@ type ClientWithResponsesInterface interface {
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse, error)
 
 	DaikuHouseholdsHouseholdPkExpensesInstallmentsPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesInstallmentsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse, error)
+
+	DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesSamplesDeleteWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesSamplesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSamplesPostWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesSamplesPostWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesStatsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesStatsTrendGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesStatsTrendGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetWithResponse request
+	DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkExpensesIdDeleteWithResponse request
 	DaikuHouseholdsHouseholdPkExpensesIdDeleteWithResponse(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdDeleteParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdDeleteResponse, error)
@@ -15924,11 +26084,27 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse, error)
+
+	DaikuHouseholdsHouseholdPkExpensesIdMovePostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse, error)
+
 	// DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse request
-	DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse, error)
+	DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostWithResponse request
 	DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkGuidanceGetWithResponse request
+	DaikuHouseholdsHouseholdPkGuidanceGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidanceGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkGuidancePatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkGuidancePatchWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidancePatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkGuidancePatchWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidancePatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkImportDraftsIdGetWithResponse request
+	DaikuHouseholdsHouseholdPkImportDraftsIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkInstallmentPlansIdGetWithResponse request
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdGetResponse, error)
@@ -15937,6 +26113,14 @@ type ClientWithResponsesInterface interface {
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse, error)
 
 	DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteWithResponse(ctx context.Context, householdPk string, id string, number int, params *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, number int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithResponse(ctx context.Context, householdPk string, id string, number int, body DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse, error)
 
 	// DaikuHouseholdsHouseholdPkInstitutionsGetWithResponse request
 	DaikuHouseholdsHouseholdPkInstitutionsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkInstitutionsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstitutionsGetResponse, error)
@@ -15955,7 +26139,7 @@ type ClientWithResponsesInterface interface {
 	DaikuHouseholdsHouseholdPkInstitutionsIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkInstitutionsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstitutionsIdPatchResponse, error)
 
 	// DaikuHouseholdsHouseholdPkMembersGetWithResponse request
-	DaikuHouseholdsHouseholdPkMembersGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkMembersGetResponse, error)
+	DaikuHouseholdsHouseholdPkMembersGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkMembersGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkMembersGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkMembersIdDeleteWithResponse request
 	DaikuHouseholdsHouseholdPkMembersIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkMembersIdDeleteResponse, error)
@@ -16002,6 +26186,19 @@ type ClientWithResponsesInterface interface {
 
 	// DaikuHouseholdsHouseholdPkSavedViewsGetWithResponse request
 	DaikuHouseholdsHouseholdPkSavedViewsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsGetResponse, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsPostWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkSavedViewsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsPostResponse, error)
+
+	DaikuHouseholdsHouseholdPkSavedViewsPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsPostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsIdDeleteWithResponse request
+	DaikuHouseholdsHouseholdPkSavedViewsIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse, error)
+
+	// DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBodyWithResponse request with any body
+	DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse, error)
+
+	DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse, error)
 
 	// DaikuHouseholdsHouseholdPkTagsGetWithResponse request
 	DaikuHouseholdsHouseholdPkTagsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkTagsGetResponse, error)
@@ -16057,14 +26254,58 @@ type ClientWithResponsesInterface interface {
 	// DaikuPortfoliosExposureWatchesGetWithResponse request
 	DaikuPortfoliosExposureWatchesGetWithResponse(ctx context.Context, params *DaikuPortfoliosExposureWatchesGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesGetResponse, error)
 
+	// DaikuPortfoliosExposureWatchesPostWithBodyWithResponse request with any body
+	DaikuPortfoliosExposureWatchesPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesPostResponse, error)
+
+	DaikuPortfoliosExposureWatchesPostWithResponse(ctx context.Context, body DaikuPortfoliosExposureWatchesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesPostResponse, error)
+
+	// DaikuPortfoliosExposureWatchesIdDeleteWithResponse request
+	DaikuPortfoliosExposureWatchesIdDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdDeleteResponse, error)
+
 	// DaikuPortfoliosExposureWatchesIdGetWithResponse request
 	DaikuPortfoliosExposureWatchesIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdGetResponse, error)
+
+	// DaikuPortfoliosExposureWatchesIdPatchWithBodyWithResponse request with any body
+	DaikuPortfoliosExposureWatchesIdPatchWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdPatchResponse, error)
+
+	DaikuPortfoliosExposureWatchesIdPatchWithResponse(ctx context.Context, id string, body DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdPatchResponse, error)
+
+	// DaikuPortfoliosLinkableAssetsGetWithResponse request
+	DaikuPortfoliosLinkableAssetsGetWithResponse(ctx context.Context, params *DaikuPortfoliosLinkableAssetsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosLinkableAssetsGetResponse, error)
+
+	// DaikuPortfoliosReportsCompositionGetWithResponse request
+	DaikuPortfoliosReportsCompositionGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsCompositionGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsCompositionGetResponse, error)
 
 	// DaikuPortfoliosReportsCurrencyExposureGetWithResponse request
 	DaikuPortfoliosReportsCurrencyExposureGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsCurrencyExposureGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsCurrencyExposureGetResponse, error)
 
+	// DaikuPortfoliosReportsExposureGetWithResponse request
+	DaikuPortfoliosReportsExposureGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsExposureGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsExposureGetResponse, error)
+
+	// DaikuPortfoliosReportsHealthGetWithResponse request
+	DaikuPortfoliosReportsHealthGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsHealthGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsHealthGetResponse, error)
+
+	// DaikuPortfoliosReportsInsightsSummaryPostWithBodyWithResponse request with any body
+	DaikuPortfoliosReportsInsightsSummaryPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsInsightsSummaryPostResponse, error)
+
+	DaikuPortfoliosReportsInsightsSummaryPostWithResponse(ctx context.Context, body DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsInsightsSummaryPostResponse, error)
+
 	// DaikuPortfoliosReportsNetWorthGetWithResponse request
 	DaikuPortfoliosReportsNetWorthGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNetWorthGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetWorthGetResponse, error)
+
+	// DaikuPortfoliosReportsNetworthBreakdownGetWithResponse request
+	DaikuPortfoliosReportsNetworthBreakdownGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNetworthBreakdownGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthBreakdownGetResponse, error)
+
+	// DaikuPortfoliosReportsNetworthScopeGetWithResponse request
+	DaikuPortfoliosReportsNetworthScopeGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopeGetResponse, error)
+
+	// DaikuPortfoliosReportsNetworthScopePutWithBodyWithResponse request with any body
+	DaikuPortfoliosReportsNetworthScopePutWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopePutResponse, error)
+
+	DaikuPortfoliosReportsNetworthScopePutWithResponse(ctx context.Context, body DaikuPortfoliosReportsNetworthScopePutJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopePutResponse, error)
+
+	// DaikuPortfoliosReportsNewsGetWithResponse request
+	DaikuPortfoliosReportsNewsGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNewsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNewsGetResponse, error)
 
 	// DaikuPortfoliosIdDeleteWithResponse request
 	DaikuPortfoliosIdDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdDeleteResponse, error)
@@ -16084,7 +26325,7 @@ type ClientWithResponsesInterface interface {
 	DaikuPortfoliosIdHoldingsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdHoldingsGetResponse, error)
 
 	// DaikuPortfoliosIdTotalsGetWithResponse request
-	DaikuPortfoliosIdTotalsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdTotalsGetResponse, error)
+	DaikuPortfoliosIdTotalsGetWithResponse(ctx context.Context, id string, params *DaikuPortfoliosIdTotalsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdTotalsGetResponse, error)
 
 	// DaikuPortfoliosIdUnarchivePostWithResponse request
 	DaikuPortfoliosIdUnarchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdUnarchivePostResponse, error)
@@ -16122,10 +26363,42 @@ type ClientWithResponsesInterface interface {
 	DaikuPortfoliosPortfolioPkScenariosIdPatchWithResponse(ctx context.Context, portfolioPk string, id string, body DaikuPortfoliosPortfolioPkScenariosIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdPatchResponse, error)
 
 	// DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse request
-	DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdCalculateGetResponse, error)
+	DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdCalculateGetResponse, error)
 
 	// DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse request
-	DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse, error)
+	DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse, error)
+
+	// DaikuPortfoliosPortfolioPkSharesGetWithResponse request
+	DaikuPortfoliosPortfolioPkSharesGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesGetResponse, error)
+
+	// DaikuPortfoliosPortfolioPkSharesPostWithBodyWithResponse request with any body
+	DaikuPortfoliosPortfolioPkSharesPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesPostResponse, error)
+
+	DaikuPortfoliosPortfolioPkSharesPostWithResponse(ctx context.Context, portfolioPk string, body DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesPostResponse, error)
+
+	// DaikuPortfoliosPortfolioPkSharesIdDeleteWithResponse request
+	DaikuPortfoliosPortfolioPkSharesIdDeleteWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesIdDeleteResponse, error)
+
+	// DaikuPricesCryptoBulkGetWithResponse request
+	DaikuPricesCryptoBulkGetWithResponse(ctx context.Context, params *DaikuPricesCryptoBulkGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoBulkGetResponse, error)
+
+	// DaikuPricesCryptoQuoteGetWithResponse request
+	DaikuPricesCryptoQuoteGetWithResponse(ctx context.Context, params *DaikuPricesCryptoQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoQuoteGetResponse, error)
+
+	// DaikuPricesCryptoSearchGetWithResponse request
+	DaikuPricesCryptoSearchGetWithResponse(ctx context.Context, params *DaikuPricesCryptoSearchGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoSearchGetResponse, error)
+
+	// DaikuPricesHistoryGetWithResponse request
+	DaikuPricesHistoryGetWithResponse(ctx context.Context, params *DaikuPricesHistoryGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesHistoryGetResponse, error)
+
+	// DaikuPricesNewsGetWithResponse request
+	DaikuPricesNewsGetWithResponse(ctx context.Context, params *DaikuPricesNewsGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesNewsGetResponse, error)
+
+	// DaikuPricesQuoteGetWithResponse request
+	DaikuPricesQuoteGetWithResponse(ctx context.Context, params *DaikuPricesQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesQuoteGetResponse, error)
+
+	// DaikuPricesSearchGetWithResponse request
+	DaikuPricesSearchGetWithResponse(ctx context.Context, params *DaikuPricesSearchGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesSearchGetResponse, error)
 
 	// DaikuRuleTypesGetWithResponse request
 	DaikuRuleTypesGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuRuleTypesGetResponse, error)
@@ -16145,6 +26418,194 @@ type ClientWithResponsesInterface interface {
 	DaikuScenariosScenarioPkRulesIdPatchWithBodyWithResponse(ctx context.Context, scenarioPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuScenariosScenarioPkRulesIdPatchResponse, error)
 
 	DaikuScenariosScenarioPkRulesIdPatchWithResponse(ctx context.Context, scenarioPk string, id string, body DaikuScenariosScenarioPkRulesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuScenariosScenarioPkRulesIdPatchResponse, error)
+}
+
+type DaikuAccountPagesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]PublicAccountPage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAccountPagesPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *PublicAccountPage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAccountPagesEligibleAccountsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]PublicPageAccount
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesEligibleAccountsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesEligibleAccountsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAccountPagesIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAccountPagesIdGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAccountPage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesIdGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAccountPagesIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAccountPage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAccountPagesIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAccountPagesIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAiUsageMeGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *AIUsage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAiUsageMeGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAiUsageMeGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
 }
 
 type DaikuAssetsIdCashflowsGetResponse struct {
@@ -16361,6 +26822,119 @@ func (r DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse) StatusCode() int 
 	return 0
 }
 
+type DaikuAssetsIdMoveGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *AssetMoveOptions
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdMoveGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdMoveGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdMovePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAsset
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdMovePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdMovePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdReturnsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *struct {
+		Benchmarks   *[]map[string]interface{} `json:"benchmarks,omitempty"`
+		Irr          *float32                  `json:"irr"`
+		TotalCashIn  *string                   `json:"total_cash_in,omitempty"`
+		TotalCashOut *string                   `json:"total_cash_out,omitempty"`
+	}
+	JSON400 *PublicError
+	JSON401 *PublicError
+	JSON403 *PublicError
+	JSON404 *PublicError
+	JSON429 *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdReturnsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdReturnsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdValueDaysGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdValueDaysGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdValueDaysGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuAssetsIdValueHistoryGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -16463,6 +27037,60 @@ func (r DaikuAssetsIdValueHistoryVhPkPatchResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuAssetsIdValueHistoryVhPkPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdValueSeriesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdValueSeriesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdValueSeriesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuBillingResourceLimitsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *ResourceStatus
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuBillingResourceLimitsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuBillingResourceLimitsGetResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -16651,6 +27279,680 @@ func (r DaikuExchangeRatesGetResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuExchangeRatesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceBcuCurrenciesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceBcuCurrenciesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceBcuCurrenciesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceBcuQuoteGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceBcuQuoteGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceBcuQuoteGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsIdGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsIdGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsIdPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsIdPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsIdPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsIdInvitationPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsIdInvitationPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsIdInvitationPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceEventsIdJoinPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceEventsIdJoinPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceEventsIdJoinPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceHouseholdsHouseholdPkInvitePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceHouseholdsHouseholdPkInvitePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceHouseholdsHouseholdPkInvitePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinanceInvitationsAcceptPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinanceInvitationsAcceptPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinanceInvitationsAcceptPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkWalletGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *WalletIntegration
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkWalletGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkWalletGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkWalletPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *WalletIntegration
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkWalletPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkWalletPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuFinancePortfoliosPortfolioPkWalletPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *WalletIntegration
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuFinancePortfoliosPortfolioPkWalletPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuFinancePortfoliosPortfolioPkWalletPostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -17086,6 +28388,87 @@ func (r DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse) StatusCode() in
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *Account
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Account
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Account
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17275,6 +28658,33 @@ func (r DaikuHouseholdsHouseholdPkCategoriesBulkPostResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *[]Category
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkCategoriesReorderPostResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17375,6 +28785,33 @@ func (r DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse) Status() stri
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CategoryMovePlan
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -17649,6 +29086,544 @@ func (r DaikuHouseholdsHouseholdPkCategoryRulesIdPatchResponse) StatusCode() int
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkCreditCardsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]CardRead
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *CardRead
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CardRead
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CardRead
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CardRead
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]Capture
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Capture
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Capture
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Capture
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Capture
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Mailbox
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Mailbox
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Mailbox
+	JSON201      *Mailbox
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Mailbox
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]Source
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *Source
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Source
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkExpensesDeleteResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17731,6 +29706,33 @@ func (r DaikuHouseholdsHouseholdPkExpensesPostResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkExpensesBulkPatchResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17785,6 +29787,33 @@ func (r DaikuHouseholdsHouseholdPkExpensesBulkPostResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]DescriptionSuggestion
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17833,6 +29862,330 @@ func (r DaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse) Status() str
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PendingInstallmentPlanPage
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesStatsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesStatsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesStatsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CategorySuggestion
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -17946,6 +30299,33 @@ func (r DaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostResponse) Statu
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *Expense
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -18000,6 +30380,87 @@ func (r DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostResponse) StatusCo
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkGuidanceGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkGuidanceGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkGuidanceGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkGuidancePatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkGuidancePatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkGuidancePatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkInstallmentPlansIdGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -18048,6 +30509,58 @@ func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse) Status() stri
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -18511,6 +31024,86 @@ func (r DaikuHouseholdsHouseholdPkSavedViewsGetResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkSavedViewsPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *SavedView
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkSavedViewsPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkSavedViewsPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *SavedView
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkTagsGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -18887,6 +31480,59 @@ func (r DaikuPortfoliosExposureWatchesGetResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuPortfoliosExposureWatchesPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *ExposureWatch
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosExposureWatchesPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosExposureWatchesPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosExposureWatchesIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosExposureWatchesIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosExposureWatchesIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuPortfoliosExposureWatchesIdGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -18908,6 +31554,87 @@ func (r DaikuPortfoliosExposureWatchesIdGetResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuPortfoliosExposureWatchesIdGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosExposureWatchesIdPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *ExposureWatch
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosExposureWatchesIdPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosExposureWatchesIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosLinkableAssetsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosLinkableAssetsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosLinkableAssetsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsCompositionGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsCompositionGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsCompositionGetResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -18941,6 +31668,87 @@ func (r DaikuPortfoliosReportsCurrencyExposureGetResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuPortfoliosReportsExposureGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsExposureGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsExposureGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsHealthGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsHealthGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsHealthGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsInsightsSummaryPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsInsightsSummaryPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsInsightsSummaryPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuPortfoliosReportsNetWorthGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -18962,6 +31770,114 @@ func (r DaikuPortfoliosReportsNetWorthGetResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuPortfoliosReportsNetWorthGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsNetworthBreakdownGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsNetworthBreakdownGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsNetworthBreakdownGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsNetworthScopeGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsNetworthScopeGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsNetworthScopeGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsNetworthScopePutResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsNetworthScopePutResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsNetworthScopePutResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosReportsNewsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosReportsNewsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosReportsNewsGetResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -19424,6 +32340,275 @@ func (r DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse) StatusCode()
 	return 0
 }
 
+type DaikuPortfoliosPortfolioPkSharesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *[]PortfolioShare
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosPortfolioPkSharesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosPortfolioPkSharesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosPortfolioPkSharesPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON201      *PortfolioShare
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosPortfolioPkSharesPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosPortfolioPkSharesPostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosPortfolioPkSharesIdDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosPortfolioPkSharesIdDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosPortfolioPkSharesIdDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesCryptoBulkGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesCryptoBulkGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesCryptoBulkGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesCryptoQuoteGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesCryptoQuoteGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesCryptoQuoteGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesCryptoSearchGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesCryptoSearchGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesCryptoSearchGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesHistoryGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesHistoryGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesHistoryGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesNewsGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesNewsGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesNewsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesQuoteGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesQuoteGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesQuoteGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPricesSearchGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *map[string]interface{}
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPricesSearchGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPricesSearchGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuRuleTypesGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -19558,6 +32743,85 @@ func (r DaikuScenariosScenarioPkRulesIdPatchResponse) StatusCode() int {
 	return 0
 }
 
+// DaikuAccountPagesGetWithResponse request returning *DaikuAccountPagesGetResponse
+func (c *ClientWithResponses) DaikuAccountPagesGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAccountPagesGetResponse, error) {
+	rsp, err := c.DaikuAccountPagesGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesGetResponse(rsp)
+}
+
+// DaikuAccountPagesPostWithBodyWithResponse request with arbitrary body returning *DaikuAccountPagesPostResponse
+func (c *ClientWithResponses) DaikuAccountPagesPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAccountPagesPostResponse, error) {
+	rsp, err := c.DaikuAccountPagesPostWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuAccountPagesPostWithResponse(ctx context.Context, body DaikuAccountPagesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAccountPagesPostResponse, error) {
+	rsp, err := c.DaikuAccountPagesPost(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesPostResponse(rsp)
+}
+
+// DaikuAccountPagesEligibleAccountsGetWithResponse request returning *DaikuAccountPagesEligibleAccountsGetResponse
+func (c *ClientWithResponses) DaikuAccountPagesEligibleAccountsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAccountPagesEligibleAccountsGetResponse, error) {
+	rsp, err := c.DaikuAccountPagesEligibleAccountsGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesEligibleAccountsGetResponse(rsp)
+}
+
+// DaikuAccountPagesIdDeleteWithResponse request returning *DaikuAccountPagesIdDeleteResponse
+func (c *ClientWithResponses) DaikuAccountPagesIdDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdDeleteResponse, error) {
+	rsp, err := c.DaikuAccountPagesIdDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesIdDeleteResponse(rsp)
+}
+
+// DaikuAccountPagesIdGetWithResponse request returning *DaikuAccountPagesIdGetResponse
+func (c *ClientWithResponses) DaikuAccountPagesIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdGetResponse, error) {
+	rsp, err := c.DaikuAccountPagesIdGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesIdGetResponse(rsp)
+}
+
+// DaikuAccountPagesIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuAccountPagesIdPatchResponse
+func (c *ClientWithResponses) DaikuAccountPagesIdPatchWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdPatchResponse, error) {
+	rsp, err := c.DaikuAccountPagesIdPatchWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuAccountPagesIdPatchWithResponse(ctx context.Context, id string, body DaikuAccountPagesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAccountPagesIdPatchResponse, error) {
+	rsp, err := c.DaikuAccountPagesIdPatch(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAccountPagesIdPatchResponse(rsp)
+}
+
+// DaikuAiUsageMeGetWithResponse request returning *DaikuAiUsageMeGetResponse
+func (c *ClientWithResponses) DaikuAiUsageMeGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuAiUsageMeGetResponse, error) {
+	rsp, err := c.DaikuAiUsageMeGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAiUsageMeGetResponse(rsp)
+}
+
 // DaikuAssetsIdCashflowsGetWithResponse request returning *DaikuAssetsIdCashflowsGetResponse
 func (c *ClientWithResponses) DaikuAssetsIdCashflowsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsGetResponse, error) {
 	rsp, err := c.DaikuAssetsIdCashflowsGet(ctx, id, reqEditors...)
@@ -19662,6 +32926,50 @@ func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithR
 	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse(rsp)
 }
 
+// DaikuAssetsIdMoveGetWithResponse request returning *DaikuAssetsIdMoveGetResponse
+func (c *ClientWithResponses) DaikuAssetsIdMoveGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMoveGetResponse, error) {
+	rsp, err := c.DaikuAssetsIdMoveGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdMoveGetResponse(rsp)
+}
+
+// DaikuAssetsIdMovePostWithBodyWithResponse request with arbitrary body returning *DaikuAssetsIdMovePostResponse
+func (c *ClientWithResponses) DaikuAssetsIdMovePostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMovePostResponse, error) {
+	rsp, err := c.DaikuAssetsIdMovePostWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdMovePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuAssetsIdMovePostWithResponse(ctx context.Context, id string, body DaikuAssetsIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdMovePostResponse, error) {
+	rsp, err := c.DaikuAssetsIdMovePost(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdMovePostResponse(rsp)
+}
+
+// DaikuAssetsIdReturnsGetWithResponse request returning *DaikuAssetsIdReturnsGetResponse
+func (c *ClientWithResponses) DaikuAssetsIdReturnsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdReturnsGetResponse, error) {
+	rsp, err := c.DaikuAssetsIdReturnsGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdReturnsGetResponse(rsp)
+}
+
+// DaikuAssetsIdValueDaysGetWithResponse request returning *DaikuAssetsIdValueDaysGetResponse
+func (c *ClientWithResponses) DaikuAssetsIdValueDaysGetWithResponse(ctx context.Context, id string, params *DaikuAssetsIdValueDaysGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueDaysGetResponse, error) {
+	rsp, err := c.DaikuAssetsIdValueDaysGet(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdValueDaysGetResponse(rsp)
+}
+
 // DaikuAssetsIdValueHistoryGetWithResponse request returning *DaikuAssetsIdValueHistoryGetResponse
 func (c *ClientWithResponses) DaikuAssetsIdValueHistoryGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryGetResponse, error) {
 	rsp, err := c.DaikuAssetsIdValueHistoryGet(ctx, id, reqEditors...)
@@ -19712,6 +33020,24 @@ func (c *ClientWithResponses) DaikuAssetsIdValueHistoryVhPkPatchWithResponse(ctx
 		return nil, err
 	}
 	return ParseDaikuAssetsIdValueHistoryVhPkPatchResponse(rsp)
+}
+
+// DaikuAssetsIdValueSeriesGetWithResponse request returning *DaikuAssetsIdValueSeriesGetResponse
+func (c *ClientWithResponses) DaikuAssetsIdValueSeriesGetWithResponse(ctx context.Context, id string, params *DaikuAssetsIdValueSeriesGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueSeriesGetResponse, error) {
+	rsp, err := c.DaikuAssetsIdValueSeriesGet(ctx, id, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdValueSeriesGetResponse(rsp)
+}
+
+// DaikuBillingResourceLimitsGetWithResponse request returning *DaikuBillingResourceLimitsGetResponse
+func (c *ClientWithResponses) DaikuBillingResourceLimitsGetWithResponse(ctx context.Context, params *DaikuBillingResourceLimitsGetParams, reqEditors ...RequestEditorFn) (*DaikuBillingResourceLimitsGetResponse, error) {
+	rsp, err := c.DaikuBillingResourceLimitsGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuBillingResourceLimitsGetResponse(rsp)
 }
 
 // DaikuBucketsBucketPkAssetsGetWithResponse request returning *DaikuBucketsBucketPkAssetsGetResponse
@@ -19791,6 +33117,367 @@ func (c *ClientWithResponses) DaikuExchangeRatesGetWithResponse(ctx context.Cont
 		return nil, err
 	}
 	return ParseDaikuExchangeRatesGetResponse(rsp)
+}
+
+// DaikuFinanceBcuCurrenciesGetWithResponse request returning *DaikuFinanceBcuCurrenciesGetResponse
+func (c *ClientWithResponses) DaikuFinanceBcuCurrenciesGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuFinanceBcuCurrenciesGetResponse, error) {
+	rsp, err := c.DaikuFinanceBcuCurrenciesGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceBcuCurrenciesGetResponse(rsp)
+}
+
+// DaikuFinanceBcuQuoteGetWithResponse request returning *DaikuFinanceBcuQuoteGetResponse
+func (c *ClientWithResponses) DaikuFinanceBcuQuoteGetWithResponse(ctx context.Context, params *DaikuFinanceBcuQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuFinanceBcuQuoteGetResponse, error) {
+	rsp, err := c.DaikuFinanceBcuQuoteGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceBcuQuoteGetResponse(rsp)
+}
+
+// DaikuFinanceEventsGetWithResponse request returning *DaikuFinanceEventsGetResponse
+func (c *ClientWithResponses) DaikuFinanceEventsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsGetResponse, error) {
+	rsp, err := c.DaikuFinanceEventsGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsGetResponse(rsp)
+}
+
+// DaikuFinanceEventsPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceEventsPostResponse
+func (c *ClientWithResponses) DaikuFinanceEventsPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsPostWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceEventsPostWithResponse(ctx context.Context, body DaikuFinanceEventsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsPost(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsPostResponse(rsp)
+}
+
+// DaikuFinanceEventsIdGetWithResponse request returning *DaikuFinanceEventsIdGetResponse
+func (c *ClientWithResponses) DaikuFinanceEventsIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdGetResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdGet(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdGetResponse(rsp)
+}
+
+// DaikuFinanceEventsIdPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceEventsIdPostResponse
+func (c *ClientWithResponses) DaikuFinanceEventsIdPostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdPostWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceEventsIdPostWithResponse(ctx context.Context, id string, body DaikuFinanceEventsIdPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdPost(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdPostResponse(rsp)
+}
+
+// DaikuFinanceEventsIdInvitationPostWithResponse request returning *DaikuFinanceEventsIdInvitationPostResponse
+func (c *ClientWithResponses) DaikuFinanceEventsIdInvitationPostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdInvitationPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdInvitationPost(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdInvitationPostResponse(rsp)
+}
+
+// DaikuFinanceEventsIdJoinPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceEventsIdJoinPostResponse
+func (c *ClientWithResponses) DaikuFinanceEventsIdJoinPostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdJoinPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdJoinPostWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdJoinPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceEventsIdJoinPostWithResponse(ctx context.Context, id string, body DaikuFinanceEventsIdJoinPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceEventsIdJoinPostResponse, error) {
+	rsp, err := c.DaikuFinanceEventsIdJoinPost(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceEventsIdJoinPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesCommitPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesDetectPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesDetectPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesPreviewPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesReceiptPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesTranscribePost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse(rsp)
+}
+
+// DaikuFinanceHouseholdsHouseholdPkInvitePostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceHouseholdsHouseholdPkInvitePostResponse
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkInvitePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkInvitePostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkInvitePostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkInvitePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceHouseholdsHouseholdPkInvitePostWithResponse(ctx context.Context, householdPk string, body DaikuFinanceHouseholdsHouseholdPkInvitePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceHouseholdsHouseholdPkInvitePostResponse, error) {
+	rsp, err := c.DaikuFinanceHouseholdsHouseholdPkInvitePost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceHouseholdsHouseholdPkInvitePostResponse(rsp)
+}
+
+// DaikuFinanceInvitationsAcceptPostWithBodyWithResponse request with arbitrary body returning *DaikuFinanceInvitationsAcceptPostResponse
+func (c *ClientWithResponses) DaikuFinanceInvitationsAcceptPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinanceInvitationsAcceptPostResponse, error) {
+	rsp, err := c.DaikuFinanceInvitationsAcceptPostWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceInvitationsAcceptPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinanceInvitationsAcceptPostWithResponse(ctx context.Context, body DaikuFinanceInvitationsAcceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinanceInvitationsAcceptPostResponse, error) {
+	rsp, err := c.DaikuFinanceInvitationsAcceptPost(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinanceInvitationsAcceptPostResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkConnectionsGetWithResponse request returning *DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkConnectionsGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkConnectionsGet(ctx, portfolioPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkConnectionsGetResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBodyWithResponse request with arbitrary body returning *DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkConnectionsPostWithBody(ctx, portfolioPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkConnectionsPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkConnectionsPostWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkConnectionsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkConnectionsPost(ctx, portfolioPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkConnectionsPostResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkWalletDeleteWithResponse request returning *DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletDeleteWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletDelete(ctx, portfolioPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletDeleteResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkWalletGetWithResponse request returning *DaikuFinancePortfoliosPortfolioPkWalletGetResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletGetResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletGet(ctx, portfolioPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletGetResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkWalletPatchWithBodyWithResponse request with arbitrary body returning *DaikuFinancePortfoliosPortfolioPkWalletPatchResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletPatchWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPatchResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletPatchWithBody(ctx, portfolioPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletPatchWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPatchResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletPatch(ctx, portfolioPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletPatchResponse(rsp)
+}
+
+// DaikuFinancePortfoliosPortfolioPkWalletPostWithBodyWithResponse request with arbitrary body returning *DaikuFinancePortfoliosPortfolioPkWalletPostResponse
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPostResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletPostWithBody(ctx, portfolioPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuFinancePortfoliosPortfolioPkWalletPostWithResponse(ctx context.Context, portfolioPk string, body DaikuFinancePortfoliosPortfolioPkWalletPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuFinancePortfoliosPortfolioPkWalletPostResponse, error) {
+	rsp, err := c.DaikuFinancePortfoliosPortfolioPkWalletPost(ctx, portfolioPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuFinancePortfoliosPortfolioPkWalletPostResponse(rsp)
 }
 
 // DaikuHouseholdsGetWithResponse request returning *DaikuHouseholdsGetResponse
@@ -20017,6 +33704,49 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdArchivePostWit
 	return ParseDaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDelete(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatch(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx, householdPk, id, reqEditors...)
@@ -20096,6 +33826,23 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesBulkPostWithRe
 	return ParseDaikuHouseholdsHouseholdPkCategoriesBulkPostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCategoriesCopyFromPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesCopyFromPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkCategoriesReorderPostResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesReorderPostResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesReorderPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
@@ -20148,6 +33895,23 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdArchivePostW
 	return ParseDaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesIdMovePost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx, householdPk, id, reqEditors...)
@@ -20158,8 +33922,8 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePos
 }
 
 // DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse request returning *DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse
-func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse, error) {
-	rsp, err := c.DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx, householdPk, reqEditors...)
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx, householdPk, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -20270,6 +34034,258 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoryRulesIdPatchWith
 	return ParseDaikuHouseholdsHouseholdPkCategoryRulesIdPatchResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkCreditCardsGetWithResponse request returning *DaikuHouseholdsHouseholdPkCreditCardsGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkCreditCardsPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkCreditCardsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdDelete(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdGetWithResponse request returning *DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdGet(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCreditCardsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdPatch(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDelete(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostWithResponse request returning *DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCreditCardsIdRestorePost(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxGetWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGet(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatch(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatch(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePost(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDelete(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatch(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesDeleteResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesDeleteResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesDelete(ctx, householdPk, reqEditors...)
@@ -20303,6 +34319,23 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesPostWithResponse
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkExpensesPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkExpensesBulkPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesBulkPatchResponse
@@ -20339,6 +34372,15 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesBulkPostWithResp
 	return ParseDaikuHouseholdsHouseholdPkExpensesBulkPostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkExpensesInstallmentsGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesInstallmentsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesInstallmentsGet(ctx, householdPk, reqEditors...)
@@ -20363,6 +34405,138 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesInstallmentsPost
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesParseVoicePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesParseVoicePost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSamplesDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSamplesDeleteWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSamplesDelete(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSamplesGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSamplesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSamplesGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSamplesGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSamplesPostWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSamplesPostWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSamplesPost(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSamplesPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesStatsGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesStatsGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesStatsGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesStatsGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesStatsAnnualGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesStatsSeriesGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesStatsTrendGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesStatsTrendGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkExpensesStatsTrendGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesStatsTrendGet(ctx, householdPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesUnassignedCountGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkExpensesIdDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesIdDeleteResponse
@@ -20417,9 +34591,26 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdConvertToTrans
 	return ParseDaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesIdMovePostWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesIdMovePostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdMovePostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkExpensesIdMovePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesIdMovePost(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkExpensesIdMovePostResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse request returning *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse
-func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse, error) {
-	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx, householdPk, id, reqEditors...)
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx context.Context, householdPk string, id string, params *DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGet(ctx, householdPk, id, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -20433,6 +34624,41 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkExpensesIdUnlinkTransfer
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkGuidanceGetWithResponse request returning *DaikuHouseholdsHouseholdPkGuidanceGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkGuidanceGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidanceGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkGuidanceGet(ctx, householdPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkGuidanceGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkGuidancePatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkGuidancePatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkGuidancePatchWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidancePatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkGuidancePatchWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkGuidancePatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkGuidancePatchWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkGuidancePatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkGuidancePatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkGuidancePatch(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkGuidancePatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkImportDraftsIdGetWithResponse request returning *DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkImportDraftsIdGetWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkImportDraftsIdGet(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkImportDraftsIdGetResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkInstallmentPlansIdGetWithResponse request returning *DaikuHouseholdsHouseholdPkInstallmentPlansIdGetResponse
@@ -20459,6 +34685,32 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkInstallmentPlansIdPatchW
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteWithResponse(ctx context.Context, householdPk string, id string, number int, params *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDelete(ctx, householdPk, id, number, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, number int, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithBody(ctx, householdPk, id, number, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithResponse(ctx context.Context, householdPk string, id string, number int, body DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatch(ctx, householdPk, id, number, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkInstitutionsGetWithResponse request returning *DaikuHouseholdsHouseholdPkInstitutionsGetResponse
@@ -20514,8 +34766,8 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkInstitutionsIdPatchWithR
 }
 
 // DaikuHouseholdsHouseholdPkMembersGetWithResponse request returning *DaikuHouseholdsHouseholdPkMembersGetResponse
-func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkMembersGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkMembersGetResponse, error) {
-	rsp, err := c.DaikuHouseholdsHouseholdPkMembersGet(ctx, householdPk, reqEditors...)
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkMembersGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkMembersGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkMembersGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkMembersGet(ctx, householdPk, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -20668,6 +34920,49 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsGetWithRespons
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkSavedViewsGetResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkSavedViewsPostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkSavedViewsPostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkSavedViewsPostWithBody(ctx, householdPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkSavedViewsPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsPostWithResponse(ctx context.Context, householdPk string, body DaikuHouseholdsHouseholdPkSavedViewsPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsPostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkSavedViewsPost(ctx, householdPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkSavedViewsPostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkSavedViewsIdDeleteWithResponse request returning *DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsIdDeleteWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkSavedViewsIdDelete(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithBody(ctx, householdPk, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkSavedViewsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkSavedViewsIdPatch(ctx, householdPk, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkTagsGetWithResponse request returning *DaikuHouseholdsHouseholdPkTagsGetResponse
@@ -20844,6 +35139,32 @@ func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesGetWithResponse(ctx 
 	return ParseDaikuPortfoliosExposureWatchesGetResponse(rsp)
 }
 
+// DaikuPortfoliosExposureWatchesPostWithBodyWithResponse request with arbitrary body returning *DaikuPortfoliosExposureWatchesPostResponse
+func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosExposureWatchesPostWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosExposureWatchesPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesPostWithResponse(ctx context.Context, body DaikuPortfoliosExposureWatchesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosExposureWatchesPost(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosExposureWatchesPostResponse(rsp)
+}
+
+// DaikuPortfoliosExposureWatchesIdDeleteWithResponse request returning *DaikuPortfoliosExposureWatchesIdDeleteResponse
+func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesIdDeleteWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdDeleteResponse, error) {
+	rsp, err := c.DaikuPortfoliosExposureWatchesIdDelete(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosExposureWatchesIdDeleteResponse(rsp)
+}
+
 // DaikuPortfoliosExposureWatchesIdGetWithResponse request returning *DaikuPortfoliosExposureWatchesIdGetResponse
 func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesIdGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdGetResponse, error) {
 	rsp, err := c.DaikuPortfoliosExposureWatchesIdGet(ctx, id, reqEditors...)
@@ -20851,6 +35172,41 @@ func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesIdGetWithResponse(ct
 		return nil, err
 	}
 	return ParseDaikuPortfoliosExposureWatchesIdGetResponse(rsp)
+}
+
+// DaikuPortfoliosExposureWatchesIdPatchWithBodyWithResponse request with arbitrary body returning *DaikuPortfoliosExposureWatchesIdPatchResponse
+func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesIdPatchWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdPatchResponse, error) {
+	rsp, err := c.DaikuPortfoliosExposureWatchesIdPatchWithBody(ctx, id, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosExposureWatchesIdPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuPortfoliosExposureWatchesIdPatchWithResponse(ctx context.Context, id string, body DaikuPortfoliosExposureWatchesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosExposureWatchesIdPatchResponse, error) {
+	rsp, err := c.DaikuPortfoliosExposureWatchesIdPatch(ctx, id, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosExposureWatchesIdPatchResponse(rsp)
+}
+
+// DaikuPortfoliosLinkableAssetsGetWithResponse request returning *DaikuPortfoliosLinkableAssetsGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosLinkableAssetsGetWithResponse(ctx context.Context, params *DaikuPortfoliosLinkableAssetsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosLinkableAssetsGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosLinkableAssetsGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosLinkableAssetsGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsCompositionGetWithResponse request returning *DaikuPortfoliosReportsCompositionGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsCompositionGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsCompositionGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsCompositionGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsCompositionGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsCompositionGetResponse(rsp)
 }
 
 // DaikuPortfoliosReportsCurrencyExposureGetWithResponse request returning *DaikuPortfoliosReportsCurrencyExposureGetResponse
@@ -20862,6 +35218,41 @@ func (c *ClientWithResponses) DaikuPortfoliosReportsCurrencyExposureGetWithRespo
 	return ParseDaikuPortfoliosReportsCurrencyExposureGetResponse(rsp)
 }
 
+// DaikuPortfoliosReportsExposureGetWithResponse request returning *DaikuPortfoliosReportsExposureGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsExposureGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsExposureGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsExposureGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsExposureGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsExposureGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsHealthGetWithResponse request returning *DaikuPortfoliosReportsHealthGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsHealthGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsHealthGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsHealthGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsHealthGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsHealthGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsInsightsSummaryPostWithBodyWithResponse request with arbitrary body returning *DaikuPortfoliosReportsInsightsSummaryPostResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsInsightsSummaryPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsInsightsSummaryPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsInsightsSummaryPostWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsInsightsSummaryPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuPortfoliosReportsInsightsSummaryPostWithResponse(ctx context.Context, body DaikuPortfoliosReportsInsightsSummaryPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsInsightsSummaryPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsInsightsSummaryPost(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsInsightsSummaryPostResponse(rsp)
+}
+
 // DaikuPortfoliosReportsNetWorthGetWithResponse request returning *DaikuPortfoliosReportsNetWorthGetResponse
 func (c *ClientWithResponses) DaikuPortfoliosReportsNetWorthGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNetWorthGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetWorthGetResponse, error) {
 	rsp, err := c.DaikuPortfoliosReportsNetWorthGet(ctx, params, reqEditors...)
@@ -20869,6 +35260,50 @@ func (c *ClientWithResponses) DaikuPortfoliosReportsNetWorthGetWithResponse(ctx 
 		return nil, err
 	}
 	return ParseDaikuPortfoliosReportsNetWorthGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsNetworthBreakdownGetWithResponse request returning *DaikuPortfoliosReportsNetworthBreakdownGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsNetworthBreakdownGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNetworthBreakdownGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthBreakdownGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsNetworthBreakdownGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsNetworthBreakdownGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsNetworthScopeGetWithResponse request returning *DaikuPortfoliosReportsNetworthScopeGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsNetworthScopeGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopeGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsNetworthScopeGet(ctx, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsNetworthScopeGetResponse(rsp)
+}
+
+// DaikuPortfoliosReportsNetworthScopePutWithBodyWithResponse request with arbitrary body returning *DaikuPortfoliosReportsNetworthScopePutResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsNetworthScopePutWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopePutResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsNetworthScopePutWithBody(ctx, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsNetworthScopePutResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuPortfoliosReportsNetworthScopePutWithResponse(ctx context.Context, body DaikuPortfoliosReportsNetworthScopePutJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNetworthScopePutResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsNetworthScopePut(ctx, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsNetworthScopePutResponse(rsp)
+}
+
+// DaikuPortfoliosReportsNewsGetWithResponse request returning *DaikuPortfoliosReportsNewsGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosReportsNewsGetWithResponse(ctx context.Context, params *DaikuPortfoliosReportsNewsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosReportsNewsGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosReportsNewsGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosReportsNewsGetResponse(rsp)
 }
 
 // DaikuPortfoliosIdDeleteWithResponse request returning *DaikuPortfoliosIdDeleteResponse
@@ -20925,8 +35360,8 @@ func (c *ClientWithResponses) DaikuPortfoliosIdHoldingsGetWithResponse(ctx conte
 }
 
 // DaikuPortfoliosIdTotalsGetWithResponse request returning *DaikuPortfoliosIdTotalsGetResponse
-func (c *ClientWithResponses) DaikuPortfoliosIdTotalsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdTotalsGetResponse, error) {
-	rsp, err := c.DaikuPortfoliosIdTotalsGet(ctx, id, reqEditors...)
+func (c *ClientWithResponses) DaikuPortfoliosIdTotalsGetWithResponse(ctx context.Context, id string, params *DaikuPortfoliosIdTotalsGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdTotalsGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosIdTotalsGet(ctx, id, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -21047,8 +35482,8 @@ func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdPatchWithResp
 }
 
 // DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse request returning *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetResponse
-func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdCalculateGetResponse, error) {
-	rsp, err := c.DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx, portfolioPk, id, reqEditors...)
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdCalculateGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkScenariosIdCalculateGet(ctx, portfolioPk, id, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -21056,12 +35491,110 @@ func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdCalculateGetW
 }
 
 // DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse request returning *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse
-func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse, error) {
-	rsp, err := c.DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx, portfolioPk, id, reqEditors...)
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(ctx context.Context, portfolioPk string, id string, params *DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkScenariosIdRetirementGet(ctx, portfolioPk, id, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
 	return ParseDaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse(rsp)
+}
+
+// DaikuPortfoliosPortfolioPkSharesGetWithResponse request returning *DaikuPortfoliosPortfolioPkSharesGetResponse
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkSharesGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkSharesGet(ctx, portfolioPk, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosPortfolioPkSharesGetResponse(rsp)
+}
+
+// DaikuPortfoliosPortfolioPkSharesPostWithBodyWithResponse request with arbitrary body returning *DaikuPortfoliosPortfolioPkSharesPostResponse
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkSharesPostWithBodyWithResponse(ctx context.Context, portfolioPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkSharesPostWithBody(ctx, portfolioPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosPortfolioPkSharesPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkSharesPostWithResponse(ctx context.Context, portfolioPk string, body DaikuPortfoliosPortfolioPkSharesPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesPostResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkSharesPost(ctx, portfolioPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosPortfolioPkSharesPostResponse(rsp)
+}
+
+// DaikuPortfoliosPortfolioPkSharesIdDeleteWithResponse request returning *DaikuPortfoliosPortfolioPkSharesIdDeleteResponse
+func (c *ClientWithResponses) DaikuPortfoliosPortfolioPkSharesIdDeleteWithResponse(ctx context.Context, portfolioPk string, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkSharesIdDeleteResponse, error) {
+	rsp, err := c.DaikuPortfoliosPortfolioPkSharesIdDelete(ctx, portfolioPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosPortfolioPkSharesIdDeleteResponse(rsp)
+}
+
+// DaikuPricesCryptoBulkGetWithResponse request returning *DaikuPricesCryptoBulkGetResponse
+func (c *ClientWithResponses) DaikuPricesCryptoBulkGetWithResponse(ctx context.Context, params *DaikuPricesCryptoBulkGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoBulkGetResponse, error) {
+	rsp, err := c.DaikuPricesCryptoBulkGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesCryptoBulkGetResponse(rsp)
+}
+
+// DaikuPricesCryptoQuoteGetWithResponse request returning *DaikuPricesCryptoQuoteGetResponse
+func (c *ClientWithResponses) DaikuPricesCryptoQuoteGetWithResponse(ctx context.Context, params *DaikuPricesCryptoQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoQuoteGetResponse, error) {
+	rsp, err := c.DaikuPricesCryptoQuoteGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesCryptoQuoteGetResponse(rsp)
+}
+
+// DaikuPricesCryptoSearchGetWithResponse request returning *DaikuPricesCryptoSearchGetResponse
+func (c *ClientWithResponses) DaikuPricesCryptoSearchGetWithResponse(ctx context.Context, params *DaikuPricesCryptoSearchGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesCryptoSearchGetResponse, error) {
+	rsp, err := c.DaikuPricesCryptoSearchGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesCryptoSearchGetResponse(rsp)
+}
+
+// DaikuPricesHistoryGetWithResponse request returning *DaikuPricesHistoryGetResponse
+func (c *ClientWithResponses) DaikuPricesHistoryGetWithResponse(ctx context.Context, params *DaikuPricesHistoryGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesHistoryGetResponse, error) {
+	rsp, err := c.DaikuPricesHistoryGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesHistoryGetResponse(rsp)
+}
+
+// DaikuPricesNewsGetWithResponse request returning *DaikuPricesNewsGetResponse
+func (c *ClientWithResponses) DaikuPricesNewsGetWithResponse(ctx context.Context, params *DaikuPricesNewsGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesNewsGetResponse, error) {
+	rsp, err := c.DaikuPricesNewsGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesNewsGetResponse(rsp)
+}
+
+// DaikuPricesQuoteGetWithResponse request returning *DaikuPricesQuoteGetResponse
+func (c *ClientWithResponses) DaikuPricesQuoteGetWithResponse(ctx context.Context, params *DaikuPricesQuoteGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesQuoteGetResponse, error) {
+	rsp, err := c.DaikuPricesQuoteGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesQuoteGetResponse(rsp)
+}
+
+// DaikuPricesSearchGetWithResponse request returning *DaikuPricesSearchGetResponse
+func (c *ClientWithResponses) DaikuPricesSearchGetWithResponse(ctx context.Context, params *DaikuPricesSearchGetParams, reqEditors ...RequestEditorFn) (*DaikuPricesSearchGetResponse, error) {
+	rsp, err := c.DaikuPricesSearchGet(ctx, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPricesSearchGetResponse(rsp)
 }
 
 // DaikuRuleTypesGetWithResponse request returning *DaikuRuleTypesGetResponse
@@ -21123,6 +35656,426 @@ func (c *ClientWithResponses) DaikuScenariosScenarioPkRulesIdPatchWithResponse(c
 		return nil, err
 	}
 	return ParseDaikuScenariosScenarioPkRulesIdPatchResponse(rsp)
+}
+
+// ParseDaikuAccountPagesGetResponse parses an HTTP response from a DaikuAccountPagesGetWithResponse call
+func ParseDaikuAccountPagesGetResponse(rsp *http.Response) (*DaikuAccountPagesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []PublicAccountPage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAccountPagesPostResponse parses an HTTP response from a DaikuAccountPagesPostWithResponse call
+func ParseDaikuAccountPagesPostResponse(rsp *http.Response) (*DaikuAccountPagesPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest PublicAccountPage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAccountPagesEligibleAccountsGetResponse parses an HTTP response from a DaikuAccountPagesEligibleAccountsGetWithResponse call
+func ParseDaikuAccountPagesEligibleAccountsGetResponse(rsp *http.Response) (*DaikuAccountPagesEligibleAccountsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesEligibleAccountsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []PublicPageAccount
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAccountPagesIdDeleteResponse parses an HTTP response from a DaikuAccountPagesIdDeleteWithResponse call
+func ParseDaikuAccountPagesIdDeleteResponse(rsp *http.Response) (*DaikuAccountPagesIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAccountPagesIdGetResponse parses an HTTP response from a DaikuAccountPagesIdGetWithResponse call
+func ParseDaikuAccountPagesIdGetResponse(rsp *http.Response) (*DaikuAccountPagesIdGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesIdGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAccountPage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAccountPagesIdPatchResponse parses an HTTP response from a DaikuAccountPagesIdPatchWithResponse call
+func ParseDaikuAccountPagesIdPatchResponse(rsp *http.Response) (*DaikuAccountPagesIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAccountPagesIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAccountPage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAiUsageMeGetResponse parses an HTTP response from a DaikuAiUsageMeGetWithResponse call
+func ParseDaikuAiUsageMeGetResponse(rsp *http.Response) (*DaikuAiUsageMeGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAiUsageMeGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest AIUsage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
 }
 
 // ParseDaikuAssetsIdCashflowsGetResponse parses an HTTP response from a DaikuAssetsIdCashflowsGetWithResponse call
@@ -21599,6 +36552,255 @@ func ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse(rsp *http.Respon
 	return response, nil
 }
 
+// ParseDaikuAssetsIdMoveGetResponse parses an HTTP response from a DaikuAssetsIdMoveGetWithResponse call
+func ParseDaikuAssetsIdMoveGetResponse(rsp *http.Response) (*DaikuAssetsIdMoveGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdMoveGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest AssetMoveOptions
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdMovePostResponse parses an HTTP response from a DaikuAssetsIdMovePostWithResponse call
+func ParseDaikuAssetsIdMovePostResponse(rsp *http.Response) (*DaikuAssetsIdMovePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdMovePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAsset
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdReturnsGetResponse parses an HTTP response from a DaikuAssetsIdReturnsGetWithResponse call
+func ParseDaikuAssetsIdReturnsGetResponse(rsp *http.Response) (*DaikuAssetsIdReturnsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdReturnsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest struct {
+			Benchmarks   *[]map[string]interface{} `json:"benchmarks,omitempty"`
+			Irr          *float32                  `json:"irr"`
+			TotalCashIn  *string                   `json:"total_cash_in,omitempty"`
+			TotalCashOut *string                   `json:"total_cash_out,omitempty"`
+		}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdValueDaysGetResponse parses an HTTP response from a DaikuAssetsIdValueDaysGetWithResponse call
+func ParseDaikuAssetsIdValueDaysGetResponse(rsp *http.Response) (*DaikuAssetsIdValueDaysGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdValueDaysGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuAssetsIdValueHistoryGetResponse parses an HTTP response from a DaikuAssetsIdValueHistoryGetWithResponse call
 func ParseDaikuAssetsIdValueHistoryGetResponse(rsp *http.Response) (*DaikuAssetsIdValueHistoryGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -21798,6 +37000,128 @@ func ParseDaikuAssetsIdValueHistoryVhPkPatchResponse(rsp *http.Response) (*Daiku
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest AssetValueHistory
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdValueSeriesGetResponse parses an HTTP response from a DaikuAssetsIdValueSeriesGetWithResponse call
+func ParseDaikuAssetsIdValueSeriesGetResponse(rsp *http.Response) (*DaikuAssetsIdValueSeriesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdValueSeriesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuBillingResourceLimitsGetResponse parses an HTTP response from a DaikuBillingResourceLimitsGetWithResponse call
+func ParseDaikuBillingResourceLimitsGetResponse(rsp *http.Response) (*DaikuBillingResourceLimitsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuBillingResourceLimitsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ResourceStatus
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -22222,6 +37546,1524 @@ func ParseDaikuExchangeRatesGetResponse(rsp *http.Response) (*DaikuExchangeRates
 			return nil, err
 		}
 		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceBcuCurrenciesGetResponse parses an HTTP response from a DaikuFinanceBcuCurrenciesGetWithResponse call
+func ParseDaikuFinanceBcuCurrenciesGetResponse(rsp *http.Response) (*DaikuFinanceBcuCurrenciesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceBcuCurrenciesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceBcuQuoteGetResponse parses an HTTP response from a DaikuFinanceBcuQuoteGetWithResponse call
+func ParseDaikuFinanceBcuQuoteGetResponse(rsp *http.Response) (*DaikuFinanceBcuQuoteGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceBcuQuoteGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsGetResponse parses an HTTP response from a DaikuFinanceEventsGetWithResponse call
+func ParseDaikuFinanceEventsGetResponse(rsp *http.Response) (*DaikuFinanceEventsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsPostResponse parses an HTTP response from a DaikuFinanceEventsPostWithResponse call
+func ParseDaikuFinanceEventsPostResponse(rsp *http.Response) (*DaikuFinanceEventsPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsIdGetResponse parses an HTTP response from a DaikuFinanceEventsIdGetWithResponse call
+func ParseDaikuFinanceEventsIdGetResponse(rsp *http.Response) (*DaikuFinanceEventsIdGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsIdGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsIdPostResponse parses an HTTP response from a DaikuFinanceEventsIdPostWithResponse call
+func ParseDaikuFinanceEventsIdPostResponse(rsp *http.Response) (*DaikuFinanceEventsIdPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsIdPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsIdInvitationPostResponse parses an HTTP response from a DaikuFinanceEventsIdInvitationPostWithResponse call
+func ParseDaikuFinanceEventsIdInvitationPostResponse(rsp *http.Response) (*DaikuFinanceEventsIdInvitationPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsIdInvitationPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceEventsIdJoinPostResponse parses an HTTP response from a DaikuFinanceEventsIdJoinPostWithResponse call
+func ParseDaikuFinanceEventsIdJoinPostResponse(rsp *http.Response) (*DaikuFinanceEventsIdJoinPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceEventsIdJoinPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkAccountsIdLinkExistingPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkExpensesDeleteSelectedPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesCommitPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesCommitPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesDetectPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesDetectPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesPreviewPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesReceiptPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesTranscribePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesZcuentasCommitPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkFilesZcuentasPreviewPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceHouseholdsHouseholdPkInvitePostResponse parses an HTTP response from a DaikuFinanceHouseholdsHouseholdPkInvitePostWithResponse call
+func ParseDaikuFinanceHouseholdsHouseholdPkInvitePostResponse(rsp *http.Response) (*DaikuFinanceHouseholdsHouseholdPkInvitePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceHouseholdsHouseholdPkInvitePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinanceInvitationsAcceptPostResponse parses an HTTP response from a DaikuFinanceInvitationsAcceptPostWithResponse call
+func ParseDaikuFinanceInvitationsAcceptPostResponse(rsp *http.Response) (*DaikuFinanceInvitationsAcceptPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinanceInvitationsAcceptPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkConnectionsGetResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkConnectionsGetWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkConnectionsGetResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkConnectionsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkConnectionsPostResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkConnectionsPostWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkConnectionsPostResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkConnectionsPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkWalletDeleteResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkWalletDeleteWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkWalletDeleteResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkWalletDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkWalletGetResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkWalletGetWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkWalletGetResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkWalletGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkWalletGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest WalletIntegration
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkWalletPatchResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkWalletPatchWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkWalletPatchResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkWalletPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkWalletPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest WalletIntegration
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuFinancePortfoliosPortfolioPkWalletPostResponse parses an HTTP response from a DaikuFinancePortfoliosPortfolioPkWalletPostWithResponse call
+func ParseDaikuFinancePortfoliosPortfolioPkWalletPostResponse(rsp *http.Response) (*DaikuFinancePortfoliosPortfolioPkWalletPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuFinancePortfoliosPortfolioPkWalletPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest WalletIntegration
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
 		var dest PublicError
@@ -23218,6 +40060,189 @@ func ParseDaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse(rsp *http.Resp
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkAccountsIdLinkToPortfolioPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest Account
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Account
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkAccountsIdLinkedAssetPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Account
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse call
 func ParseDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -23645,6 +40670,67 @@ func ParseDaikuHouseholdsHouseholdPkCategoriesBulkPostResponse(rsp *http.Respons
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCategoriesCopyFromPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCategoriesCopyFromPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest []Category
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkCategoriesReorderPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCategoriesReorderPostWithResponse call
 func ParseDaikuHouseholdsHouseholdPkCategoriesReorderPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCategoriesReorderPostResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -23830,6 +40916,67 @@ func ParseDaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse(rsp *http.Re
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest PublicCategory
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCategoriesIdMovePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCategoriesIdMovePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CategoryMovePlan
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -24471,6 +41618,1212 @@ func ParseDaikuHouseholdsHouseholdPkCategoryRulesIdPatchResponse(rsp *http.Respo
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkCreditCardsGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []CardRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest CardRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsIdDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsIdGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsIdGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsIdGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsIdGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CardRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsIdPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CardRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsIdPermanentDeleteDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCreditCardsIdRestorePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CardRead
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureInboxGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureInboxGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []Capture
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureInboxIdGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Capture
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureInboxIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Capture
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureInboxIdConfirmPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Capture
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureInboxIdDiscardPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Capture
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureMailboxGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Mailbox
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureMailboxPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Mailbox
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureMailboxPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Mailbox
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest Mailbox
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureMailboxRotatePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Mailbox
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureSourcesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []Source
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureSourcesPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest Source
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkEmailCaptureSourcesIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Source
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkExpensesDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse call
 func ParseDaikuHouseholdsHouseholdPkExpensesDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesDeleteResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -24661,6 +43014,67 @@ func ParseDaikuHouseholdsHouseholdPkExpensesPostResponse(rsp *http.Response) (*D
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesAssignUnassignedPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkExpensesBulkPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesBulkPatchWithResponse call
 func ParseDaikuHouseholdsHouseholdPkExpensesBulkPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesBulkPatchResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -24783,6 +43197,67 @@ func ParseDaikuHouseholdsHouseholdPkExpensesBulkPostResponse(rsp *http.Response)
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesDescriptionSuggestionsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []DescriptionSuggestion
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesInstallmentsGetWithResponse call
 func ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -24864,6 +43339,738 @@ func ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsPostResponse(rsp *http.R
 			return nil, err
 		}
 		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesInstallmentsPendingGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PendingInstallmentPlanPage
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesParseVoicePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesParseVoicePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesSamplesDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesSamplesDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesSamplesGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesSamplesGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesSamplesGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesSamplesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesSamplesPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesSamplesPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesSamplesPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesSamplesPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesStatsGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesStatsGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesStatsGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesStatsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesStatsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesStatsAnnualGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesStatsSeriesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesStatsTrendGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesStatsTrendGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesSuggestCategoryPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CategorySuggestion
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesSuggestRuleConceptPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesUnassignedCountGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
 		var dest PublicError
@@ -25142,6 +44349,67 @@ func ParseDaikuHouseholdsHouseholdPkExpensesIdConvertToTransferPostResponse(rsp 
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkExpensesIdMovePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesIdMovePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkExpensesIdMovePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkExpensesIdMovePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest Expense
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse call
 func ParseDaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -25219,6 +44487,189 @@ func ParseDaikuHouseholdsHouseholdPkExpensesIdUnlinkTransferPostResponse(rsp *ht
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest TransferUnlinkResponse
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkGuidanceGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkGuidanceGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkGuidanceGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkGuidanceGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkGuidanceGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkGuidancePatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkGuidancePatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkGuidancePatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkGuidancePatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkGuidancePatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkImportDraftsIdGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkImportDraftsIdGetWithResponse call
+func ParseDaikuHouseholdsHouseholdPkImportDraftsIdGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkImportDraftsIdGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -25346,6 +44797,114 @@ func ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdPatchResponse(rsp *http.Re
 		}
 		response.JSON200 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkInstallmentPlansIdCuotasNumberPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
 		var dest PublicError
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
@@ -26409,6 +45968,182 @@ func ParseDaikuHouseholdsHouseholdPkSavedViewsGetResponse(rsp *http.Response) (*
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkSavedViewsPostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkSavedViewsPostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkSavedViewsPostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkSavedViewsPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkSavedViewsPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest SavedView
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkSavedViewsIdDeleteWithResponse call
+func ParseDaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkSavedViewsIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkSavedViewsIdPatchWithResponse call
+func ParseDaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkSavedViewsIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest SavedView
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkTagsGetResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkTagsGetWithResponse call
 func ParseDaikuHouseholdsHouseholdPkTagsGetResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkTagsGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -27249,6 +46984,121 @@ func ParseDaikuPortfoliosExposureWatchesGetResponse(rsp *http.Response) (*DaikuP
 	return response, nil
 }
 
+// ParseDaikuPortfoliosExposureWatchesPostResponse parses an HTTP response from a DaikuPortfoliosExposureWatchesPostWithResponse call
+func ParseDaikuPortfoliosExposureWatchesPostResponse(rsp *http.Response) (*DaikuPortfoliosExposureWatchesPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosExposureWatchesPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest ExposureWatch
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosExposureWatchesIdDeleteResponse parses an HTTP response from a DaikuPortfoliosExposureWatchesIdDeleteWithResponse call
+func ParseDaikuPortfoliosExposureWatchesIdDeleteResponse(rsp *http.Response) (*DaikuPortfoliosExposureWatchesIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosExposureWatchesIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuPortfoliosExposureWatchesIdGetResponse parses an HTTP response from a DaikuPortfoliosExposureWatchesIdGetWithResponse call
 func ParseDaikuPortfoliosExposureWatchesIdGetResponse(rsp *http.Response) (*DaikuPortfoliosExposureWatchesIdGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -27265,6 +47115,189 @@ func ParseDaikuPortfoliosExposureWatchesIdGetResponse(rsp *http.Response) (*Daik
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest ExposureWatch
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosExposureWatchesIdPatchResponse parses an HTTP response from a DaikuPortfoliosExposureWatchesIdPatchWithResponse call
+func ParseDaikuPortfoliosExposureWatchesIdPatchResponse(rsp *http.Response) (*DaikuPortfoliosExposureWatchesIdPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosExposureWatchesIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest ExposureWatch
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosLinkableAssetsGetResponse parses an HTTP response from a DaikuPortfoliosLinkableAssetsGetWithResponse call
+func ParseDaikuPortfoliosLinkableAssetsGetResponse(rsp *http.Response) (*DaikuPortfoliosLinkableAssetsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosLinkableAssetsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsCompositionGetResponse parses an HTTP response from a DaikuPortfoliosReportsCompositionGetWithResponse call
+func ParseDaikuPortfoliosReportsCompositionGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsCompositionGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsCompositionGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -27371,6 +47404,189 @@ func ParseDaikuPortfoliosReportsCurrencyExposureGetResponse(rsp *http.Response) 
 	return response, nil
 }
 
+// ParseDaikuPortfoliosReportsExposureGetResponse parses an HTTP response from a DaikuPortfoliosReportsExposureGetWithResponse call
+func ParseDaikuPortfoliosReportsExposureGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsExposureGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsExposureGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsHealthGetResponse parses an HTTP response from a DaikuPortfoliosReportsHealthGetWithResponse call
+func ParseDaikuPortfoliosReportsHealthGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsHealthGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsHealthGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsInsightsSummaryPostResponse parses an HTTP response from a DaikuPortfoliosReportsInsightsSummaryPostWithResponse call
+func ParseDaikuPortfoliosReportsInsightsSummaryPostResponse(rsp *http.Response) (*DaikuPortfoliosReportsInsightsSummaryPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsInsightsSummaryPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuPortfoliosReportsNetWorthGetResponse parses an HTTP response from a DaikuPortfoliosReportsNetWorthGetWithResponse call
 func ParseDaikuPortfoliosReportsNetWorthGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsNetWorthGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -27387,6 +47603,250 @@ func ParseDaikuPortfoliosReportsNetWorthGetResponse(rsp *http.Response) (*DaikuP
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest NetWorthSeries
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsNetworthBreakdownGetResponse parses an HTTP response from a DaikuPortfoliosReportsNetworthBreakdownGetWithResponse call
+func ParseDaikuPortfoliosReportsNetworthBreakdownGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsNetworthBreakdownGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsNetworthBreakdownGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsNetworthScopeGetResponse parses an HTTP response from a DaikuPortfoliosReportsNetworthScopeGetWithResponse call
+func ParseDaikuPortfoliosReportsNetworthScopeGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsNetworthScopeGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsNetworthScopeGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsNetworthScopePutResponse parses an HTTP response from a DaikuPortfoliosReportsNetworthScopePutWithResponse call
+func ParseDaikuPortfoliosReportsNetworthScopePutResponse(rsp *http.Response) (*DaikuPortfoliosReportsNetworthScopePutResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsNetworthScopePutResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosReportsNewsGetResponse parses an HTTP response from a DaikuPortfoliosReportsNewsGetWithResponse call
+func ParseDaikuPortfoliosReportsNewsGetResponse(rsp *http.Response) (*DaikuPortfoliosReportsNewsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosReportsNewsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
@@ -28403,6 +48863,609 @@ func ParseDaikuPortfoliosPortfolioPkScenariosIdRetirementGetResponse(rsp *http.R
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest RetirementResult
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosPortfolioPkSharesGetResponse parses an HTTP response from a DaikuPortfoliosPortfolioPkSharesGetWithResponse call
+func ParseDaikuPortfoliosPortfolioPkSharesGetResponse(rsp *http.Response) (*DaikuPortfoliosPortfolioPkSharesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosPortfolioPkSharesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest []PortfolioShare
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosPortfolioPkSharesPostResponse parses an HTTP response from a DaikuPortfoliosPortfolioPkSharesPostWithResponse call
+func ParseDaikuPortfoliosPortfolioPkSharesPostResponse(rsp *http.Response) (*DaikuPortfoliosPortfolioPkSharesPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosPortfolioPkSharesPostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 201:
+		var dest PortfolioShare
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON201 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosPortfolioPkSharesIdDeleteResponse parses an HTTP response from a DaikuPortfoliosPortfolioPkSharesIdDeleteWithResponse call
+func ParseDaikuPortfoliosPortfolioPkSharesIdDeleteResponse(rsp *http.Response) (*DaikuPortfoliosPortfolioPkSharesIdDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosPortfolioPkSharesIdDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesCryptoBulkGetResponse parses an HTTP response from a DaikuPricesCryptoBulkGetWithResponse call
+func ParseDaikuPricesCryptoBulkGetResponse(rsp *http.Response) (*DaikuPricesCryptoBulkGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesCryptoBulkGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesCryptoQuoteGetResponse parses an HTTP response from a DaikuPricesCryptoQuoteGetWithResponse call
+func ParseDaikuPricesCryptoQuoteGetResponse(rsp *http.Response) (*DaikuPricesCryptoQuoteGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesCryptoQuoteGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesCryptoSearchGetResponse parses an HTTP response from a DaikuPricesCryptoSearchGetWithResponse call
+func ParseDaikuPricesCryptoSearchGetResponse(rsp *http.Response) (*DaikuPricesCryptoSearchGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesCryptoSearchGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesHistoryGetResponse parses an HTTP response from a DaikuPricesHistoryGetWithResponse call
+func ParseDaikuPricesHistoryGetResponse(rsp *http.Response) (*DaikuPricesHistoryGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesHistoryGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesNewsGetResponse parses an HTTP response from a DaikuPricesNewsGetWithResponse call
+func ParseDaikuPricesNewsGetResponse(rsp *http.Response) (*DaikuPricesNewsGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesNewsGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesQuoteGetResponse parses an HTTP response from a DaikuPricesQuoteGetWithResponse call
+func ParseDaikuPricesQuoteGetResponse(rsp *http.Response) (*DaikuPricesQuoteGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesQuoteGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPricesSearchGetResponse parses an HTTP response from a DaikuPricesSearchGetWithResponse call
+func ParseDaikuPricesSearchGetResponse(rsp *http.Response) (*DaikuPricesSearchGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPricesSearchGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest map[string]interface{}
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}

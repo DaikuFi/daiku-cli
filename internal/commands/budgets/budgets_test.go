@@ -32,7 +32,7 @@ func (f *fakeAPI) Summary(_ context.Context, _ string, p *daikuv1.DaikuHousehold
 	f.summary = p
 	return &SummaryResponse{}, nil
 }
-func (f *fakeAPI) List(context.Context, string) ([]daikuv1.CategoryBudget, error) {
+func (f *fakeAPI) List(context.Context, string, *daikuv1.DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams) ([]daikuv1.CategoryBudget, error) {
 	return []daikuv1.CategoryBudget{}, nil
 }
 func (f *fakeAPI) Create(_ context.Context, _ string, b daikuv1.CategoryBudgetRequest) (*daikuv1.CategoryBudget, error) {

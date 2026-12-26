@@ -1,0 +1,5155 @@
+[
+  {
+    "command": "categories move-status",
+    "method": "GET",
+    "path": "households/{household_pk}/category-move-jobs/{id}/",
+    "description": "Check progress of a category move between households.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "members list",
+    "method": "GET",
+    "path": "households/{household_pk}/members/",
+    "description": "List household members and roles.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "include_suspended": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "category-rules list",
+    "method": "GET",
+    "path": "households/{household_pk}/category-rules/",
+    "description": "List category rules.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "saved-views list",
+    "method": "GET",
+    "path": "households/{household_pk}/saved-views/",
+    "description": "List saved views.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "exposure-watches list",
+    "method": "GET",
+    "path": "portfolios/exposure-watches/",
+    "description": "List exposure watches.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "ordering": {
+          "type": "string",
+          "description": "Which field to use when ordering the results."
+        },
+        "page": {
+          "type": "integer",
+          "description": "A page number within the paginated result set."
+        },
+        "search": {
+          "type": "string",
+          "description": "A search term."
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "exposure-watches get",
+    "method": "GET",
+    "path": "portfolios/exposure-watches/{id}/",
+    "description": "Get exposure watches.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards list",
+    "method": "GET",
+    "path": "households/{household_pk}/credit-cards/",
+    "description": "List credit cards with balances, cycles and limits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards get",
+    "method": "GET",
+    "path": "households/{household_pk}/credit-cards/{id}/",
+    "description": "Get credit cards with balances, cycles and limits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "shares list",
+    "method": "GET",
+    "path": "portfolios/{portfolio_pk}/shares/",
+    "description": "List portfolio sharing permissions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        }
+      },
+      "required": [
+        "portfolio_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "email-sources list",
+    "method": "GET",
+    "path": "households/{household_pk}/email-capture/sources/",
+    "description": "List authorized senders for email imports.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "captures list",
+    "method": "GET",
+    "path": "households/{household_pk}/email-capture/inbox/",
+    "description": "List transactions captured from email.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "captures get",
+    "method": "GET",
+    "path": "households/{household_pk}/email-capture/inbox/{id}/",
+    "description": "Get transactions captured from email.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "pages list",
+    "method": "GET",
+    "path": "account-pages/",
+    "description": "List public account pages.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "pages get",
+    "method": "GET",
+    "path": "account-pages/{id}/",
+    "description": "Get public account pages.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "installments pending",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/installments/pending/",
+    "description": "Find plans with pending installments by account or search text.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "account": {
+          "type": "string"
+        },
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "page": {
+          "type": "integer"
+        },
+        "page_size": {
+          "type": "integer"
+        },
+        "q": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions unassigned",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/unassigned-count/",
+    "description": "Count unassigned transactions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions descriptions",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/description-suggestions/",
+    "description": "Suggest descriptions from household history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "q": {
+          "type": "string",
+          "description": "At least two letters of a description."
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "expense",
+            "income"
+          ]
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports spending",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/stats/",
+    "description": "Read household totals, category breakdowns and comparisons.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "date_from": {
+          "type": "string",
+          "format": "date",
+          "description": "Inclusive range start; requires date_to. Overrides year/month."
+        },
+        "date_to": {
+          "type": "string",
+          "format": "date",
+          "description": "Inclusive range end; requires date_from."
+        },
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "month": {
+          "type": "string",
+          "description": "Month 1–12, or `all` for the full year (defaults to current month)."
+        },
+        "year": {
+          "type": "integer",
+          "description": "Year, e.g. 2026 (defaults to current year)."
+        },
+        "rollup": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports annual",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/stats/annual/",
+    "description": "Review annual transactions with optional scheduled estimates and creator split.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "include_future": {
+          "type": "integer"
+        },
+        "split": {
+          "type": "string"
+        },
+        "tag": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports trend",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/stats/trend/",
+    "description": "Compare selected months as comma-separated YYYY-MM values.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "months": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports series",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/stats/series/",
+    "description": "Get a monthly series grouped by dimension.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "dimension": {
+          "type": "string"
+        },
+        "tag": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "months": {
+          "type": "integer"
+        },
+        "end": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets destinations",
+    "method": "GET",
+    "path": "assets/{id}/move/",
+    "description": "List eligible destinations before moving this asset.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets returns",
+    "method": "GET",
+    "path": "assets/{id}/returns/",
+    "description": "Calculate historical returns on an asset.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets value-series",
+    "method": "GET",
+    "path": "assets/{id}/value-series/",
+    "description": "Read the asset valuation curve.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "period": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets value-days",
+    "method": "GET",
+    "path": "assets/{id}/value-days/",
+    "description": "Page through daily asset valuations.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "limit": {
+          "type": "integer"
+        },
+        "cursor": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets linkable",
+    "method": "GET",
+    "path": "portfolios/linkable-assets/",
+    "description": "List assets eligible for account linking.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "exclude_account": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports breakdown",
+    "method": "GET",
+    "path": "portfolios/reports/networth-breakdown/",
+    "description": "Read net worth by component and period.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string"
+        },
+        "period": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports scope",
+    "method": "GET",
+    "path": "portfolios/reports/networth-scope/",
+    "description": "Read inclusion preferences for net worth.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports exposure",
+    "method": "GET",
+    "path": "portfolios/reports/exposure/",
+    "description": "Read exposure by asset.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports composition",
+    "method": "GET",
+    "path": "portfolios/reports/composition/",
+    "description": "Read portfolio composition by group.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "group_by": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports health",
+    "method": "GET",
+    "path": "portfolios/reports/health/",
+    "description": "Read portfolio health metrics.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports news",
+    "method": "GET",
+    "path": "portfolios/reports/news/",
+    "description": "Find news relevant to holdings.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string"
+        },
+        "lang": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "mailbox get",
+    "method": "GET",
+    "path": "households/{household_pk}/email-capture/mailbox/",
+    "description": "Read household import mailbox settings.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "pages eligible",
+    "method": "GET",
+    "path": "account-pages/eligible-accounts/",
+    "description": "List accounts eligible for public pages.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "usage ai",
+    "method": "GET",
+    "path": "ai-usage/me/",
+    "description": "Read your AI usage.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "wallet get",
+    "method": "GET",
+    "path": "finance/portfolios/{portfolio_pk}/wallet/",
+    "description": "Get a public-address wallet connection. Never supply private keys or seed phrases.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        }
+      },
+      "required": [
+        "portfolio_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "connections list",
+    "method": "GET",
+    "path": "finance/portfolios/{portfolio_pk}/connections/",
+    "description": "List active portfolio connection IDs and refresh status.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        }
+      },
+      "required": [
+        "portfolio_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "usage limits",
+    "method": "GET",
+    "path": "billing/resource-limits/",
+    "description": "Read resource limits for yourself, a household or a portfolio.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_id": {
+          "type": "string",
+          "description": "Household capacity; mutually exclusive with portfolio_id."
+        },
+        "portfolio_id": {
+          "type": "string",
+          "description": "Portfolio capacity; mutually exclusive with household_id."
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "bcu quote",
+    "method": "GET",
+    "path": "finance/bcu/quote/",
+    "description": "Read a BCU quote for a currency and date.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string"
+        },
+        "date": {
+          "type": "string"
+        },
+        "fallback": {
+          "type": "string"
+        },
+        "expressed_as": {
+          "type": "string"
+        },
+        "criterion": {
+          "type": "string"
+        },
+        "rate": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "currency",
+        "date"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "bcu currencies",
+    "method": "GET",
+    "path": "finance/bcu/currencies/",
+    "description": "List available BCU currencies.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "guidance get",
+    "method": "GET",
+    "path": "households/{household_pk}/guidance/",
+    "description": "Read onboarding milestones for this household.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "events list",
+    "method": "GET",
+    "path": "finance/events/",
+    "description": "List shared events in which you participate.",
+    "schema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "events get",
+    "method": "GET",
+    "path": "finance/events/{id}/",
+    "description": "Review participants, purchases, balances and settlement payments.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports draft",
+    "method": "GET",
+    "path": "households/{household_pk}/import/drafts/{id}/",
+    "description": "Review a prepared import draft.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "samples status",
+    "method": "GET",
+    "path": "households/{household_pk}/expenses/samples/",
+    "description": "Check for sample data.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices quote",
+    "method": "GET",
+    "path": "prices/quote/",
+    "description": "Read market data for quote.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "symbol": {
+          "type": "string",
+          "description": "Ticker symbol, e.g. `AAPL`."
+        }
+      },
+      "required": [
+        "symbol"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices search",
+    "method": "GET",
+    "path": "prices/search/",
+    "description": "Read market data for search.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "q": {
+          "type": "string",
+          "description": "Search text matched against ticker symbols and company names."
+        }
+      },
+      "required": [
+        "q"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices history",
+    "method": "GET",
+    "path": "prices/history/",
+    "description": "Read market data for history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "format": "date",
+          "description": "Start date `YYYY-MM-DD` (defaults to one year ago)."
+        },
+        "symbol": {
+          "type": "string",
+          "description": "Ticker symbol."
+        }
+      },
+      "required": [
+        "symbol"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices news",
+    "method": "GET",
+    "path": "prices/news/",
+    "description": "Read market data for news.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "lang": {
+          "type": "string",
+          "description": "UI language for localized news (`en`, `es`, `pt`; default `en`). Falls back to English when the localized feed is empty."
+        },
+        "limit": {
+          "type": "integer",
+          "description": "Max number of articles to return (1–20, default 8)."
+        },
+        "symbol": {
+          "type": "string",
+          "description": "Ticker symbol, e.g. `AAPL`."
+        }
+      },
+      "required": [
+        "symbol"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices crypto-quote",
+    "method": "GET",
+    "path": "prices/crypto/quote/",
+    "description": "Read market data for crypto quote.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "symbol": {
+          "type": "string",
+          "description": "Crypto symbol, e.g. `BTC`."
+        }
+      },
+      "required": [
+        "symbol"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices crypto-search",
+    "method": "GET",
+    "path": "prices/crypto/search/",
+    "description": "Read market data for crypto search.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "q": {
+          "type": "string",
+          "description": "Search text matched against crypto symbols and names."
+        }
+      },
+      "required": [
+        "q"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "prices crypto-bulk",
+    "method": "GET",
+    "path": "prices/crypto/bulk/",
+    "description": "Read market data for crypto bulk.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "symbols": {
+          "type": "string",
+          "description": "Comma-separated crypto symbols, e.g. `BTC,ETH,SOL`."
+        }
+      },
+      "required": [
+        "symbols"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "households archive",
+    "method": "POST",
+    "path": "households/{id}/archive/",
+    "description": "Archive the selected household while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "households unarchive",
+    "method": "POST",
+    "path": "households/{id}/unarchive/",
+    "description": "Unarchive the selected household while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "categories archive",
+    "method": "POST",
+    "path": "households/{household_pk}/categories/{id}/archive/",
+    "description": "Archive the selected category while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "categories unarchive",
+    "method": "POST",
+    "path": "households/{household_pk}/categories/{id}/unarchive/",
+    "description": "Unarchive the selected category while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "portfolios archive",
+    "method": "POST",
+    "path": "portfolios/{id}/archive/",
+    "description": "Archive the selected portfolio while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "portfolios unarchive",
+    "method": "POST",
+    "path": "portfolios/{id}/unarchive/",
+    "description": "Unarchive the selected portfolio while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets archive",
+    "method": "POST",
+    "path": "buckets/{bucket_pk}/assets/{id}/archive/",
+    "description": "Archive the selected asset while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "bucket_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "bucket_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "bucket_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets unarchive",
+    "method": "POST",
+    "path": "buckets/{bucket_pk}/assets/{id}/unarchive/",
+    "description": "Unarchive the selected asset while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "bucket_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "bucket_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "bucket_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "accounts bulk-create",
+    "method": "POST",
+    "path": "households/{household_pk}/accounts/bulk/",
+    "description": "Create multiple accounts in the selected household.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PublicAccountWriteRequest"
+          }
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PublicAccountWriteRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "emoji": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 10
+            },
+            "group": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^agp_[0-9a-f]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "sort_order": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "account_type": {
+              "$ref": "#/$defs/PublicAccountWriteAccountTypeEnum"
+            },
+            "institution": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^inst_[0-9a-f]{32}$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "currency": {
+              "$ref": "#/$defs/Currency595Enum"
+            },
+            "opening_balance": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+            },
+            "is_default": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "PublicAccountWriteAccountTypeEnum": {
+          "enum": [
+            "checking",
+            "savings",
+            "credit_card",
+            "loan",
+            "investment",
+            "cash",
+            "other"
+          ],
+          "type": "string",
+          "description": "* `checking` - checking\n* `savings` - savings\n* `credit_card` - credit_card\n* `loan` - loan\n* `investment` - investment\n* `cash` - cash\n* `other` - other"
+        },
+        "Currency595Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - UYU\n* `USD` - USD\n* `EUR` - EUR\n* `BRL` - BRL\n* `GBP` - GBP\n* `ARS` - ARS\n* `UI` - UI\n* `CLP` - CLP\n* `COP` - COP\n* `MXN` - MXN\n* `PEN` - PEN\n* `PYG` - PYG\n* `BOB` - BOB\n* `VES` - VES\n* `GTQ` - GTQ\n* `HNL` - HNL\n* `CRC` - CRC\n* `NIO` - NIO\n* `PAB` - PAB\n* `DOP` - DOP"
+        }
+      }
+    }
+  },
+  {
+    "command": "categories bulk-create",
+    "method": "POST",
+    "path": "households/{household_pk}/categories/bulk/",
+    "description": "Create multiple categories in the selected household.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/CategoryRequest"
+          }
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CategoryRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "emoji": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 10
+            },
+            "parent": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "default_account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "applies_to": {
+              "$ref": "#/$defs/AppliesToEnum"
+            },
+            "budget_amount": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "decimal",
+                  "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
+                  "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/."
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "budget_period": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/BudgetPeriodEnum"
+                }
+              ],
+              "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `monthly` - Monthly\n* `yearly` - Yearly"
+            },
+            "budget_currency": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/DashboardCurrency3e8Enum"
+                }
+              ],
+              "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+            },
+            "sort_order": {
+              "type": "integer",
+              "maximum": 2147483647,
+              "minimum": 0
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        "AppliesToEnum": {
+          "enum": [
+            "all",
+            "expense",
+            "income"
+          ],
+          "type": "string",
+          "description": "* `all` - All\n* `expense` - Expenses\n* `income` - Income"
+        },
+        "BudgetPeriodEnum": {
+          "enum": [
+            "monthly",
+            "yearly"
+          ],
+          "type": "string",
+          "description": "* `monthly` - Monthly\n* `yearly` - Yearly"
+        },
+        "DashboardCurrency3e8Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+        }
+      }
+    }
+  },
+  {
+    "command": "accounts delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/accounts/{id}/",
+    "description": "Remove an unused account or archive one with history. Select a new default first.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "recurring generate",
+    "method": "POST",
+    "path": "households/{household_pk}/recurring/generate/",
+    "description": "Generate due recurring transactions for the household. Review the templates first.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "members update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/members/{id}/",
+    "description": "Update household members and roles.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedUpdateMemberRoleRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedUpdateMemberRoleRequest": {
+          "type": "object",
+          "properties": {
+            "role": {
+              "$ref": "#/$defs/Role43bEnum"
+            }
+          },
+          "additionalProperties": false
+        },
+        "Role43bEnum": {
+          "enum": [
+            "admin",
+            "editor",
+            "viewer"
+          ],
+          "type": "string",
+          "description": "* `admin` - admin\n* `editor` - editor\n* `viewer` - viewer"
+        }
+      }
+    }
+  },
+  {
+    "command": "members delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/members/{id}/",
+    "description": "Delete household members and roles.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "category-rules create",
+    "method": "POST",
+    "path": "households/{household_pk}/category-rules/",
+    "description": "Create category rules.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/CategoryRuleRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CategoryRuleRequest": {
+          "type": "object",
+          "properties": {
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 50
+            },
+            "operator": {
+              "$ref": "#/$defs/OperatorEnum"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "priority": {
+              "type": "integer",
+              "maximum": 2147483647,
+              "minimum": 0
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "category",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        "OperatorEnum": {
+          "enum": [
+            "icontains",
+            "istarts_with",
+            "iendswith",
+            "iexact"
+          ],
+          "type": "string",
+          "description": "* `icontains` - Contains\n* `istarts_with` - Starts with\n* `iendswith` - Ends with\n* `iexact` - Exact match"
+        }
+      }
+    }
+  },
+  {
+    "command": "category-rules update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/category-rules/{id}/",
+    "description": "Update category rules.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedCategoryRuleRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedCategoryRuleRequest": {
+          "type": "object",
+          "properties": {
+            "category": {
+              "type": "string",
+              "minLength": 1
+            },
+            "field": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 50
+            },
+            "operator": {
+              "$ref": "#/$defs/OperatorEnum"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "priority": {
+              "type": "integer",
+              "maximum": 2147483647,
+              "minimum": 0
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "OperatorEnum": {
+          "enum": [
+            "icontains",
+            "istarts_with",
+            "iendswith",
+            "iexact"
+          ],
+          "type": "string",
+          "description": "* `icontains` - Contains\n* `istarts_with` - Starts with\n* `iendswith` - Ends with\n* `iexact` - Exact match"
+        }
+      }
+    }
+  },
+  {
+    "command": "category-rules delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/category-rules/{id}/",
+    "description": "Delete category rules.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "saved-views create",
+    "method": "POST",
+    "path": "households/{household_pk}/saved-views/",
+    "description": "Create saved views.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/SavedViewRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "SavedViewRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "config": {
+              "type": "object",
+              "properties": {
+                "account": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "q": {
+                  "type": "string"
+                },
+                "ordering": {
+                  "type": "string"
+                },
+                "allHistory": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "saved-views update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/saved-views/{id}/",
+    "description": "Update saved views.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedSavedViewRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedSavedViewRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "config": {
+              "type": "object",
+              "properties": {
+                "account": {
+                  "type": "string"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "q": {
+                  "type": "string"
+                },
+                "ordering": {
+                  "type": "string"
+                },
+                "allHistory": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "saved-views delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/saved-views/{id}/",
+    "description": "Delete saved views.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "exposure-watches create",
+    "method": "POST",
+    "path": "portfolios/exposure-watches/",
+    "description": "Create exposure watches.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "$ref": "#/$defs/ExposureWatchRequest"
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "ExposureWatchRequest": {
+          "type": "object",
+          "description": "A user's look-through avoid-list entry (a ticker or a theme to be warned of).\n\n``value`` is normalised on the model (tickers upper-cased, themes lower-cased),\nso the client can send it in any case.",
+          "properties": {
+            "kind": {
+              "$ref": "#/$defs/ExposureWatchKindEnum"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Ticker symbol (e.g. PEP) or theme slug (e.g. armament).",
+              "maxLength": 40
+            },
+            "label": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "kind",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        "ExposureWatchKindEnum": {
+          "enum": [
+            "ticker",
+            "theme"
+          ],
+          "type": "string",
+          "description": "* `ticker` - Ticker\n* `theme` - Theme"
+        }
+      }
+    }
+  },
+  {
+    "command": "exposure-watches update",
+    "method": "PATCH",
+    "path": "portfolios/exposure-watches/{id}/",
+    "description": "Update exposure watches.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedExposureWatchRequest"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedExposureWatchRequest": {
+          "type": "object",
+          "description": "A user's look-through avoid-list entry (a ticker or a theme to be warned of).\n\n``value`` is normalised on the model (tickers upper-cased, themes lower-cased),\nso the client can send it in any case.",
+          "properties": {
+            "kind": {
+              "$ref": "#/$defs/ExposureWatchKindEnum"
+            },
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Ticker symbol (e.g. PEP) or theme slug (e.g. armament).",
+              "maxLength": 40
+            },
+            "label": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "ExposureWatchKindEnum": {
+          "enum": [
+            "ticker",
+            "theme"
+          ],
+          "type": "string",
+          "description": "* `ticker` - Ticker\n* `theme` - Theme"
+        }
+      }
+    }
+  },
+  {
+    "command": "exposure-watches delete",
+    "method": "DELETE",
+    "path": "portfolios/exposure-watches/{id}/",
+    "description": "Delete exposure watches.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards create",
+    "method": "POST",
+    "path": "households/{household_pk}/credit-cards/",
+    "description": "Create credit cards with balances, cycles and limits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/CardWriteRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CardWriteRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "network": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/NetworkEnum"
+                },
+                {
+                  "$ref": "#/$defs/BlankEnum"
+                }
+              ]
+            },
+            "institution": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "account_holder": {
+              "type": "string",
+              "maxLength": 255
+            },
+            "last_four": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}$"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 0
+                }
+              ]
+            },
+            "primary_currency": {
+              "$ref": "#/$defs/DashboardCurrency3e8Enum"
+            },
+            "secondary_currency": {
+              "anyOf": [
+                {
+                  "oneOf": [
+                    {
+                      "$ref": "#/$defs/DashboardCurrency3e8Enum"
+                    },
+                    {
+                      "$ref": "#/$defs/NullEnum"
+                    }
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "foreign_currency_target": {
+              "$ref": "#/$defs/ForeignCurrencyTargetEnum"
+            },
+            "closing_day": {
+              "type": "integer",
+              "maximum": 31,
+              "minimum": 1
+            },
+            "limit_currency": {
+              "$ref": "#/$defs/DashboardCurrency3e8Enum"
+            },
+            "shared_limit": {
+              "type": "boolean"
+            },
+            "cash_limit": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+            },
+            "installment_limit": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "decimal",
+                  "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "primary_opening_debt": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
+              "default": "0.00"
+            },
+            "secondary_opening_debt": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
+              "default": "0.00"
+            },
+            "primary_account_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "writeOnly": true,
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "secondary_account_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "writeOnly": true,
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "cash_limit",
+            "closing_day",
+            "limit_currency",
+            "name",
+            "primary_currency"
+          ],
+          "additionalProperties": false
+        },
+        "NetworkEnum": {
+          "enum": [
+            "visa",
+            "mastercard",
+            "american-express",
+            "maestro",
+            "diners-club",
+            "discover",
+            "jcb",
+            "union-pay",
+            "eftpos",
+            "alipay",
+            "paypal",
+            "apple-pay",
+            "google-pay",
+            "amazon-pay",
+            "shop-pay",
+            "bitcoin"
+          ],
+          "type": "string",
+          "description": "* `` - Unspecified\n* `visa` - Visa\n* `mastercard` - Mastercard\n* `american-express` - American Express\n* `maestro` - Maestro\n* `diners-club` - Diners Club\n* `discover` - Discover\n* `jcb` - JCB\n* `union-pay` - UnionPay\n* `eftpos` - eftpos\n* `alipay` - Alipay\n* `paypal` - PayPal\n* `apple-pay` - Apple Pay\n* `google-pay` - Google Pay\n* `amazon-pay` - Amazon Pay\n* `shop-pay` - Shop Pay\n* `bitcoin` - Bitcoin"
+        },
+        "BlankEnum": {
+          "enum": [
+            ""
+          ]
+        },
+        "DashboardCurrency3e8Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+        },
+        "NullEnum": {
+          "enum": [
+            null
+          ]
+        },
+        "ForeignCurrencyTargetEnum": {
+          "enum": [
+            "primary",
+            "secondary"
+          ],
+          "type": "string",
+          "description": "* `primary` - Primary currency\n* `secondary` - Secondary currency"
+        }
+      }
+    }
+  },
+  {
+    "command": "cards update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/credit-cards/{id}/",
+    "description": "Update credit cards with balances, cycles and limits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedCardWriteRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedCardWriteRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "network": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/NetworkEnum"
+                },
+                {
+                  "$ref": "#/$defs/BlankEnum"
+                }
+              ]
+            },
+            "institution": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "account_holder": {
+              "type": "string",
+              "maxLength": 255
+            },
+            "last_four": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "pattern": "^\\d{4}$"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 0
+                }
+              ]
+            },
+            "primary_currency": {
+              "$ref": "#/$defs/DashboardCurrency3e8Enum"
+            },
+            "secondary_currency": {
+              "anyOf": [
+                {
+                  "oneOf": [
+                    {
+                      "$ref": "#/$defs/DashboardCurrency3e8Enum"
+                    },
+                    {
+                      "$ref": "#/$defs/NullEnum"
+                    }
+                  ]
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "foreign_currency_target": {
+              "$ref": "#/$defs/ForeignCurrencyTargetEnum"
+            },
+            "closing_day": {
+              "type": "integer",
+              "maximum": 31,
+              "minimum": 1
+            },
+            "limit_currency": {
+              "$ref": "#/$defs/DashboardCurrency3e8Enum"
+            },
+            "shared_limit": {
+              "type": "boolean"
+            },
+            "cash_limit": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+            },
+            "installment_limit": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "decimal",
+                  "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "primary_opening_debt": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
+              "default": "0.00"
+            },
+            "secondary_opening_debt": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
+              "default": "0.00"
+            },
+            "primary_account_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "writeOnly": true,
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "secondary_account_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "writeOnly": true,
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "NetworkEnum": {
+          "enum": [
+            "visa",
+            "mastercard",
+            "american-express",
+            "maestro",
+            "diners-club",
+            "discover",
+            "jcb",
+            "union-pay",
+            "eftpos",
+            "alipay",
+            "paypal",
+            "apple-pay",
+            "google-pay",
+            "amazon-pay",
+            "shop-pay",
+            "bitcoin"
+          ],
+          "type": "string",
+          "description": "* `` - Unspecified\n* `visa` - Visa\n* `mastercard` - Mastercard\n* `american-express` - American Express\n* `maestro` - Maestro\n* `diners-club` - Diners Club\n* `discover` - Discover\n* `jcb` - JCB\n* `union-pay` - UnionPay\n* `eftpos` - eftpos\n* `alipay` - Alipay\n* `paypal` - PayPal\n* `apple-pay` - Apple Pay\n* `google-pay` - Google Pay\n* `amazon-pay` - Amazon Pay\n* `shop-pay` - Shop Pay\n* `bitcoin` - Bitcoin"
+        },
+        "BlankEnum": {
+          "enum": [
+            ""
+          ]
+        },
+        "DashboardCurrency3e8Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+        },
+        "NullEnum": {
+          "enum": [
+            null
+          ]
+        },
+        "ForeignCurrencyTargetEnum": {
+          "enum": [
+            "primary",
+            "secondary"
+          ],
+          "type": "string",
+          "description": "* `primary` - Primary currency\n* `secondary` - Secondary currency"
+        }
+      }
+    }
+  },
+  {
+    "command": "shares create",
+    "method": "POST",
+    "path": "portfolios/{portfolio_pk}/shares/",
+    "description": "Create portfolio sharing permissions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/PortfolioShareRequest"
+        }
+      },
+      "required": [
+        "portfolio_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PortfolioShareRequest": {
+          "type": "object",
+          "properties": {
+            "shared_with": {
+              "type": "string",
+              "minLength": 1
+            },
+            "permission": {
+              "$ref": "#/$defs/PermissionEnum"
+            }
+          },
+          "required": [
+            "shared_with"
+          ],
+          "additionalProperties": false
+        },
+        "PermissionEnum": {
+          "enum": [
+            "view",
+            "edit"
+          ],
+          "type": "string",
+          "description": "* `view` - View\n* `edit` - Edit"
+        }
+      }
+    }
+  },
+  {
+    "command": "shares delete",
+    "method": "DELETE",
+    "path": "portfolios/{portfolio_pk}/shares/{id}/",
+    "description": "Delete portfolio sharing permissions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        }
+      },
+      "required": [
+        "id",
+        "portfolio_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "email-sources create",
+    "method": "POST",
+    "path": "households/{household_pk}/email-capture/sources/",
+    "description": "Create authorized senders for email imports.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/SourceSettingsRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "SourceSettingsRequest": {
+          "type": "object",
+          "properties": {
+            "address": {
+              "type": "string",
+              "format": "email",
+              "minLength": 1,
+              "maxLength": 254
+            },
+            "kind": {
+              "$ref": "#/$defs/Kind0c2Enum"
+            },
+            "enabled": {
+              "type": "boolean"
+            },
+            "allow_automatic": {
+              "type": "boolean"
+            },
+            "default_account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "address",
+            "kind"
+          ],
+          "additionalProperties": false
+        },
+        "Kind0c2Enum": {
+          "enum": [
+            "direct",
+            "forward"
+          ],
+          "type": "string",
+          "description": "* `direct` - Direct\n* `forward` - Forward"
+        }
+      }
+    }
+  },
+  {
+    "command": "email-sources update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/email-capture/sources/{id}/",
+    "description": "Update authorized senders for email imports.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedSourceSettingsRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedSourceSettingsRequest": {
+          "type": "object",
+          "properties": {
+            "address": {
+              "type": "string",
+              "format": "email",
+              "minLength": 1,
+              "maxLength": 254
+            },
+            "kind": {
+              "$ref": "#/$defs/Kind0c2Enum"
+            },
+            "enabled": {
+              "type": "boolean"
+            },
+            "allow_automatic": {
+              "type": "boolean"
+            },
+            "default_account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "Kind0c2Enum": {
+          "enum": [
+            "direct",
+            "forward"
+          ],
+          "type": "string",
+          "description": "* `direct` - Direct\n* `forward` - Forward"
+        }
+      }
+    }
+  },
+  {
+    "command": "email-sources delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/email-capture/sources/{id}/",
+    "description": "Delete authorized senders for email imports.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "captures update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/email-capture/inbox/{id}/",
+    "description": "Update transactions captured from email.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedCaptureUpdateRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedCaptureUpdateRequest": {
+          "type": "object",
+          "properties": {
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "kind": {
+              "$ref": "#/$defs/Kind005Enum"
+            },
+            "amount": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+            },
+            "currency": {
+              "$ref": "#/$defs/Currency595Enum"
+            },
+            "expense_date": {
+              "type": "string",
+              "format": "date"
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "category": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "Kind005Enum": {
+          "enum": [
+            "expense",
+            "income"
+          ],
+          "type": "string",
+          "description": "* `expense` - Expense\n* `income` - Income"
+        },
+        "Currency595Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - UYU\n* `USD` - USD\n* `EUR` - EUR\n* `BRL` - BRL\n* `GBP` - GBP\n* `ARS` - ARS\n* `UI` - UI\n* `CLP` - CLP\n* `COP` - COP\n* `MXN` - MXN\n* `PEN` - PEN\n* `PYG` - PYG\n* `BOB` - BOB\n* `VES` - VES\n* `GTQ` - GTQ\n* `HNL` - HNL\n* `CRC` - CRC\n* `NIO` - NIO\n* `PAB` - PAB\n* `DOP` - DOP"
+        }
+      }
+    }
+  },
+  {
+    "command": "pages create",
+    "method": "POST",
+    "path": "account-pages/",
+    "description": "Create public account pages.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "$ref": "#/$defs/PublicAccountPageRequest"
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PublicAccountPageRequest": {
+          "type": "object",
+          "description": "Authenticated management serializer for a user's public account pages.",
+          "properties": {
+            "slug": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 50,
+              "pattern": "^[-a-zA-Z0-9_]+$"
+            },
+            "title": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 280
+            },
+            "is_active": {
+              "type": "boolean"
+            },
+            "account_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "writeOnly": true
+            }
+          },
+          "required": [
+            "slug"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "pages update",
+    "method": "PATCH",
+    "path": "account-pages/{id}/",
+    "description": "Update public account pages.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedPublicAccountPageRequest"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedPublicAccountPageRequest": {
+          "type": "object",
+          "description": "Authenticated management serializer for a user's public account pages.",
+          "properties": {
+            "slug": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 50,
+              "pattern": "^[-a-zA-Z0-9_]+$"
+            },
+            "title": {
+              "type": "string",
+              "maxLength": 120
+            },
+            "description": {
+              "type": "string",
+              "maxLength": 280
+            },
+            "is_active": {
+              "type": "boolean"
+            },
+            "account_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "writeOnly": true
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "pages delete",
+    "method": "DELETE",
+    "path": "account-pages/{id}/",
+    "description": "Delete public account pages.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards archive",
+    "method": "DELETE",
+    "path": "households/{household_pk}/credit-cards/{id}/",
+    "description": "Archive the card and related accounts, retaining transactions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards restore",
+    "method": "POST",
+    "path": "households/{household_pk}/credit-cards/{id}/restore/",
+    "description": "Restore a previously archived card and its accounts.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "cards delete",
+    "method": "DELETE",
+    "path": "households/{household_pk}/credit-cards/{id}/permanent-delete/",
+    "description": "Permanently delete an eligible empty card.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "installments edit-cuota",
+    "method": "PATCH",
+    "path": "households/{household_pk}/installment-plans/{id}/cuotas/{number}/",
+    "description": "Change a scheduled installment using its plan and installment number.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedInstallmentCuotaUpdateRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "number"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedInstallmentCuotaUpdateRequest": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500
+            },
+            "amount": {
+              "type": "string",
+              "format": "decimal",
+              "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
+            },
+            "date": {
+              "type": "string",
+              "format": "date"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "installments cancel-cuota",
+    "method": "DELETE",
+    "path": "households/{household_pk}/installment-plans/{id}/cuotas/{number}/",
+    "description": "Cancel one installment, future installments or the plan. Check scope first.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "number": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "future",
+            "plan",
+            "this"
+          ]
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "number"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "accounts link",
+    "method": "POST",
+    "path": "households/{household_pk}/accounts/{id}/link-to-portfolio/",
+    "description": "Create a portfolio asset linked to the account balance.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "portfolio_id": {
+              "type": "string"
+            },
+            "bucket_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "portfolio_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "accounts move-link",
+    "method": "PATCH",
+    "path": "households/{household_pk}/accounts/{id}/linked-asset/",
+    "description": "Move a linked account asset to another bucket.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "bucket_id": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "bucket_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "accounts unlink",
+    "method": "DELETE",
+    "path": "households/{household_pk}/accounts/{id}/linked-asset/",
+    "description": "Unlink the account. An asset created by linking may be deleted.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "categories copy",
+    "method": "POST",
+    "path": "households/{household_pk}/categories/copy-from/",
+    "description": "Copy categories from another household.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "source_household": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "source_household"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "categories move",
+    "method": "POST",
+    "path": "households/{household_pk}/categories/{id}/move/",
+    "description": "Move a category subtree and transactions between households. Run dry_run first.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/CategoryMoveRequestRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CategoryMoveRequestRequest": {
+          "type": "object",
+          "description": "Body for POST /households/{src}/categories/{id}/move/.\n\nOnly CHOICES cross the wire — never the resolved plan. The commit re-derives\neverything from these inputs, which is what makes it impossible for a stale\ndialog to commit outcomes the server never agreed to.",
+          "properties": {
+            "target_household_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "target_parent_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "account_mappings": {
+              "type": "object",
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "dry_run": {
+              "type": "boolean",
+              "default": false
+            },
+            "idempotency_key": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "idempotency_key",
+            "target_household_id"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "transactions move",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/{id}/move/",
+    "description": "Move a transaction between households. Run dry_run first.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/ExpenseMoveRequestRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "ExpenseMoveRequestRequest": {
+          "type": "object",
+          "description": "Body for POST /households/{src}/expenses/{id}/move/.\n\nOnly CHOICES cross the wire — never the resolved plan. The commit re-derives\neverything from these three inputs, which is what makes it impossible for a\nstale dialog to commit outcomes the server never agreed to.",
+          "properties": {
+            "target_household_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "target_account_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "target_category_id": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "move_installment_plan": {
+              "type": "boolean",
+              "default": false
+            },
+            "dry_run": {
+              "type": "boolean",
+              "default": false
+            },
+            "idempotency_key": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "idempotency_key",
+            "target_household_id"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "transactions assign",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/assign-unassigned/",
+    "description": "Assign every unassigned income and expense to an account.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "account": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "account"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions suggest-category",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/suggest-category/",
+    "description": "Suggest a category. Optional AI uses household credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            },
+            "transaction_type": {
+              "type": "string"
+            },
+            "allow_ai": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "description"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions suggest-concept",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/suggest-rule-concept/",
+    "description": "Suggest a rule concept using household AI credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "description": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "description"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions parse-text",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/parse-voice/",
+    "description": "Interpret a transcript using household AI credits for review.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "transcript": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "transcript"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "assets move",
+    "method": "POST",
+    "path": "assets/{id}/move/",
+    "description": "Move an asset to a different portfolio while keeping its history.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/AssetMoveRequestRequest"
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "AssetMoveRequestRequest": {
+          "type": "object",
+          "properties": {
+            "expected_bucket_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "destination_portfolio_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "destination_bucket_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            },
+            "new_bucket_name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255
+            }
+          },
+          "required": [
+            "destination_portfolio_id",
+            "expected_bucket_id"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "reports set-scope",
+    "method": "PUT",
+    "path": "portfolios/reports/networth-scope/",
+    "description": "Change inclusion in net worth.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "type": "object",
+          "properties": {
+            "target_type": {
+              "type": "string"
+            },
+            "target_id": {
+              "type": "string"
+            },
+            "included": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "target_type",
+            "target_id",
+            "included"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "reports insights",
+    "method": "POST",
+    "path": "portfolios/reports/insights/summary/",
+    "description": "Generate a portfolio summary using personal AI credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "type": "object",
+          "properties": {
+            "currency": {
+              "type": "string"
+            },
+            "portfolio": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "captures confirm",
+    "method": "POST",
+    "path": "households/{household_pk}/email-capture/inbox/{id}/confirm/",
+    "description": "Confirm a reviewed email capture and record its transaction.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/CaptureRevisionRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CaptureRevisionRequest": {
+          "type": "object",
+          "properties": {
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "revision"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "captures discard",
+    "method": "POST",
+    "path": "households/{household_pk}/email-capture/inbox/{id}/discard/",
+    "description": "Discard the reviewed email capture at the given revision.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "$ref": "#/$defs/CaptureRevisionRequest"
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "CaptureRevisionRequest": {
+          "type": "object",
+          "properties": {
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "revision"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  {
+    "command": "mailbox create",
+    "method": "POST",
+    "path": "households/{household_pk}/email-capture/mailbox/",
+    "description": "Enable a household import mailbox.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/MailboxSettingsRequest"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "MailboxSettingsRequest": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "creation_mode": {
+              "$ref": "#/$defs/MailboxSettingsCreationModeEnum"
+            },
+            "default_account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "MailboxSettingsCreationModeEnum": {
+          "enum": [
+            "confirm",
+            "auto"
+          ],
+          "type": "string",
+          "description": "* `confirm` - Confirm\n* `auto` - Automatic"
+        }
+      }
+    }
+  },
+  {
+    "command": "mailbox update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/email-capture/mailbox/",
+    "description": "Update email import preferences.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedMailboxSettingsRequest"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedMailboxSettingsRequest": {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "creation_mode": {
+              "$ref": "#/$defs/MailboxSettingsCreationModeEnum"
+            },
+            "default_account": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 255
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "MailboxSettingsCreationModeEnum": {
+          "enum": [
+            "confirm",
+            "auto"
+          ],
+          "type": "string",
+          "description": "* `confirm` - Confirm\n* `auto` - Automatic"
+        }
+      }
+    }
+  },
+  {
+    "command": "mailbox rotate",
+    "method": "POST",
+    "path": "households/{household_pk}/email-capture/mailbox/rotate/",
+    "description": "Replace the household forwarding address. The previous address stops working.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "transactions delete-selected",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/expenses/delete-selected/",
+    "description": "Delete 1–200 selected transaction IDs and their transfer peers.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 200,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "ids"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "accounts link-existing",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/accounts/{id}/link-existing/",
+    "description": "Link an existing same-currency asset. Its valuation will be updated to match this account.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "linked_asset": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "linked_asset"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "id",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "wallet create",
+    "method": "POST",
+    "path": "finance/portfolios/{portfolio_pk}/wallet/",
+    "description": "Create a public-address wallet connection. Never supply private keys or seed phrases.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/WalletIntegrationRequest"
+        }
+      },
+      "required": [
+        "portfolio_pk",
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "WalletIntegrationRequest": {
+          "type": "object",
+          "properties": {
+            "wallet_inputs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/WalletAddressRequest"
+              }
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "wallet_inputs"
+          ],
+          "additionalProperties": false
+        },
+        "WalletAddressRequest": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "address": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            "family": {
+              "$ref": "#/$defs/FamilyEnum"
+            },
+            "networks": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "maxItems": 6
+            }
+          },
+          "required": [
+            "address",
+            "family",
+            "label",
+            "networks"
+          ],
+          "additionalProperties": false
+        },
+        "FamilyEnum": {
+          "enum": [
+            "evm",
+            "solana",
+            "tron"
+          ],
+          "type": "string",
+          "description": "* `evm` - EVM\n* `solana` - Solana\n* `tron` - TRON"
+        }
+      }
+    }
+  },
+  {
+    "command": "wallet update",
+    "method": "PATCH",
+    "path": "finance/portfolios/{portfolio_pk}/wallet/",
+    "description": "Update a public-address wallet connection. Never supply private keys or seed phrases.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedWalletIntegrationRequest"
+        }
+      },
+      "required": [
+        "portfolio_pk"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedWalletIntegrationRequest": {
+          "type": "object",
+          "properties": {
+            "wallet_inputs": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/WalletAddressRequest"
+              }
+            },
+            "is_active": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        },
+        "WalletAddressRequest": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "address": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            "family": {
+              "$ref": "#/$defs/FamilyEnum"
+            },
+            "networks": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "maxItems": 6
+            }
+          },
+          "required": [
+            "address",
+            "family",
+            "label",
+            "networks"
+          ],
+          "additionalProperties": false
+        },
+        "FamilyEnum": {
+          "enum": [
+            "evm",
+            "solana",
+            "tron"
+          ],
+          "type": "string",
+          "description": "* `evm` - EVM\n* `solana` - Solana\n* `tron` - TRON"
+        }
+      }
+    }
+  },
+  {
+    "command": "wallet delete",
+    "method": "DELETE",
+    "path": "finance/portfolios/{portfolio_pk}/wallet/",
+    "description": "Delete a public-address wallet connection. Never supply private keys or seed phrases.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        }
+      },
+      "required": [
+        "portfolio_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "connections refresh",
+    "method": "POST",
+    "path": "finance/portfolios/{portfolio_pk}/connections/",
+    "description": "Refresh holdings from an existing authorized connection.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "portfolio_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "portfolio_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "connection": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "connection"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "portfolio_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "members accept",
+    "method": "POST",
+    "path": "finance/invitations/accept/",
+    "description": "Accept a household invitation addressed to your authenticated email.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "type": "object",
+          "properties": {
+            "token": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "token"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "events invitation",
+    "method": "POST",
+    "path": "finance/events/{id}/invitation/",
+    "description": "Reveal the organizer invitation for an open event only on explicit request.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "guidance update",
+    "method": "PATCH",
+    "path": "households/{household_pk}/guidance/",
+    "description": "Update the current user’s onboarding checklist.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "$ref": "#/$defs/PatchedGuidanceActionRequest"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "PatchedGuidanceActionRequest": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "$ref": "#/$defs/ActionEnum"
+            },
+            "version": {
+              "type": "integer",
+              "minimum": 1,
+              "default": 1
+            },
+            "milestone_id": {
+              "$ref": "#/$defs/MilestoneIdEnum"
+            }
+          },
+          "additionalProperties": false
+        },
+        "ActionEnum": {
+          "enum": [
+            "enroll",
+            "finish_orientation",
+            "skip_orientation",
+            "collapse_checklist",
+            "expand_checklist",
+            "acknowledge_completion",
+            "dismiss_milestone",
+            "restore_milestone"
+          ],
+          "type": "string",
+          "description": "* `enroll` - enroll\n* `finish_orientation` - finish_orientation\n* `skip_orientation` - skip_orientation\n* `collapse_checklist` - collapse_checklist\n* `expand_checklist` - expand_checklist\n* `acknowledge_completion` - acknowledge_completion\n* `dismiss_milestone` - dismiss_milestone\n* `restore_milestone` - restore_milestone"
+        },
+        "MilestoneIdEnum": {
+          "enum": [
+            "first_transaction",
+            "connect_messaging",
+            "create_budget",
+            "create_recurring",
+            "create_portfolio"
+          ],
+          "type": "string",
+          "description": "* `first_transaction` - first_transaction\n* `connect_messaging` - connect_messaging\n* `create_budget` - create_budget\n* `create_recurring` - create_recurring\n* `create_portfolio` - create_portfolio"
+        }
+      }
+    }
+  },
+  {
+    "command": "members invite",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/invite/",
+    "description": "Send an email invitation to join this household with the specified role.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "email": {
+              "type": "string"
+            },
+            "role": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "email",
+            "role"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "events create",
+    "method": "POST",
+    "path": "finance/events/",
+    "description": "Create a shared event as organizer.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "body": {
+          "$ref": "#/$defs/EventInputRequest"
+        }
+      },
+      "required": [
+        "body"
+      ],
+      "additionalProperties": false,
+      "$defs": {
+        "EventInputRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "starts_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "closes_at": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "currency": {
+              "$ref": "#/$defs/DashboardCurrency3e8Enum"
+            },
+            "zone": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            "participant": {
+              "$ref": "#/$defs/PersonInputRequest"
+            }
+          },
+          "required": [
+            "closes_at",
+            "currency",
+            "name",
+            "participant",
+            "starts_at",
+            "zone"
+          ],
+          "additionalProperties": false
+        },
+        "DashboardCurrency3e8Enum": {
+          "enum": [
+            "UYU",
+            "USD",
+            "EUR",
+            "BRL",
+            "GBP",
+            "ARS",
+            "UI",
+            "CLP",
+            "COP",
+            "MXN",
+            "PEN",
+            "PYG",
+            "BOB",
+            "VES",
+            "GTQ",
+            "HNL",
+            "CRC",
+            "NIO",
+            "PAB",
+            "DOP"
+          ],
+          "type": "string",
+          "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+        },
+        "PersonInputRequest": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 64
+            },
+            "language": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/PersonInputLanguageEnum"
+                }
+              ],
+              "default": "es"
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        },
+        "PersonInputLanguageEnum": {
+          "enum": [
+            "en",
+            "es",
+            "pt"
+          ],
+          "type": "string",
+          "description": "* `en` - en\n* `es` - es\n* `pt` - pt"
+        }
+      }
+    }
+  },
+  {
+    "command": "events join",
+    "method": "POST",
+    "path": "finance/events/{id}/join/",
+    "description": "Join a shared event as the authenticated user with action join.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "join"
+              ]
+            },
+            "token": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "action",
+            "token",
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "events update",
+    "method": "POST",
+    "path": "finance/events/{id}/",
+    "description": "Save or delete a purchase, manage participants, extend or close an event, confirm or undo a received payment. Use the current version when editing.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "id"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "action": {
+              "type": "string",
+              "enum": [
+                "save",
+                "delete",
+                "remove",
+                "close",
+                "confirm",
+                "undo",
+                "alerts",
+                "extend",
+                "rotate",
+                "reserve",
+                "reissue"
+              ]
+            },
+            "id": {
+              "type": "string"
+            },
+            "version": {
+              "type": "integer"
+            },
+            "participant_id": {
+              "type": "string"
+            },
+            "description": {
+              "type": "string"
+            },
+            "amount": {
+              "type": "string"
+            },
+            "payer": {
+              "type": "string"
+            },
+            "included": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "request_id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "language": {
+              "type": "string"
+            },
+            "closes_at": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "action"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports detect",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/detect/",
+    "description": "Detect candidate import formats for a base64 file.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports preview",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/preview/",
+    "description": "Preview the selected import format. AI fallback can spend household credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            },
+            "source": {
+              "type": "string"
+            },
+            "supports_source_selection": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports receipt",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/receipt/",
+    "description": "Parse a receipt for review using household credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports transcribe",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/transcribe/",
+    "description": "Transcribe an audio file using household credits.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports commit",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/commit/",
+    "description": "Import a reviewed file or draft. Supply mappings as JSON strings. This creates transactions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            },
+            "account_mappings": {
+              "type": "string"
+            },
+            "category_mappings": {
+              "type": "string"
+            },
+            "default_currency": {
+              "type": "string"
+            },
+            "date_from": {
+              "type": "string"
+            },
+            "date_to": {
+              "type": "string"
+            },
+            "draft_id": {
+              "type": "string"
+            },
+            "source": {
+              "type": "string"
+            },
+            "default_account_id": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports zcuentas-preview",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/zcuentas-preview/",
+    "description": "Preview the accounts and categories of a Zcuentas export.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "imports zcuentas-commit",
+    "method": "POST",
+    "path": "finance/households/{household_pk}/files/zcuentas-commit/",
+    "description": "Import a reviewed Zcuentas export with JSON mapping strings.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        },
+        "body": {
+          "type": "object",
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "content_base64": {
+              "type": "string"
+            },
+            "content_type": {
+              "type": "string"
+            },
+            "account_mappings": {
+              "type": "string"
+            },
+            "category_mappings": {
+              "type": "string"
+            },
+            "default_currency": {
+              "type": "string"
+            },
+            "date_from": {
+              "type": "string"
+            },
+            "date_to": {
+              "type": "string"
+            },
+            "account_balances": {
+              "type": "string"
+            },
+            "ignore_account_data": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "filename",
+            "content_base64"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "household_pk",
+        "body"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "samples create",
+    "method": "POST",
+    "path": "households/{household_pk}/expenses/samples/",
+    "description": "Add example transactions.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "command": "samples clear",
+    "method": "DELETE",
+    "path": "households/{household_pk}/expenses/samples/",
+    "description": "Remove only sample transactions and accounts.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "household_pk": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "household_pk"
+        }
+      },
+      "required": [
+        "household_pk"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

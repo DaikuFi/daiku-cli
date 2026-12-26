@@ -289,3 +289,11 @@ Daiku CLI is licensed under the [Apache License, Version 2.0](LICENSE). See [NOT
 ### Bulk deletion
 
 Run `daiku transactions preview-delete --household HH --json` and review the household, count and IDs. Deletion also removes the matching legs of transfers. After explicit approval, pass the returned fingerprint to `daiku transactions delete-all --household HH --selection FINGERPRINT --yes`. A changed or empty selection fails before DELETE. The local MCP equivalents are `transactions_preview_delete` and `transactions_delete_all` (writes also require `confirm: true`). The fingerprint checks the selection again immediately before sending explicit IDs. It is not a server lock.
+
+### Finance tools and previews
+
+Use `daiku cards list --household hh_example` or `daiku reports annual --help` to explore the new commands. For a write, read the command help for the JSON schema and pass the reviewed object or array with `--body`. Interactive prompts and explicit `--yes` apply to terminal writes. The local MCP requires `--allow-write` and `confirm: true`. Its new tools accept a typed `body` and named identifiers such as `household_pk` and `id`.
+
+For a file import, first detect the file format and preview the rows, mappings and possible duplicates. Confirm the import only after review. Files are sent as base64 content with a filename. Never pass a wallet recovery phrase or broker credentials. Use an existing connection ID for refresh.
+
+Before bulk deletion, run `daiku transactions preview-delete --household hh_example`. Review every selected transaction, including the consequences for both legs of transfers. Pass the returned selection digest with `--selection` to `transactions delete-all` only after approval. If the selection changes, repeat the preview.

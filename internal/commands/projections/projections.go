@@ -29,8 +29,8 @@ type API interface {
 	ScenarioCreate(context.Context, string, daikuv1.ProjectionScenarioRequest) (*daikuv1.ProjectionScenario, error)
 	ScenarioUpdate(context.Context, string, string, scenarioPatch) (*daikuv1.ProjectionScenario, error)
 	ScenarioDelete(context.Context, string, string) error
-	Calculate(context.Context, string, string) (*daikuv1.ProjectionResult, error)
-	Retirement(context.Context, string, string) (*daikuv1.RetirementResult, error)
+	Calculate(context.Context, string, string, *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams) (*daikuv1.ProjectionResult, error)
+	Retirement(context.Context, string, string, *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams) (*daikuv1.RetirementResult, error)
 	RuleList(context.Context, string) ([]daikuv1.ProjectionRule, error)
 	RuleTypes(context.Context) ([]daikuv1.RuleType, error)
 	RuleCreate(context.Context, string, daikuv1.ProjectionRuleRequest) (*daikuv1.ProjectionRule, error)
@@ -245,26 +245,48 @@ func (m Module) scenarioDelete() *cobra.Command {
 }
 
 func (m Module) calculate() *cobra.Command {
-	return m.resultCommand("calculate", "Calculate a projection on the server", func(a API, ctx context.Context, p, s string) (any, error) { return a.Calculate(ctx, p, s) })
+	return m.resultCommand("calculate", "Calculate a projection on the server")
 }
 func (m Module) retirement() *cobra.Command {
-	return m.resultCommand("retirement", "Calculate retirement readiness on the server", func(a API, ctx context.Context, p, s string) (any, error) { return a.Retirement(ctx, p, s) })
+	return m.resultCommand("retirement", "Calculate retirement readiness on the server")
 }
-func (m Module) resultCommand(use, short string, run func(API, context.Context, string, string) (any, error)) *cobra.Command {
-	var p, s string
+func (m Module) resultCommand(use, short string) *cobra.Command {
+	var p, s, currency string
 	c := &cobra.Command{Use: use, Short: short, Args: cli.UsageArgs(cobra.NoArgs), RunE: func(c *cobra.Command, _ []string) error {
 		a, e := m.Factory(c.Context())
 		if e != nil {
 			return e
 		}
-		v, e := run(a, c.Context(), p, s)
-		return emit(c, v, cli.Human(c).Localizer.Human(short)+".\n", e)
+		var display *string
+		if currency != "" {
+			display = &currency
+		}
+		var result any
+		if use == "calculate" {
+			result, e = a.Calculate(c.Context(), p, s, &daikuv1.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams{DisplayCurrency: display})
+		} else {
+			number := func(key string) *float32 {
+				if !c.Flags().Changed(key) {
+					return nil
+				}
+				v, _ := c.Flags().GetFloat64(key)
+				f := float32(v)
+				return &f
+			}
+			result, e = a.Retirement(c.Context(), p, s, &daikuv1.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams{DisplayCurrency: display, ExpectedReturn: number("expected-return"), LifeExpectancy: number("life-expectancy"), WithdrawalRate: number("withdrawal-rate")})
+		}
+		return emit(c, result, cli.Human(c).Localizer.Human(short)+".\n", e)
 	}}
 	portfolioFlag(c, &p)
 	scenarioFlag(c, &s)
+	c.Flags().StringVar(&currency, "display-currency", "", "display currency")
+	if use == "retirement" {
+		for _, flag := range []string{"expected-return", "life-expectancy", "withdrawal-rate"} {
+			c.Flags().Float64(flag, 0, flag+" assumption")
+		}
+	}
 	return c
 }
-
 func (m Module) rules() *cobra.Command {
 	c := &cobra.Command{Use: "rules", Short: "Manage projection rules", Args: cli.UsageArgs(cobra.NoArgs)}
 	c.AddCommand(agent.ReadOnly(m.ruleList()), m.ruleCreate(), m.ruleUpdate(), m.ruleDelete())
@@ -597,9 +619,17 @@ func reportCommand(m Module, use, short string, run func(API, *cobra.Command) (a
 }
 func (m Module) runRates(c *cobra.Command) func(*cobra.Command, []string) error {
 	var date string
+	var days int
+	c.Flags().IntVar(&days, "history-days", 0, "daily history (1–90 days)")
 	c.Flags().StringVar(&date, "date", "", "requested date (YYYY-MM-DD; server resolves prior business day)")
 	return func(c *cobra.Command, _ []string) error {
 		var params daikuv1.DaikuExchangeRatesGetParams
+		if c.Flags().Changed("history-days") {
+			if date != "" || days < 1 || days > 90 {
+				return usage("history-days requires 1–90 days without date")
+			}
+			params.HistoryDays = &days
+		}
 		if date != "" {
 			d, e := time.Parse("2006-01-02", date)
 			if e != nil {
@@ -816,8 +846,8 @@ func (a generatedAPI) ScenarioDelete(c context.Context, p, id string) error {
 	}
 	return status(r.StatusCode())
 }
-func (a generatedAPI) Calculate(c context.Context, p, id string) (*daikuv1.ProjectionResult, error) {
-	r, e := a.c.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(c, p, id)
+func (a generatedAPI) Calculate(c context.Context, p, id string, params *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams) (*daikuv1.ProjectionResult, error) {
+	r, e := a.c.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetWithResponse(c, p, id, params)
 	if e != nil {
 		return nil, apiFailure()
 	}
@@ -826,8 +856,8 @@ func (a generatedAPI) Calculate(c context.Context, p, id string) (*daikuv1.Proje
 	}
 	return r.JSON200, nil
 }
-func (a generatedAPI) Retirement(c context.Context, p, id string) (*daikuv1.RetirementResult, error) {
-	r, e := a.c.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(c, p, id)
+func (a generatedAPI) Retirement(c context.Context, p, id string, params *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams) (*daikuv1.RetirementResult, error) {
+	r, e := a.c.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetWithResponse(c, p, id, params)
 	if e != nil {
 		return nil, apiFailure()
 	}

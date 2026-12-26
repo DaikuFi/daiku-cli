@@ -24,7 +24,7 @@ type API interface {
 	Planned(context.Context, string, *daikuv1.DaikuHouseholdsHouseholdPkBudgetsPlannedGetParams) (*PlannedResponse, error)
 	Suggestions(context.Context, string, *daikuv1.DaikuHouseholdsHouseholdPkBudgetsSuggestionsGetParams) (*SuggestionsResponse, error)
 	Summary(context.Context, string, *daikuv1.DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams) (*SummaryResponse, error)
-	List(context.Context, string) ([]daikuv1.CategoryBudget, error)
+	List(context.Context, string, *daikuv1.DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams) ([]daikuv1.CategoryBudget, error)
 	Create(context.Context, string, daikuv1.CategoryBudgetRequest) (*daikuv1.CategoryBudget, error)
 	Update(context.Context, string, string, Patch) (*daikuv1.CategoryBudget, error)
 	Delete(context.Context, string, string) error
@@ -169,6 +169,8 @@ func validatePeriod(f periodFlags, month bool) error {
 
 func (m Module) summary() *cobra.Command {
 	var f periodFlags
+	var future bool
+	var top string
 	cmd := &cobra.Command{Use: "summary", Short: "Show a monthly budget summary", Args: cli.UsageArgs(cobra.NoArgs), RunE: func(cmd *cobra.Command, _ []string) error {
 		if err := validatePeriod(f, true); err != nil {
 			return err
@@ -178,10 +180,20 @@ func (m Module) summary() *cobra.Command {
 			return err
 		}
 		currency := daikuv1.DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrency(f.currency)
-		result, err := a.Summary(cmd.Context(), f.household, &daikuv1.DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams{DisplayCurrency: &currency, Month: &f.month, Year: &f.year})
+		params := &daikuv1.DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams{DisplayCurrency: &currency, Month: &f.month, Year: &f.year}
+		if future {
+			v := daikuv1.DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture(1)
+			params.IncludeFuture = &v
+		}
+		if top != "" {
+			params.Top = &top
+		}
+		result, err := a.Summary(cmd.Context(), f.household, params)
 		return emit(cmd, result, "Budget summary for %02d/%d (%s).\n", f.month, f.year, f.currency, err)
 	}}
 	addPeriodFlags(cmd, &f, true)
+	cmd.Flags().BoolVar(&future, "include-future", false, "include scheduled transactions")
+	cmd.Flags().StringVar(&top, "top", "", "number of categories")
 	return cmd
 }
 
@@ -239,10 +251,23 @@ func (m Module) ruleList() *cobra.Command {
 		if err != nil {
 			return err
 		}
-		result, err := a.List(cmd.Context(), household)
+		var params daikuv1.DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams
+		if v, _ := cmd.Flags().GetString("category"); v != "" {
+			params.Category = &v
+		}
+		if v, _ := cmd.Flags().GetString("scope"); v != "" {
+			params.Scope = &v
+		}
+		if v, _ := cmd.Flags().GetInt("year"); v != 0 {
+			params.Year = &v
+		}
+		result, err := a.List(cmd.Context(), household, &params)
 		return emit(cmd, map[string]any{"rules": result}, "%d budget rules.\n", len(result), err)
 	}}
 	householdFlag(cmd, &household)
+	cmd.Flags().String("category", "", "category ID")
+	cmd.Flags().String("scope", "", "budget scope")
+	cmd.Flags().Int("year", 0, "year")
 	return cmd
 }
 
@@ -531,8 +556,8 @@ func (a generatedAPI) Summary(ctx context.Context, h string, p *daikuv1.DaikuHou
 	return decodeBudgetResponse[SummaryResponse](r, e, "budget_summary")
 }
 
-func (a generatedAPI) List(ctx context.Context, h string) ([]daikuv1.CategoryBudget, error) {
-	r, e := a.c.DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx, h)
+func (a generatedAPI) List(ctx context.Context, h string, params *daikuv1.DaikuHouseholdsHouseholdPkCategoryBudgetsGetParams) ([]daikuv1.CategoryBudget, error) {
+	r, e := a.c.DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx, h, params)
 	if e != nil {
 		return nil, apiFailure()
 	}

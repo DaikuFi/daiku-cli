@@ -53,10 +53,10 @@ func (f *fakeAPI) ScenarioDelete(_ context.Context, _ string, id string) error {
 	f.deleted = id
 	return f.err
 }
-func (f *fakeAPI) Calculate(context.Context, string, string) (*daikuv1.ProjectionResult, error) {
+func (f *fakeAPI) Calculate(context.Context, string, string, *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdCalculateGetParams) (*daikuv1.ProjectionResult, error) {
 	return &daikuv1.ProjectionResult{ScenarioId: "scn_1", MonthlySnapshots: []daikuv1.ProjectionSnapshot{}}, f.err
 }
-func (f *fakeAPI) Retirement(context.Context, string, string) (*daikuv1.RetirementResult, error) {
+func (f *fakeAPI) Retirement(context.Context, string, string, *daikuv1.DaikuPortfoliosPortfolioPkScenariosIdRetirementGetParams) (*daikuv1.RetirementResult, error) {
 	return &daikuv1.RetirementResult{CanRetire: true}, f.err
 }
 func (f *fakeAPI) RuleList(context.Context, string) ([]daikuv1.ProjectionRule, error) {

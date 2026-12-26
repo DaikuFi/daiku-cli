@@ -2,9 +2,11 @@ package catalog
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"net/http"
+	"net/url"
 	"regexp"
 	"sort"
 	"strings"
@@ -79,14 +81,16 @@ func (m Module) households() *cobra.Command {
 }
 
 func (m Module) householdList() *cobra.Command {
-	return run("list", "List households", cobra.NoArgs, func(cmd *cobra.Command, _ []string) error {
+	cmd := run("list", "List households", cobra.NoArgs, func(cmd *cobra.Command, _ []string) error {
 		var rows []map[string]any
-		if err := m.call(cmd, http.MethodGet, "households/", nil, &rows); err != nil {
+		if err := m.call(cmd, http.MethodGet, withFilter(cmd, "households/", "archived"), nil, &rows); err != nil {
 			return err
 		}
 		sortItems(rows)
 		return emitList(cmd, "households", rows)
 	})
+	cmd.Flags().String("archived", "", "true for archived, all for both")
+	return cmd
 }
 
 func (m Module) householdGet() *cobra.Command {
@@ -192,16 +196,19 @@ func emitHouseholdSelection(cmd *cobra.Command, profile string, household map[st
 func (m Module) householdCreate() *cobra.Command {
 	var name, currency, emoji string
 	cmd := run("create", "Create a household", cobra.NoArgs, func(cmd *cobra.Command, _ []string) error {
-		body := daikuv1.HouseholdRequest{Name: name}
+		body := map[string]any{"name": name}
 		if currency != "" {
 			value, err := displayCurrency(currency)
 			if err != nil {
 				return err
 			}
-			body.DisplayCurrency = &value
+			body["display_currency"] = value
 		}
 		if emoji != "" {
-			body.Emoji = &emoji
+			body["emoji"] = emoji
+		}
+		if err := householdFields(cmd, body); err != nil {
+			return err
 		}
 		var item map[string]any
 		if err := m.call(cmd, http.MethodPost, "households/", body, &item); err != nil {
@@ -213,13 +220,16 @@ func (m Module) householdCreate() *cobra.Command {
 	cmd.Flags().StringVar(&currency, "display-currency", "", "display currency")
 	cmd.Flags().StringVar(&emoji, "emoji", "", "household emoji")
 	_ = cmd.MarkFlagRequired("name")
+	cmd.Flags().Bool("use-builtin-category-rules", false, "enable built-in rules")
+	cmd.Flags().String("default-accounts-by-currency", "", "JSON mapping of currencies to accounts")
+	cmd.Flags().String("first-accountable-date", "", "starting date YYYY-MM-DD")
 	return cmd
 }
 
 func (m Module) householdUpdate() *cobra.Command {
 	var name, currency, emoji string
 	cmd := run("update <household>", "Update a household", cobra.ExactArgs(1), func(cmd *cobra.Command, args []string) error {
-		if !cmd.Flags().Changed("name") && !cmd.Flags().Changed("display-currency") && !cmd.Flags().Changed("emoji") {
+		if !cmd.Flags().Changed("name") && !cmd.Flags().Changed("display-currency") && !cmd.Flags().Changed("emoji") && !cmd.Flags().Changed("use-builtin-category-rules") && !cmd.Flags().Changed("default-accounts-by-currency") && !cmd.Flags().Changed("first-accountable-date") {
 			return usage("provide at least one field to update")
 		}
 		id, err := m.resolve(cmd, "households/", args[0])
@@ -243,6 +253,9 @@ func (m Module) householdUpdate() *cobra.Command {
 			}
 			body["display_currency"] = value
 		}
+		if err := householdFields(cmd, body); err != nil {
+			return err
+		}
 		var item map[string]any
 		if err = m.call(cmd, http.MethodPatch, "households/"+id+"/", body, &item); err != nil {
 			return err
@@ -252,6 +265,9 @@ func (m Module) householdUpdate() *cobra.Command {
 	cmd.Flags().StringVar(&name, "name", "", "household name")
 	cmd.Flags().StringVar(&currency, "display-currency", "", "display currency")
 	cmd.Flags().StringVar(&emoji, "emoji", "", "household emoji")
+	cmd.Flags().Bool("use-builtin-category-rules", false, "enable built-in rules")
+	cmd.Flags().String("default-accounts-by-currency", "", "JSON mapping of currencies to accounts")
+	cmd.Flags().String("first-accountable-date", "", "starting date YYYY-MM-DD")
 	return cmd
 }
 
@@ -339,13 +355,18 @@ func (m Module) resourceList(spec resourceSpec) *cobra.Command {
 	var household string
 	cmd := run("list", "List "+spec.label, cobra.NoArgs, func(cmd *cobra.Command, _ []string) error {
 		var rows []map[string]any
-		if err := m.call(cmd, http.MethodGet, scopedPath(household, spec.path), nil, &rows); err != nil {
+		if err := m.call(cmd, http.MethodGet, withFilter(cmd, scopedPath(household, spec.path), "country", "archived"), nil, &rows); err != nil {
 			return err
 		}
 		sortItems(rows)
 		return emitList(cmd, spec.path, rows)
 	})
 	addHouseholdFlag(cmd, &household)
+	if spec.path == "institutions" {
+		cmd.Flags().String("country", "", "country code")
+	} else if spec.path == "categories" {
+		cmd.Flags().String("archived", "", "true for archived, all for both")
+	}
 	return cmd
 }
 
@@ -355,9 +376,9 @@ func (m Module) resourceCreate(spec resourceSpec) *cobra.Command {
 		var body any
 		switch spec.path {
 		case "account-groups":
-			body = daikuv1.PublicAccountGroupRequest{Name: name, Emoji: optional(emoji)}
+			body = map[string]any{"name": name}
 		case "categories":
-			body = daikuv1.PublicCategoryRequest{Name: name, Emoji: optional(emoji), Parent: optional(parent)}
+			body = map[string]any{"name": name, "parent": optional(parent)}
 		case "tags":
 			body = daikuv1.PublicTagRequest{Name: name, Color: optional(color)}
 		case "institutions":
@@ -374,6 +395,12 @@ func (m Module) resourceCreate(spec resourceSpec) *cobra.Command {
 				value.Country = &union
 			}
 			body = value
+		}
+		if values, ok := body.(map[string]any); ok {
+			if emoji != "" {
+				values["emoji"] = emoji
+			}
+			addFields(cmd, values)
 		}
 		var item map[string]any
 		if err := m.call(cmd, http.MethodPost, scopedPath(household, spec.path), body, &item); err != nil {
@@ -396,6 +423,13 @@ func (m Module) resourceCreate(spec resourceSpec) *cobra.Command {
 		cmd.Flags().StringVar(&domain, "domain", "", "domain")
 		cmd.Flags().StringVar(&country, "country", "", "ISO country code")
 	}
+	if spec.path == "categories" {
+		cmd.Flags().String("applies-to", "", "all, income or expense")
+		cmd.Flags().String("default-account", "", "default account ID")
+	}
+	if spec.path == "categories" || spec.path == "account-groups" {
+		cmd.Flags().Int("sort-order", 0, "sort order")
+	}
 	return cmd
 }
 
@@ -406,7 +440,7 @@ func (m Module) resourceUpdate(spec resourceSpec) *cobra.Command {
 		if parent != "" && clearParent {
 			return usage("--parent and --clear-parent cannot be used together")
 		}
-		fields := []string{"name", "emoji", "color", "domain", "country", "parent"}
+		fields := []string{"name", "emoji", "color", "domain", "country", "parent", "applies-to", "default-account", "sort-order"}
 		changed := false
 		for _, flag := range fields {
 			if cmd.Flags().Lookup(flag) != nil && cmd.Flags().Changed(flag) {
@@ -422,6 +456,7 @@ func (m Module) resourceUpdate(spec resourceSpec) *cobra.Command {
 			return err
 		}
 		body := map[string]any{}
+		addFields(cmd, body)
 		if spec.path == "institutions" && cmd.Flags().Changed("country") {
 			parsed, parseErr := institutionCountry(country)
 			if parseErr != nil {
@@ -457,6 +492,13 @@ func (m Module) resourceUpdate(spec resourceSpec) *cobra.Command {
 	case "institutions":
 		cmd.Flags().StringVar(&domain, "domain", "", "domain")
 		cmd.Flags().StringVar(&country, "country", "", "ISO country code")
+	}
+	if spec.path == "categories" {
+		cmd.Flags().String("applies-to", "", "all, income or expense")
+		cmd.Flags().String("default-account", "", "default account ID")
+	}
+	if spec.path == "categories" || spec.path == "account-groups" {
+		cmd.Flags().Int("sort-order", 0, "sort order")
 	}
 	return cmd
 }
@@ -579,6 +621,10 @@ func (m Module) accountCreate() *cobra.Command {
 			}
 			body.AccountType = &v
 		}
+		if cmd.Flags().Changed("sort-order") {
+			v, _ := cmd.Flags().GetInt("sort-order")
+			body.SortOrder = &v
+		}
 		var item map[string]any
 		if err := m.call(cmd, http.MethodPost, scopedPath(hh, "accounts"), body, &item); err != nil {
 			return err
@@ -597,6 +643,7 @@ func (m Module) accountCreate() *cobra.Command {
 	cmd.Flags().StringVar(&holder, "account-holder", "", "account holder")
 	cmd.Flags().BoolVar(&isDefault, "is-default", false, "make this the default account")
 	_ = cmd.MarkFlagRequired("name")
+	cmd.Flags().Int("sort-order", 0, "sort order")
 	return cmd
 }
 
@@ -611,7 +658,7 @@ func (m Module) accountUpdate() *cobra.Command {
 			return usage("--institution and --clear-institution cannot be used together")
 		}
 		changed := []string{"name", "group", "institution", "currency", "type", "opening-balance", "emoji", "account-number", "account-holder", "is-default"}
-		has := false
+		has := cmd.Flags().Changed("sort-order")
 		for _, flag := range changed {
 			has = has || cmd.Flags().Changed(flag)
 		}
@@ -625,6 +672,7 @@ func (m Module) accountUpdate() *cobra.Command {
 			return err
 		}
 		body := map[string]any{}
+		addFields(cmd, body)
 		if cmd.Flags().Changed("currency") {
 			parsed, parseErr := accountCurrency(currency)
 			if parseErr != nil {
@@ -674,6 +722,7 @@ func (m Module) accountUpdate() *cobra.Command {
 	cmd.Flags().BoolVar(&isDefault, "is-default", false, "make this the default account")
 	cmd.Flags().BoolVar(&clearGroup, "clear-group", false, "clear the account group")
 	cmd.Flags().BoolVar(&clearInstitution, "clear-institution", false, "clear the institution")
+	cmd.Flags().Int("sort-order", 0, "sort order")
 	return cmd
 }
 
@@ -979,4 +1028,45 @@ func humanValue(value any) string {
 		return strings.Join(parts, " ")
 	}
 	return fmt.Sprint(value)
+}
+
+func householdFields(cmd *cobra.Command, body map[string]any) error {
+	f := cmd.Flags()
+	if f.Changed("use-builtin-category-rules") {
+		body["use_builtin_category_rules"], _ = f.GetBool("use-builtin-category-rules")
+	}
+	if f.Changed("first-accountable-date") {
+		body["first_accountable_date"], _ = f.GetString("first-accountable-date")
+	}
+	if f.Changed("default-accounts-by-currency") {
+		var mapping map[string]string
+		raw, _ := f.GetString("default-accounts-by-currency")
+		if json.Unmarshal([]byte(raw), &mapping) != nil || mapping == nil {
+			return usage("expected a JSON object mapping currencies to accounts")
+		}
+		body["default_accounts_by_currency"] = mapping
+	}
+	return nil
+}
+func withFilter(cmd *cobra.Command, path string, keys ...string) string {
+	q := url.Values{}
+	for _, key := range keys {
+		if cmd.Flags().Changed(key) {
+			q.Set(key, cmd.Flags().Lookup(key).Value.String())
+		}
+	}
+	if len(q) == 0 {
+		return path
+	}
+	return path + "?" + q.Encode()
+}
+func addFields(cmd *cobra.Command, body map[string]any) {
+	for _, name := range []string{"applies-to", "default-account", "sort-order"} {
+		if cmd.Flags().Changed(name) {
+			body[strings.ReplaceAll(name, "-", "_")] = cmd.Flags().Lookup(name).Value.String()
+		}
+	}
+	if cmd.Flags().Changed("sort-order") {
+		body["sort_order"], _ = cmd.Flags().GetInt("sort-order")
+	}
 }

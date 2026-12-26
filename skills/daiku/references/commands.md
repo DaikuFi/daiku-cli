@@ -13,6 +13,7 @@ Flags:
 - `--emoji` (string): emoji
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string) (required): name
+- `--sort-order` (int): sort order
 
 ## `daiku account-groups delete`
 
@@ -57,6 +58,7 @@ Flags:
 - `--emoji` (string): emoji
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string): name
+- `--sort-order` (int): sort order
 
 ## `daiku accounts adjust`
 
@@ -83,6 +85,18 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--yes` (bool): skip the interactive confirmation
 
+## `daiku accounts bulk-create`
+
+Create multiple accounts in the selected household.
+
+Usage: `daiku accounts bulk-create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
 ## `daiku accounts create`
 
 Create an account
@@ -101,7 +115,46 @@ Flags:
 - `--is-default` (bool): make this the default account
 - `--name` (string) (required): account name
 - `--opening-balance` (string): opening balance
+- `--sort-order` (int): sort order
 - `--type` (string): account type: checking, savings, credit_card, loan, investment, cash, other
+
+## `daiku accounts delete`
+
+Remove an unused account or archive one with history. Select a new default first.
+
+Usage: `daiku accounts delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku accounts link`
+
+Create a portfolio asset linked to the account balance.
+
+Usage: `daiku accounts link`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku accounts link-existing`
+
+Link an existing same-currency asset. Its valuation will be updated to match this account.
+
+Usage: `daiku accounts link-existing`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku accounts list`
 
@@ -113,6 +166,19 @@ Flags:
 
 - `--archived` (string): include archived accounts: true or all
 - `--household` (string): household ID (defaults to the selected household)
+
+## `daiku accounts move-link`
+
+Move a linked account asset to another bucket.
+
+Usage: `daiku accounts move-link`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku accounts reorder`
 
@@ -135,6 +201,18 @@ Flags:
 
 - `--household` (string): household ID (defaults to the selected household)
 
+## `daiku accounts unlink`
+
+Unlink the account. An asset created by linking may be deleted.
+
+Usage: `daiku accounts unlink`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
 ## `daiku accounts update`
 
 Update an account
@@ -155,7 +233,20 @@ Flags:
 - `--is-default` (bool): make this the default account
 - `--name` (string): account name
 - `--opening-balance` (string): opening balance
+- `--sort-order` (int): sort order
 - `--type` (string): account type: checking, savings, credit_card, loan, investment, cash, other
+
+## `daiku assets archive`
+
+Archive the selected asset while keeping its history.
+
+Usage: `daiku assets archive`
+
+Flags:
+
+- `--bucket` (string) (required): bucket pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku assets cashflows candidates`
 
@@ -302,6 +393,26 @@ Flags:
 - `--bucket` (string) (required): bucket ID
 - `--yes` (bool): skip the interactive confirmation
 
+## `daiku assets destinations`
+
+List eligible destinations before moving this asset.
+
+Usage: `daiku assets destinations`
+
+Flags:
+
+- `--id` (string) (required): id
+
+## `daiku assets linkable`
+
+List assets eligible for account linking.
+
+Usage: `daiku assets linkable`
+
+Flags:
+
+- `--exclude-account` (string): exclude account
+
 ## `daiku assets list`
 
 List assets
@@ -310,7 +421,42 @@ Usage: `daiku assets list`
 
 Flags:
 
+- `--archived` (string): true for archived, all for both
 - `--bucket` (string) (required): bucket ID
+
+## `daiku assets move`
+
+Move an asset to a different portfolio while keeping its history.
+
+Usage: `daiku assets move`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku assets returns`
+
+Calculate historical returns on an asset.
+
+Usage: `daiku assets returns`
+
+Flags:
+
+- `--id` (string) (required): id
+
+## `daiku assets unarchive`
+
+Unarchive the selected asset while keeping its history.
+
+Usage: `daiku assets unarchive`
+
+Flags:
+
+- `--bucket` (string) (required): bucket pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku assets update`
 
@@ -337,6 +483,18 @@ Flags:
 - `--quantity` (string): quantity
 - `--ticker` (string): ticker symbol
 - `--type` (string): asset type: checking, savings, brokerage, stock, etf, mutual_fund, bond, crypto_wallet, crypto_exchange, property, vehicle, loan, mortgage, credit_card, other
+
+## `daiku assets value-days`
+
+Page through daily asset valuations.
+
+Usage: `daiku assets value-days`
+
+Flags:
+
+- `--cursor` (string): cursor
+- `--id` (string) (required): id
+- `--limit` (int): limit
 
 ## `daiku assets value-history create`
 
@@ -390,6 +548,17 @@ Flags:
 - `--quantity` (string): recorded quantity
 - `--value` (string): recorded value
 
+## `daiku assets value-series`
+
+Read the asset valuation curve.
+
+Usage: `daiku assets value-series`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--period` (int): period
+
 ## `daiku auth login`
 
 Sign in using OAuth
@@ -412,6 +581,27 @@ Flags:
 Show authentication status
 
 Usage: `daiku auth status`
+
+## `daiku bcu currencies`
+
+List available BCU currencies.
+
+Usage: `daiku bcu currencies`
+
+## `daiku bcu quote`
+
+Read a BCU quote for a currency and date.
+
+Usage: `daiku bcu quote`
+
+Flags:
+
+- `--criterion` (string): criterion
+- `--currency` (string) (required): currency
+- `--date` (string) (required): date
+- `--expressed-as` (string): expressed as
+- `--fallback` (string): fallback
+- `--rate` (string): rate
 
 ## `daiku budgets`
 
@@ -466,7 +656,10 @@ Usage: `daiku budgets rules list`
 
 Flags:
 
+- `--category` (string): category ID
 - `--household` (string): household ID (defaults to the selected household)
+- `--scope` (string): budget scope
+- `--year` (int): year
 
 ## `daiku budgets rules update`
 
@@ -509,8 +702,188 @@ Flags:
 
 - `--currency` (string): ISO currency supported by Daiku
 - `--household` (string): household ID (defaults to the selected household)
+- `--include-future` (bool): include scheduled transactions
 - `--month` (int): month (1-12)
+- `--top` (string): number of categories
 - `--year` (int): calendar year
+
+## `daiku captures confirm`
+
+Confirm a reviewed email capture and record its transaction.
+
+Usage: `daiku captures confirm`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku captures discard`
+
+Discard the reviewed email capture at the given revision.
+
+Usage: `daiku captures discard`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku captures get`
+
+Get transactions captured from email.
+
+Usage: `daiku captures get`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+
+## `daiku captures list`
+
+List transactions captured from email.
+
+Usage: `daiku captures list`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku captures update`
+
+Update transactions captured from email.
+
+Usage: `daiku captures update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku cards archive`
+
+Archive the card and related accounts, retaining transactions.
+
+Usage: `daiku cards archive`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku cards create`
+
+Create credit cards with balances, cycles and limits.
+
+Usage: `daiku cards create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku cards delete`
+
+Permanently delete an eligible empty card.
+
+Usage: `daiku cards delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku cards get`
+
+Get credit cards with balances, cycles and limits.
+
+Usage: `daiku cards get`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+
+## `daiku cards list`
+
+List credit cards with balances, cycles and limits.
+
+Usage: `daiku cards list`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku cards restore`
+
+Restore a previously archived card and its accounts.
+
+Usage: `daiku cards restore`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku cards update`
+
+Update credit cards with balances, cycles and limits.
+
+Usage: `daiku cards update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku categories archive`
+
+Archive the selected category while keeping its history.
+
+Usage: `daiku categories archive`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku categories bulk-create`
+
+Create multiple categories in the selected household.
+
+Usage: `daiku categories bulk-create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku categories copy`
+
+Copy categories from another household.
+
+Usage: `daiku categories copy`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
 
 ## `daiku categories create`
 
@@ -520,10 +893,13 @@ Usage: `daiku categories create`
 
 Flags:
 
+- `--applies-to` (string): all, income or expense
+- `--default-account` (string): default account ID
 - `--emoji` (string): emoji
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string) (required): name
 - `--parent` (string): parent category ID
+- `--sort-order` (int): sort order
 
 ## `daiku categories delete`
 
@@ -544,7 +920,32 @@ Usage: `daiku categories list`
 
 Flags:
 
+- `--archived` (string): true for archived, all for both
 - `--household` (string): household ID (defaults to the selected household)
+
+## `daiku categories move`
+
+Move a category subtree and transactions between households. Run dry_run first.
+
+Usage: `daiku categories move`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku categories move-status`
+
+Check progress of a category move between households.
+
+Usage: `daiku categories move-status`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
 
 ## `daiku categories reorder`
 
@@ -557,6 +958,18 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--id` (stringSlice): resource IDs in desired order
 
+## `daiku categories unarchive`
+
+Unarchive the selected category while keeping its history.
+
+Usage: `daiku categories unarchive`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
 ## `daiku categories update`
 
 Update category
@@ -565,11 +978,61 @@ Usage: `daiku categories update <resource>`
 
 Flags:
 
+- `--applies-to` (string): all, income or expense
 - `--clear-parent` (bool): clear the parent category
+- `--default-account` (string): default account ID
 - `--emoji` (string): emoji
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string): name
 - `--parent` (string): parent category ID
+- `--sort-order` (int): sort order
+
+## `daiku category-rules create`
+
+Create category rules.
+
+Usage: `daiku category-rules create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku category-rules delete`
+
+Delete category rules.
+
+Usage: `daiku category-rules delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku category-rules list`
+
+List category rules.
+
+Usage: `daiku category-rules list`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku category-rules update`
+
+Update category rules.
+
+Usage: `daiku category-rules update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku commands`
 
@@ -617,11 +1080,142 @@ Flags:
 
 - `--no-descriptions` (bool): disable completion descriptions
 
+## `daiku connections list`
+
+List active portfolio connection IDs and refresh status.
+
+Usage: `daiku connections list`
+
+Flags:
+
+- `--portfolio` (string) (required): portfolio pk
+
+## `daiku connections refresh`
+
+Refresh holdings from an existing authorized connection.
+
+Usage: `daiku connections refresh`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write
+
 ## `daiku doctor`
 
 Diagnose the Daiku CLI installation and integrations
 
 Usage: `daiku doctor`
+
+## `daiku email-sources create`
+
+Create authorized senders for email imports.
+
+Usage: `daiku email-sources create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku email-sources delete`
+
+Delete authorized senders for email imports.
+
+Usage: `daiku email-sources delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku email-sources list`
+
+List authorized senders for email imports.
+
+Usage: `daiku email-sources list`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku email-sources update`
+
+Update authorized senders for email imports.
+
+Usage: `daiku email-sources update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku events create`
+
+Create a shared event as organizer.
+
+Usage: `daiku events create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
+
+## `daiku events get`
+
+Review participants, purchases, balances and settlement payments.
+
+Usage: `daiku events get`
+
+Flags:
+
+- `--id` (string) (required): id
+
+## `daiku events invitation`
+
+Reveal the organizer invitation for an open event only on explicit request.
+
+Usage: `daiku events invitation`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku events join`
+
+Join a shared event as the authenticated user with action join.
+
+Usage: `daiku events join`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku events list`
+
+List shared events in which you participate.
+
+Usage: `daiku events list`
+
+## `daiku events update`
+
+Save or delete a purchase, manage participants, extend or close an event, confirm or undo a received payment. Use the current version when editing.
+
+Usage: `daiku events update`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku exchange-rates`
 
@@ -632,12 +1226,102 @@ Usage: `daiku exchange-rates`
 Flags:
 
 - `--date` (string): requested date (YYYY-MM-DD; server resolves prior business day)
+- `--history-days` (int): daily history (1–90 days)
+
+## `daiku exposure-watches create`
+
+Create exposure watches.
+
+Usage: `daiku exposure-watches create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
+
+## `daiku exposure-watches delete`
+
+Delete exposure watches.
+
+Usage: `daiku exposure-watches delete`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku exposure-watches get`
+
+Get exposure watches.
+
+Usage: `daiku exposure-watches get`
+
+Flags:
+
+- `--id` (string) (required): id
+
+## `daiku exposure-watches list`
+
+List exposure watches.
+
+Usage: `daiku exposure-watches list`
+
+Flags:
+
+- `--ordering` (string): ordering
+- `--page` (int): page
+- `--search` (string): search
+
+## `daiku exposure-watches update`
+
+Update exposure watches.
+
+Usage: `daiku exposure-watches update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku guidance get`
+
+Read onboarding milestones for this household.
+
+Usage: `daiku guidance get`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku guidance update`
+
+Update the current user’s onboarding checklist.
+
+Usage: `daiku guidance update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
 
 ## `daiku help`
 
 Help about any command
 
 Usage: `daiku help [command]`
+
+## `daiku households archive`
+
+Archive the selected household while keeping its history.
+
+Usage: `daiku households archive`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku households clear`
 
@@ -653,9 +1337,12 @@ Usage: `daiku households create`
 
 Flags:
 
+- `--default-accounts-by-currency` (string): JSON mapping of currencies to accounts
 - `--display-currency` (string): display currency
 - `--emoji` (string): household emoji
+- `--first-accountable-date` (string): starting date YYYY-MM-DD
 - `--name` (string) (required): household name
+- `--use-builtin-category-rules` (bool): enable built-in rules
 
 ## `daiku households current`
 
@@ -685,6 +1372,10 @@ List households
 
 Usage: `daiku households list`
 
+Flags:
+
+- `--archived` (string): true for archived, all for both
+
 ## `daiku households mode`
 
 Set household mode
@@ -705,6 +1396,17 @@ Flags:
 
 - `--id` (stringSlice): household IDs in desired order
 
+## `daiku households unarchive`
+
+Unarchive the selected household while keeping its history.
+
+Usage: `daiku households unarchive`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
 ## `daiku households update`
 
 Update a household
@@ -713,15 +1415,127 @@ Usage: `daiku households update <household>`
 
 Flags:
 
+- `--default-accounts-by-currency` (string): JSON mapping of currencies to accounts
 - `--display-currency` (string): display currency
 - `--emoji` (string): household emoji
+- `--first-accountable-date` (string): starting date YYYY-MM-DD
 - `--name` (string): household name
+- `--use-builtin-category-rules` (bool): enable built-in rules
 
 ## `daiku households use`
 
 Select the household for the active profile
 
 Usage: `daiku households use <household>`
+
+## `daiku imports commit`
+
+Import a reviewed file or draft. Supply mappings as JSON strings. This creates transactions.
+
+Usage: `daiku imports commit`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports detect`
+
+Detect candidate import formats for a base64 file.
+
+Usage: `daiku imports detect`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports draft`
+
+Review a prepared import draft.
+
+Usage: `daiku imports draft`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+
+## `daiku imports preview`
+
+Preview the selected import format. AI fallback can spend household credits.
+
+Usage: `daiku imports preview`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports receipt`
+
+Parse a receipt for review using household credits.
+
+Usage: `daiku imports receipt`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports transcribe`
+
+Transcribe an audio file using household credits.
+
+Usage: `daiku imports transcribe`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports zcuentas-commit`
+
+Import a reviewed Zcuentas export with JSON mapping strings.
+
+Usage: `daiku imports zcuentas-commit`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku imports zcuentas-preview`
+
+Preview the accounts and categories of a Zcuentas export.
+
+Usage: `daiku imports zcuentas-preview`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku installments cancel-cuota`
+
+Cancel one installment, future installments or the plan. Check scope first.
+
+Usage: `daiku installments cancel-cuota`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--number` (int) (required): number
+- `--scope` (string): scope
+- `--yes` (bool): confirm the requested write
 
 ## `daiku installments create`
 
@@ -742,6 +1556,20 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--tag-ids` (stringSlice): tag ID (repeatable)
 
+## `daiku installments edit-cuota`
+
+Change a scheduled installment using its plan and installment number.
+
+Usage: `daiku installments edit-cuota`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--number` (int) (required): number
+- `--yes` (bool): confirm the requested write
+
 ## `daiku installments get`
 
 Show an installment plan
@@ -761,6 +1589,20 @@ Usage: `daiku installments list`
 Flags:
 
 - `--household` (string): household ID (defaults to the selected household)
+
+## `daiku installments pending`
+
+Find plans with pending installments by account or search text.
+
+Usage: `daiku installments pending`
+
+Flags:
+
+- `--account` (string): account
+- `--household` (string): household pk
+- `--page` (int): page
+- `--page-size` (int): page size
+- `--q` (string): q
 
 ## `daiku installments update`
 
@@ -811,6 +1653,7 @@ Usage: `daiku institutions list`
 
 Flags:
 
+- `--country` (string): country code
 - `--household` (string): household ID (defaults to the selected household)
 
 ## `daiku institutions update`
@@ -826,6 +1669,51 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string): name
 
+## `daiku mailbox create`
+
+Enable a household import mailbox.
+
+Usage: `daiku mailbox create`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku mailbox get`
+
+Read household import mailbox settings.
+
+Usage: `daiku mailbox get`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku mailbox rotate`
+
+Replace the household forwarding address. The previous address stops working.
+
+Usage: `daiku mailbox rotate`
+
+Flags:
+
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku mailbox update`
+
+Update email import preferences.
+
+Usage: `daiku mailbox update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
 ## `daiku mcp`
 
 Run the Daiku MCP server over stdio
@@ -835,6 +1723,132 @@ Usage: `daiku mcp`
 Flags:
 
 - `--allow-write` (bool): allow confirmed write tools
+
+## `daiku members accept`
+
+Accept a household invitation addressed to your authenticated email.
+
+Usage: `daiku members accept`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
+
+## `daiku members delete`
+
+Delete household members and roles.
+
+Usage: `daiku members delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku members invite`
+
+Send an email invitation to join this household with the specified role.
+
+Usage: `daiku members invite`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku members list`
+
+List household members and roles.
+
+Usage: `daiku members list`
+
+Flags:
+
+- `--household` (string): household pk
+- `--include-suspended` (bool): include suspended
+
+## `daiku members update`
+
+Update household members and roles.
+
+Usage: `daiku members update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku pages create`
+
+Create public account pages.
+
+Usage: `daiku pages create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
+
+## `daiku pages delete`
+
+Delete public account pages.
+
+Usage: `daiku pages delete`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku pages eligible`
+
+List accounts eligible for public pages.
+
+Usage: `daiku pages eligible`
+
+## `daiku pages get`
+
+Get public account pages.
+
+Usage: `daiku pages get`
+
+Flags:
+
+- `--id` (string) (required): id
+
+## `daiku pages list`
+
+List public account pages.
+
+Usage: `daiku pages list`
+
+## `daiku pages update`
+
+Update public account pages.
+
+Usage: `daiku pages update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku portfolios archive`
+
+Archive the selected portfolio while keeping its history.
+
+Usage: `daiku portfolios archive`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku portfolios buckets create`
 
@@ -926,11 +1940,30 @@ List portfolios
 
 Usage: `daiku portfolios list`
 
+Flags:
+
+- `--archived` (string): true for archived, all for both
+
 ## `daiku portfolios totals`
 
 Show server-calculated assets, liabilities and net worth
 
 Usage: `daiku portfolios totals <id>`
+
+Flags:
+
+- `--display-currency` (string): display currency
+
+## `daiku portfolios unarchive`
+
+Unarchive the selected portfolio while keeping its history.
+
+Usage: `daiku portfolios unarchive`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
 
 ## `daiku portfolios update`
 
@@ -944,6 +1977,79 @@ Flags:
 - `--display-currency` (string): ISO currency supported by Daiku
 - `--emoji` (string): portfolio emoji
 - `--name` (string): portfolio name
+
+## `daiku prices crypto-bulk`
+
+Read market data for crypto bulk.
+
+Usage: `daiku prices crypto-bulk`
+
+Flags:
+
+- `--symbols` (string) (required): symbols
+
+## `daiku prices crypto-quote`
+
+Read market data for crypto quote.
+
+Usage: `daiku prices crypto-quote`
+
+Flags:
+
+- `--symbol` (string) (required): symbol
+
+## `daiku prices crypto-search`
+
+Read market data for crypto search.
+
+Usage: `daiku prices crypto-search`
+
+Flags:
+
+- `--q` (string) (required): q
+
+## `daiku prices history`
+
+Read market data for history.
+
+Usage: `daiku prices history`
+
+Flags:
+
+- `--from` (string): from
+- `--symbol` (string) (required): symbol
+
+## `daiku prices news`
+
+Read market data for news.
+
+Usage: `daiku prices news`
+
+Flags:
+
+- `--lang` (string): lang
+- `--limit` (int): limit
+- `--symbol` (string) (required): symbol
+
+## `daiku prices quote`
+
+Read market data for quote.
+
+Usage: `daiku prices quote`
+
+Flags:
+
+- `--symbol` (string) (required): symbol
+
+## `daiku prices search`
+
+Read market data for search.
+
+Usage: `daiku prices search`
+
+Flags:
+
+- `--q` (string) (required): q
 
 ## `daiku profile add`
 
@@ -991,6 +2097,7 @@ Usage: `daiku projections calculate`
 
 Flags:
 
+- `--display-currency` (string): display currency
 - `--portfolio` (string) (required): portfolio ID
 - `--scenario` (string) (required): scenario ID
 
@@ -1002,8 +2109,12 @@ Usage: `daiku projections retirement`
 
 Flags:
 
+- `--display-currency` (string): display currency
+- `--expected-return` (float64): expected-return assumption
+- `--life-expectancy` (float64): life-expectancy assumption
 - `--portfolio` (string) (required): portfolio ID
 - `--scenario` (string) (required): scenario ID
+- `--withdrawal-rate` (float64): withdrawal-rate assumption
 
 ## `daiku projections rule-types get`
 
@@ -1160,6 +2271,17 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--yes` (bool): skip the interactive confirmation
 
+## `daiku recurring generate`
+
+Generate due recurring transactions for the household. Review the templates first.
+
+Usage: `daiku recurring generate`
+
+Flags:
+
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
 ## `daiku recurring list`
 
 List recurring templates
@@ -1250,6 +2372,43 @@ Inspect server-calculated portfolio reports
 
 Usage: `daiku reports`
 
+## `daiku reports annual`
+
+Review annual transactions with optional scheduled estimates and creator split.
+
+Usage: `daiku reports annual`
+
+Flags:
+
+- `--household` (string): household pk
+- `--include-future` (int): include future
+- `--split` (string): split
+- `--tag` (stringSlice): tag
+- `--year` (int): year
+
+## `daiku reports breakdown`
+
+Read net worth by component and period.
+
+Usage: `daiku reports breakdown`
+
+Flags:
+
+- `--currency` (string): currency
+- `--period` (string): period
+
+## `daiku reports composition`
+
+Read portfolio composition by group.
+
+Usage: `daiku reports composition`
+
+Flags:
+
+- `--currency` (string): currency
+- `--group-by` (string): group by
+- `--portfolio` (string): portfolio
+
 ## `daiku reports currency-exposure`
 
 Show server-calculated currency exposure
@@ -1261,6 +2420,39 @@ Flags:
 - `--currency` (string): display currency (UYU, USD, EUR, BRL, GBP, ARS, UI, CLP, COP, MXN, PEN, PYG, BOB, VES, GTQ, HNL, CRC, NIO, PAB, DOP)
 - `--date` (string): snapshot date (YYYY-MM-DD; server default today)
 - `--portfolio` (string): portfolio ID (omit for user-wide aggregate)
+
+## `daiku reports exposure`
+
+Read exposure by asset.
+
+Usage: `daiku reports exposure`
+
+Flags:
+
+- `--currency` (string): currency
+- `--portfolio` (string): portfolio
+
+## `daiku reports health`
+
+Read portfolio health metrics.
+
+Usage: `daiku reports health`
+
+Flags:
+
+- `--currency` (string): currency
+- `--portfolio` (string): portfolio
+
+## `daiku reports insights`
+
+Generate a portfolio summary using personal AI credits.
+
+Usage: `daiku reports insights`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
 
 ## `daiku reports net-worth`
 
@@ -1274,6 +2466,188 @@ Flags:
 - `--end` (string): final month (YYYY-MM; server default current month)
 - `--months` (int): number of monthly snapshots (1-60; server default 12)
 - `--portfolio` (string): portfolio ID (omit for user-wide aggregate)
+
+## `daiku reports news`
+
+Find news relevant to holdings.
+
+Usage: `daiku reports news`
+
+Flags:
+
+- `--currency` (string): currency
+- `--lang` (string): lang
+- `--portfolio` (string): portfolio
+
+## `daiku reports scope`
+
+Read inclusion preferences for net worth.
+
+Usage: `daiku reports scope`
+
+## `daiku reports series`
+
+Get a monthly series grouped by dimension.
+
+Usage: `daiku reports series`
+
+Flags:
+
+- `--dimension` (string): dimension
+- `--end` (string): end
+- `--household` (string): household pk
+- `--months` (int): months
+- `--tag` (stringSlice): tag
+
+## `daiku reports set-scope`
+
+Change inclusion in net worth.
+
+Usage: `daiku reports set-scope`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--yes` (bool): confirm the requested write
+
+## `daiku reports spending`
+
+Read household totals, category breakdowns and comparisons.
+
+Usage: `daiku reports spending`
+
+Flags:
+
+- `--date-from` (string): date from
+- `--date-to` (string): date to
+- `--household` (string): household pk
+- `--month` (string): month
+- `--rollup` (string): rollup
+- `--year` (int): year
+
+## `daiku reports trend`
+
+Compare selected months as comma-separated YYYY-MM values.
+
+Usage: `daiku reports trend`
+
+Flags:
+
+- `--household` (string): household pk
+- `--months` (string): months
+
+## `daiku samples clear`
+
+Remove only sample transactions and accounts.
+
+Usage: `daiku samples clear`
+
+Flags:
+
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku samples create`
+
+Add example transactions.
+
+Usage: `daiku samples create`
+
+Flags:
+
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku samples status`
+
+Check for sample data.
+
+Usage: `daiku samples status`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku saved-views create`
+
+Create saved views.
+
+Usage: `daiku saved-views create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku saved-views delete`
+
+Delete saved views.
+
+Usage: `daiku saved-views delete`
+
+Flags:
+
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku saved-views list`
+
+List saved views.
+
+Usage: `daiku saved-views list`
+
+Flags:
+
+- `--household` (string): household pk
+
+## `daiku saved-views update`
+
+Update saved views.
+
+Usage: `daiku saved-views update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku shares create`
+
+Create portfolio sharing permissions.
+
+Usage: `daiku shares create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku shares delete`
+
+Delete portfolio sharing permissions.
+
+Usage: `daiku shares delete`
+
+Flags:
+
+- `--id` (string) (required): id
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku shares list`
+
+List portfolio sharing permissions.
+
+Usage: `daiku shares list`
+
+Flags:
+
+- `--portfolio` (string) (required): portfolio pk
 
 ## `daiku tags create`
 
@@ -1320,6 +2694,18 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--name` (string): name
 
+## `daiku transactions assign`
+
+Assign every unassigned income and expense to an account.
+
+Usage: `daiku transactions assign`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
 ## `daiku transactions bulk-create`
 
 Create transactions in bulk
@@ -1359,6 +2745,7 @@ Flags:
 - `--date` (string): transaction date (YYYY-MM-DD)
 - `--description` (string) (required): description
 - `--household` (string): household ID (defaults to the selected household)
+- `--recurring` (string): recurring expense ID
 - `--tag` (stringSlice): tag ID (repeatable)
 - `--type` (string): expense or income
 
@@ -1386,6 +2773,30 @@ Flags:
 - `--selection` (string): fingerprint returned by transactions preview-delete
 - `--yes` (bool): confirm the previewed deletion
 
+## `daiku transactions delete-selected`
+
+Delete 1–200 selected transaction IDs and their transfer peers.
+
+Usage: `daiku transactions delete-selected`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku transactions descriptions`
+
+Suggest descriptions from household history.
+
+Usage: `daiku transactions descriptions`
+
+Flags:
+
+- `--household` (string): household pk
+- `--q` (string): q
+- `--type` (string): type
+
 ## `daiku transactions get`
 
 Get a transaction
@@ -1407,6 +2818,7 @@ Flags:
 - `--account` (string): account ID
 - `--all` (bool): fetch every matching transaction without pagination
 - `--category` (string): category ID
+- `--credit-card` (string): credit card ID
 - `--currency` (string): transaction currency code
 - `--from` (string): inclusive start date
 - `--household` (string): household ID (defaults to the selected household)
@@ -1420,6 +2832,31 @@ Flags:
 - `--to` (string): inclusive end date
 - `--type` (string): expense, income, or transfer (omit to include adjustments)
 - `--year` (int): four-digit year
+
+## `daiku transactions move`
+
+Move a transaction between households. Run dry_run first.
+
+Usage: `daiku transactions move`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--id` (string) (required): id
+- `--yes` (bool): confirm the requested write
+
+## `daiku transactions parse-text`
+
+Interpret a transcript using household AI credits for review.
+
+Usage: `daiku transactions parse-text`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
 
 ## `daiku transactions preview-delete`
 
@@ -1442,6 +2879,7 @@ Flags:
 - `--account` (string): account ID
 - `--all` (bool): fetch every matching transaction without pagination
 - `--category` (string): category ID
+- `--credit-card` (string): credit card ID
 - `--currency` (string): transaction currency code
 - `--from` (string): inclusive start date
 - `--household` (string): household ID (defaults to the selected household)
@@ -1455,6 +2893,40 @@ Flags:
 - `--to` (string): inclusive end date
 - `--type` (string): expense, income, or transfer (omit to include adjustments)
 - `--year` (int): four-digit year
+
+## `daiku transactions suggest-category`
+
+Suggest a category. Optional AI uses household credits.
+
+Usage: `daiku transactions suggest-category`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku transactions suggest-concept`
+
+Suggest a rule concept using household AI credits.
+
+Usage: `daiku transactions suggest-concept`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--household` (string): household pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku transactions unassigned`
+
+Count unassigned transactions.
+
+Usage: `daiku transactions unassigned`
+
+Flags:
+
+- `--household` (string): household pk
 
 ## `daiku transactions update`
 
@@ -1490,6 +2962,7 @@ Usage: `daiku transfers candidates TRANSACTION_ID`
 Flags:
 
 - `--household` (string): household ID (defaults to the selected household)
+- `--window-days` (int): days around the transaction
 
 ## `daiku transfers convert`
 
@@ -1532,8 +3005,70 @@ Flags:
 - `--household` (string): household ID (defaults to the selected household)
 - `--yes` (bool): skip the interactive confirmation
 
+## `daiku usage ai`
+
+Read your AI usage.
+
+Usage: `daiku usage ai`
+
+## `daiku usage limits`
+
+Read resource limits for yourself, a household or a portfolio.
+
+Usage: `daiku usage limits`
+
+Flags:
+
+- `--household-id` (string): household id
+- `--portfolio-id` (string): portfolio id
+
 ## `daiku version`
 
 Print the Daiku CLI version
 
 Usage: `daiku version`
+
+## `daiku wallet create`
+
+Create a public-address wallet connection. Never supply private keys or seed phrases.
+
+Usage: `daiku wallet create`
+
+Flags:
+
+- `--body` (string) (required): JSON request matching the operation schema
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku wallet delete`
+
+Delete a public-address wallet connection. Never supply private keys or seed phrases.
+
+Usage: `daiku wallet delete`
+
+Flags:
+
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write
+
+## `daiku wallet get`
+
+Get a public-address wallet connection. Never supply private keys or seed phrases.
+
+Usage: `daiku wallet get`
+
+Flags:
+
+- `--portfolio` (string) (required): portfolio pk
+
+## `daiku wallet update`
+
+Update a public-address wallet connection. Never supply private keys or seed phrases.
+
+Usage: `daiku wallet update`
+
+Flags:
+
+- `--body` (string): JSON request matching the operation schema
+- `--portfolio` (string) (required): portfolio pk
+- `--yes` (bool): confirm the requested write

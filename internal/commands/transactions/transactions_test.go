@@ -75,7 +75,7 @@ func (f *fakeService) ConvertTransfer(context.Context, string, string, daikuv1.T
 	f.converted = true
 	return daikuv1.TransferResponse{}, nil
 }
-func (*fakeService) TransferCandidates(context.Context, string, string) (any, error) {
+func (*fakeService) TransferCandidates(context.Context, string, string, *daikuv1.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams) (any, error) {
 	return []daikuv1.Expense{}, nil
 }
 func (f *fakeService) UnlinkTransfer(context.Context, string, string) (any, error) {
