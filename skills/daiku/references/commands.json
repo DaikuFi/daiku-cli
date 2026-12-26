@@ -11085,7 +11085,7 @@
         {
           "name": "delete-all",
           "path": "daiku transactions delete-all",
-          "short": "Delete all transactions",
+          "short": "Delete the exact set returned by transactions preview-delete",
           "runnable": true
         },
         {
@@ -11098,6 +11098,12 @@
           "name": "list",
           "path": "daiku transactions list",
           "short": "List transactions",
+          "runnable": true
+        },
+        {
+          "name": "preview-delete",
+          "path": "daiku transactions preview-delete",
+          "short": "Preview all transactions to delete and return their selection fingerprint",
           "runnable": true
         },
         {
@@ -11482,7 +11488,7 @@
       "name": "delete-all",
       "path": "daiku transactions delete-all",
       "use": "daiku transactions delete-all",
-      "short": "Delete all transactions",
+      "short": "Delete the exact set returned by transactions preview-delete",
       "aliases": [],
       "runnable": true,
       "flags": [
@@ -11536,10 +11542,18 @@
           "inherited": true
         },
         {
+          "name": "selection",
+          "type": "string",
+          "default": "",
+          "usage": "fingerprint returned by transactions preview-delete",
+          "required": false,
+          "inherited": false
+        },
+        {
           "name": "yes",
           "type": "bool",
           "default": "false",
-          "usage": "skip the interactive confirmation",
+          "usage": "confirm the previewed deletion",
           "required": false,
           "inherited": false
         }
@@ -11786,6 +11800,68 @@
           "usage": "four-digit year",
           "required": false,
           "inherited": false
+        }
+      ],
+      "subcommands": [],
+      "read_only": true,
+      "requires_input": false
+    },
+    {
+      "name": "preview-delete",
+      "path": "daiku transactions preview-delete",
+      "use": "daiku transactions preview-delete",
+      "short": "Preview all transactions to delete and return their selection fingerprint",
+      "aliases": [],
+      "runnable": true,
+      "flags": [
+        {
+          "name": "agent",
+          "type": "bool",
+          "default": "false",
+          "usage": "enable agent-safe JSON output and disable input",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "help",
+          "shorthand": "h",
+          "type": "bool",
+          "default": "false",
+          "usage": "help for preview-delete",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "household",
+          "type": "string",
+          "default": "",
+          "usage": "household ID (defaults to the selected household)",
+          "required": false,
+          "inherited": false
+        },
+        {
+          "name": "json",
+          "type": "bool",
+          "default": "false",
+          "usage": "write a stable JSON envelope",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "language",
+          "type": "string",
+          "default": "",
+          "usage": "human output language: en or es",
+          "required": false,
+          "inherited": true
+        },
+        {
+          "name": "no-input",
+          "type": "bool",
+          "default": "false",
+          "usage": "disable all interactive input",
+          "required": false,
+          "inherited": true
         }
       ],
       "subcommands": [],

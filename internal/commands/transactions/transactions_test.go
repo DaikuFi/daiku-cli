@@ -63,7 +63,7 @@ func (f *fakeService) BulkUpdate(_ context.Context, _ string, body BulkUpdateBod
 	f.bulkUpdated = &body
 	return daikuv1.ExpenseBulkUpdateResponse{}, nil
 }
-func (f *fakeService) BulkDelete(context.Context, string) (any, error) {
+func (f *fakeService) BulkDelete(context.Context, string, []string) (any, error) {
 	f.bulkDeleted = true
 	return daikuv1.DeletedCount{}, nil
 }
@@ -414,7 +414,25 @@ func TestBulkDeleteRequiresExplicitConfirmation(t *testing.T) {
 	if code != int(cli.ExitUsage) || svc.bulkDeleted {
 		t.Fatalf("code=%d deleted=%v", code, svc.bulkDeleted)
 	}
-	code, _, _ = run(t, svc, "", "transactions", "delete-all", "--household", "hh_1", "--yes", "--json")
+	id := "exp_1"
+	svc.listResult = []daikuv1.Expense{{Id: &id}}
+	code, out, _ := run(t, svc, "", "transactions", "preview-delete", "--household", "hh_1", "--json")
+	var result struct{ Data struct{ Selection string } }
+	if json.Unmarshal([]byte(out), &result) != nil || code != 0 || result.Data.Selection == "" || svc.bulkDeleted {
+		t.Fatal(out)
+	}
+	args := []string{"transactions", "delete-all", "--household", "hh_1", "--selection", result.Data.Selection, "--json"}
+	code, _, _ = run(t, svc, "", args...)
+	if code == 0 || svc.bulkDeleted {
+		t.Fatal("missing confirmation")
+	}
+	id = "exp_2"
+	code, _, _ = run(t, svc, "", append(args, "--yes")...)
+	if code == 0 || svc.bulkDeleted {
+		t.Fatal("stale selection")
+	}
+	id = "exp_1"
+	code, _, _ = run(t, svc, "", append(args, "--yes")...)
 	if code != 0 || !svc.bulkDeleted {
 		t.Fatalf("code=%d deleted=%v", code, svc.bulkDeleted)
 	}

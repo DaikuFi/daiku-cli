@@ -1,6 +1,7 @@
 package transactions
 
 import (
+	"bytes"
 	"context"
 	"encoding/json"
 	"fmt"
@@ -21,7 +22,7 @@ type Service interface {
 	Delete(context.Context, string, string, *daikuv1.DaikuHouseholdsHouseholdPkExpensesIdDeleteParams) error
 	BulkCreate(context.Context, string, daikuv1.ExpenseBulkCreateRequestRequest) (any, error)
 	BulkUpdate(context.Context, string, BulkUpdateBody) (any, error)
-	BulkDelete(context.Context, string) (any, error)
+	BulkDelete(context.Context, string, []string) (any, error)
 	CreateTransfer(context.Context, string, daikuv1.TransferCreateRequestRequest) (any, error)
 	ConvertTransfer(context.Context, string, string, daikuv1.TransferConvertRequestRequest) (any, error)
 	TransferCandidates(context.Context, string, string) (any, error)
@@ -304,8 +305,21 @@ func (s generatedService) BulkUpdate(ctx context.Context, hh string, b BulkUpdat
 	}
 	return *r.JSON200, nil
 }
-func (s generatedService) BulkDelete(ctx context.Context, hh string) (any, error) {
-	r, err := s.client.DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse(ctx, hh)
+func (s generatedService) BulkDelete(ctx context.Context, hh string, ids []string) (any, error) {
+	if len(ids) == 0 {
+		return nil, usage("empty selection")
+	}
+	data, err := json.Marshal(map[string][]string{"ids": ids})
+	if err != nil {
+		return nil, err
+	}
+	// The generated client omits the DELETE payload that Django requires.
+	r, err := s.client.DaikuHouseholdsHouseholdPkExpensesDeleteWithResponse(ctx, hh, func(_ context.Context, req *http.Request) error {
+		req.Body = io.NopCloser(bytes.NewReader(data))
+		req.ContentLength = int64(len(data))
+		req.Header.Set("Content-Type", "application/json")
+		return nil
+	})
 	if err != nil {
 		return nil, err
 	}

@@ -370,3 +370,23 @@ func TestGeneratedBulkUpdatePreservesTypedOmittedAndNullOnWire(t *testing.T) {
 		t.Fatalf("payload=%#v", payload)
 	}
 }
+
+func TestBulkDeleteSendsExplicitIDs(t *testing.T) {
+	client, err := daikuv1.NewClientWithResponses("https://api.daiku.test", daikuv1.WithHTTPClient(roundTripFunc(func(r *http.Request) (*http.Response, error) {
+		var req struct{ IDs []string }
+		if r.Method != "DELETE" || r.URL.Path != "/api/v1/households/hh_1/expenses/" || r.Body == nil || json.NewDecoder(r.Body).Decode(&req) != nil || strings.Join(req.IDs, ",") != "e1,e2" {
+			t.Fatal("missing selection")
+		}
+		return &http.Response{StatusCode: 200, Header: http.Header{"Content-Type": []string{"application/json"}}, Body: io.NopCloser(strings.NewReader(`{"deleted":2}`))}, nil
+	})))
+	if err != nil {
+		t.Fatal(err)
+	}
+	svc := generatedService{client}
+	if _, err := svc.BulkDelete(context.Background(), "hh_1", nil); err == nil {
+		t.Fatal("empty selection")
+	}
+	if _, err := svc.BulkDelete(context.Background(), "hh_1", []string{"e1", "e2"}); err != nil {
+		t.Fatal(err)
+	}
+}
