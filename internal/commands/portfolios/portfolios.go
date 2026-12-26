@@ -144,12 +144,13 @@ func humanText(cmd *cobra.Command, english string) string {
 		"Portfolio": "Portafolio", "Portfolio created": "Portafolio creado", "Portfolio updated": "Portafolio actualizado",
 		"Portfolio totals (calculated by Daiku)": "Totales del portafolio (calculados por Daiku)", "Portfolio holdings (calculated by Daiku)": "Tenencias del portafolio (calculadas por Daiku)",
 		"Buckets": "Grupos", "Bucket created": "Grupo creado", "Bucket updated": "Grupo actualizado", "Assets": "Activos", "Asset created": "Activo creado", "Asset updated": "Activo actualizado",
+		"Cashflow": "Flujo de caja", "Cashflow candidates": "Movimientos compatibles", "Cashflow %s unlinked.\n": "Flujo de caja %s desvinculado.\n",
 		"Cashflows": "Flujos de caja", "Cashflow created": "Flujo de caja creado", "Cashflow updated": "Flujo de caja actualizado", "Value history": "Historial de valor",
 		"Value-history point created": "Punto del historial de valor creado", "Value-history point updated": "Punto del historial de valor actualizado", "No results.": "No hay resultados.",
 		"%d portfolios.\n": "%d portafolios.\n", "Portfolio %s deleted.\n": "Portafolio %s eliminado.\n", "Bucket %s deleted.\n": "Grupo %s eliminado.\n",
 		"Asset %s deleted.\n": "Activo %s eliminado.\n", "Cashflow %s deleted.\n": "Flujo de caja %s eliminado.\n", "Value-history point %s deleted.\n": "Punto del historial de valor %s eliminado.\n",
 	}
-	for prefix, translated := range map[string]string{"Delete portfolio ": "Eliminar portafolio ", "Delete bucket ": "Eliminar grupo ", "Delete asset ": "Eliminar activo ", "Delete cashflow ": "Eliminar flujo de caja ", "Delete value-history point ": "Eliminar punto del historial de valor "} {
+	for prefix, translated := range map[string]string{"Unlink cashflow ": "Desvincular flujo de caja ", "Replace a cashflow link and keep the previous transaction ": "Reemplazar el vínculo y conservar el movimiento anterior ", "Delete portfolio ": "Eliminar portafolio ", "Delete bucket ": "Eliminar grupo ", "Delete asset ": "Eliminar activo ", "Delete cashflow ": "Eliminar flujo de caja ", "Delete value-history point ": "Eliminar punto del historial de valor "} {
 		if strings.HasPrefix(english, prefix) {
 			return translated + strings.TrimPrefix(english, prefix)
 		}
@@ -229,7 +230,7 @@ func (m Module) portfolioCreate() *cobra.Command {
 		}
 		b := daikuv1.PortfolioListRequest{Name: f.name}
 		if f.currency != "" {
-			v := daikuv1.DisplayCurrency3e8Enum(f.currency)
+			v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 			b.DisplayCurrency = &v
 		}
 		if f.emoji != "" {
@@ -265,7 +266,7 @@ func (m Module) portfolioUpdate() *cobra.Command {
 			b["name"] = f.name
 		}
 		if c.Flags().Changed("display-currency") {
-			v := daikuv1.DisplayCurrency3e8Enum(f.currency)
+			v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 			b["display_currency"] = v
 		}
 		if c.Flags().Changed("emoji") {
@@ -611,7 +612,7 @@ func (m Module) assetCreate() *cobra.Command {
 }
 func fillAssetCreate(c *cobra.Command, b *daikuv1.PublicAssetRequest, f assetFlags) {
 	if f.currency != "" {
-		v := daikuv1.Currency3e8Enum(f.currency)
+		v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 		b.Currency = &v
 	}
 	if c.Flags().Changed("current-value") {
@@ -687,7 +688,7 @@ func fillAssetPatch(c *cobra.Command, b map[string]any, f assetFlags) error {
 		b["asset_type"] = v
 	}
 	if c.Flags().Changed("currency") {
-		v := daikuv1.Currency3e8Enum(f.currency)
+		v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 		b["currency"] = v
 	}
 	if c.Flags().Changed("current-value") {
@@ -758,7 +759,8 @@ func (m Module) assetDelete() *cobra.Command {
 
 func (m Module) cashflows() *cobra.Command {
 	c := &cobra.Command{Use: "cashflows", Short: "Manage asset cashflows", Args: cli.UsageArgs(cobra.NoArgs)}
-	c.AddCommand(agent.ReadOnly(m.cashflowList()), m.cashflowCreate(), m.cashflowUpdate(), m.cashflowDelete())
+	c.AddCommand(agent.ReadOnly(m.cashflowList()), m.cashflowCreate(), m.cashflowUpdate(), m.cashflowDelete(),
+		agent.ReadOnly(m.cashflowCandidates()), m.cashflowLink(false), m.cashflowLink(true), m.cashflowUnlink())
 	return c
 }
 func assetFlag(c *cobra.Command, v *string) {
@@ -813,7 +815,7 @@ func flowCurrency(v string) (*daikuv1.AssetCashFlowRequest_CashInCurrency, error
 		return nil, usage("unsupported currency")
 	}
 	u := daikuv1.AssetCashFlowRequest_CashInCurrency{}
-	e := u.FromCashInCurrencyEnum(daikuv1.CashInCurrencyEnum(v))
+	e := u.FromDashboardCurrency3e8Enum(daikuv1.DashboardCurrency3e8Enum(v))
 	return &u, e
 }
 func outFlowCurrency(v string) (*daikuv1.AssetCashFlowRequest_CashOutCurrency, error) {
@@ -821,7 +823,7 @@ func outFlowCurrency(v string) (*daikuv1.AssetCashFlowRequest_CashOutCurrency, e
 		return nil, usage("unsupported currency")
 	}
 	u := daikuv1.AssetCashFlowRequest_CashOutCurrency{}
-	e := u.FromCashOutCurrencyEnum(daikuv1.CashOutCurrencyEnum(v))
+	e := u.FromDashboardCurrency3e8Enum(daikuv1.DashboardCurrency3e8Enum(v))
 	return &u, e
 }
 func (m Module) cashflowCreate() *cobra.Command {
@@ -1011,7 +1013,7 @@ func (m Module) historyCreate() *cobra.Command {
 			b.Value = &f.value
 		}
 		if f.currency != "" {
-			v := daikuv1.Currency3e8Enum(f.currency)
+			v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 			b.Currency = &v
 		}
 		if f.notes != "" {
@@ -1057,7 +1059,7 @@ func (m Module) historyUpdate() *cobra.Command {
 			b["quantity"] = f.quantity
 		}
 		if c.Flags().Changed("currency") {
-			v := daikuv1.Currency3e8Enum(f.currency)
+			v := daikuv1.DashboardCurrency3e8Enum(f.currency)
 			b["currency"] = v
 		}
 		if c.Flags().Changed("notes") {

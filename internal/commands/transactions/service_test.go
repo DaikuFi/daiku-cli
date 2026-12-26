@@ -106,7 +106,7 @@ func TestGeneratedServiceListDecodesEnrichedExpensePageNatively(t *testing.T) {
 		expense.TransferPeer.Account != "acc_peer" ||
 		expense.TransferPeer.AccountName != "Conta" ||
 		expense.TransferPeer.Amount != "525.50" ||
-		expense.TransferPeer.Currency != daikuv1.Currency3e8EnumBRL {
+		expense.TransferPeer.Currency != daikuv1.DashboardCurrency3e8EnumBRL {
 		t.Fatalf("transfer_peer = %#v", expense.TransferPeer)
 	}
 	if expense.CashFlowLink == nil ||
@@ -205,7 +205,7 @@ func TestGeneratedServiceDecodesTransactionDetailAndInstallmentSchedule(t *testi
 		t.Fatal(err)
 	}
 	detail, ok := detailResult.(daikuv1.Expense)
-	if !ok || detail.TransferPeer == nil || detail.TransferPeer.Currency != daikuv1.Currency3e8EnumBRL || detail.CashFlowLink == nil || detail.InstallmentTotal == nil || *detail.InstallmentTotal != 12 {
+	if !ok || detail.TransferPeer == nil || detail.TransferPeer.Currency != daikuv1.DashboardCurrency3e8EnumBRL || detail.CashFlowLink == nil || detail.InstallmentTotal == nil || *detail.InstallmentTotal != 12 {
 		t.Fatalf("detail=%#v", detailResult)
 	}
 

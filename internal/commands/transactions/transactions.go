@@ -85,18 +85,18 @@ func expenseDecimal(raw string, required bool) (*string, error) {
 	}
 	return &raw, nil
 }
-func currency(raw string) (*daikuv1.Currency3e8Enum, error) {
+func currency(raw string) (*daikuv1.DashboardCurrency3e8Enum, error) {
 	if raw == "" {
 		return nil, nil
 	}
-	allowed := map[string]daikuv1.Currency3e8Enum{
-		"ARS": daikuv1.Currency3e8EnumARS, "BOB": daikuv1.Currency3e8EnumBOB, "BRL": daikuv1.Currency3e8EnumBRL,
-		"CLP": daikuv1.Currency3e8EnumCLP, "COP": daikuv1.Currency3e8EnumCOP, "CRC": daikuv1.Currency3e8EnumCRC,
-		"DOP": daikuv1.Currency3e8EnumDOP, "EUR": daikuv1.Currency3e8EnumEUR, "GBP": daikuv1.Currency3e8EnumGBP,
-		"GTQ": daikuv1.Currency3e8EnumGTQ, "HNL": daikuv1.Currency3e8EnumHNL, "MXN": daikuv1.Currency3e8EnumMXN,
-		"NIO": daikuv1.Currency3e8EnumNIO, "PAB": daikuv1.Currency3e8EnumPAB, "PEN": daikuv1.Currency3e8EnumPEN,
-		"PYG": daikuv1.Currency3e8EnumPYG, "UI": daikuv1.Currency3e8EnumUI, "USD": daikuv1.Currency3e8EnumUSD,
-		"UYU": daikuv1.Currency3e8EnumUYU, "VES": daikuv1.Currency3e8EnumVES,
+	allowed := map[string]daikuv1.DashboardCurrency3e8Enum{
+		"ARS": daikuv1.DashboardCurrency3e8EnumARS, "BOB": daikuv1.DashboardCurrency3e8EnumBOB, "BRL": daikuv1.DashboardCurrency3e8EnumBRL,
+		"CLP": daikuv1.DashboardCurrency3e8EnumCLP, "COP": daikuv1.DashboardCurrency3e8EnumCOP, "CRC": daikuv1.DashboardCurrency3e8EnumCRC,
+		"DOP": daikuv1.DashboardCurrency3e8EnumDOP, "EUR": daikuv1.DashboardCurrency3e8EnumEUR, "GBP": daikuv1.DashboardCurrency3e8EnumGBP,
+		"GTQ": daikuv1.DashboardCurrency3e8EnumGTQ, "HNL": daikuv1.DashboardCurrency3e8EnumHNL, "MXN": daikuv1.DashboardCurrency3e8EnumMXN,
+		"NIO": daikuv1.DashboardCurrency3e8EnumNIO, "PAB": daikuv1.DashboardCurrency3e8EnumPAB, "PEN": daikuv1.DashboardCurrency3e8EnumPEN,
+		"PYG": daikuv1.DashboardCurrency3e8EnumPYG, "UI": daikuv1.DashboardCurrency3e8EnumUI, "USD": daikuv1.DashboardCurrency3e8EnumUSD,
+		"UYU": daikuv1.DashboardCurrency3e8EnumUYU, "VES": daikuv1.DashboardCurrency3e8EnumVES,
 	}
 	v, ok := allowed[raw]
 	if !ok {
@@ -104,7 +104,7 @@ func currency(raw string) (*daikuv1.Currency3e8Enum, error) {
 	}
 	return &v, nil
 }
-func installmentCurrency(raw string) (*daikuv1.Currency3e8Enum, error) {
+func installmentCurrency(raw string) (*daikuv1.DashboardCurrency3e8Enum, error) {
 	v, err := currency(raw)
 	if err != nil {
 		return nil, &cli.Error{Code: "invalid_currency", Message: "currency is not supported by the installment API contract", ExitCode: cli.ExitUsage}

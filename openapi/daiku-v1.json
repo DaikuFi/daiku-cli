@@ -424,6 +424,470 @@
         "summary": "Daiku assets id cashflows cf pk patch"
       }
     },
+    "/api/v1/assets/{id}/cashflows/{cf_pk}/transaction-candidates/": {
+      "get": {
+        "operationId": "daiku_assets_id_cashflows_cf_pk_transaction_candidates_get",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cf_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "query",
+            "name": "q",
+            "schema": {
+              "type": "string"
+            },
+            "description": "Search transaction descriptions."
+          },
+          {
+            "in": "query",
+            "name": "side",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cash_in",
+                "cash_out"
+              ]
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:read"
+            ]
+          },
+          {
+            "IntegrationKey": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CashFlowCandidates"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku assets id cashflows cf pk transaction candidates get"
+      }
+    },
+    "/api/v1/assets/{id}/cashflows/{cf_pk}/transaction-link/": {
+      "delete": {
+        "operationId": "daiku_assets_id_cashflows_cf_pk_transaction_link_delete",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cf_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "query",
+            "name": "side",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "cash_in",
+                "cash_out"
+              ]
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No response body"
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku assets id cashflows cf pk transaction link delete"
+      },
+      "patch": {
+        "operationId": "daiku_assets_id_cashflows_cf_pk_transaction_link_patch",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cf_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CashFlowLinkCommandRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetCashFlow"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku assets id cashflows cf pk transaction link patch"
+      },
+      "post": {
+        "operationId": "daiku_assets_id_cashflows_cf_pk_transaction_link_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "cf_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CashFlowLinkCommandRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssetCashFlow"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku assets id cashflows cf pk transaction link post"
+      }
+    },
     "/api/v1/assets/{id}/value-history/": {
       "get": {
         "operationId": "daiku_assets_id_value_history_get",
@@ -857,6 +1321,18 @@
         "operationId": "daiku_buckets_bucket_pk_assets_get",
         "parameters": [
           {
+            "in": "query",
+            "name": "archived",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "true"
+              ]
+            },
+            "description": "Default: active records. `true`: archived only; `all`: both."
+          },
+          {
             "in": "path",
             "name": "bucket_pk",
             "schema": {
@@ -1270,6 +1746,216 @@
         "summary": "Daiku buckets bucket pk assets id patch"
       }
     },
+    "/api/v1/buckets/{bucket_pk}/assets/{id}/archive/": {
+      "post": {
+        "operationId": "daiku_buckets_bucket_pk_assets_id_archive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "bucket_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicAsset"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku buckets bucket pk assets id archive post"
+      }
+    },
+    "/api/v1/buckets/{bucket_pk}/assets/{id}/unarchive/": {
+      "post": {
+        "operationId": "daiku_buckets_bucket_pk_assets_id_unarchive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "bucket_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicAsset"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku buckets bucket pk assets id unarchive post"
+      }
+    },
     "/api/v1/exchange-rates/": {
       "get": {
         "operationId": "daiku_exchange_rates_get",
@@ -1282,6 +1968,14 @@
               "format": "date"
             },
             "description": "Optional `YYYY-MM-DD`. Returns the rate matrix for the most recent date on or before this one (weekends/holidays resolve to the prior business day). Omit for the latest available rates."
+          },
+          {
+            "in": "query",
+            "name": "history_days",
+            "schema": {
+              "type": "integer"
+            },
+            "description": "Return daily rates for 1–90 calendar days ending on the latest available date. Cannot be combined with date."
           }
         ],
         "tags": [
@@ -1377,6 +2071,20 @@
     "/api/v1/households/": {
       "get": {
         "operationId": "daiku_households_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "archived",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "true"
+              ]
+            },
+            "description": "Default: active records. `true`: archived only; `all`: both."
+          }
+        ],
         "tags": [
           "Households & expenses"
         ],
@@ -2190,7 +2898,7 @@
                 "true"
               ]
             },
-            "description": "Default: active accounts. `true`: archived only; `all`: both."
+            "description": "Default: active records. `true`: archived only; `all`: both."
           },
           {
             "in": "path",
@@ -2956,6 +3664,111 @@
         "summary": "Daiku households household pk accounts id adjust post"
       }
     },
+    "/api/v1/households/{household_pk}/accounts/{id}/archive/": {
+      "post": {
+        "operationId": "daiku_households_household_pk_accounts_id_archive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "household_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Households & expenses"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicAccount"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku households household pk accounts id archive post"
+      }
+    },
     "/api/v1/households/{household_pk}/accounts/{id}/unarchive/": {
       "post": {
         "operationId": "daiku_households_household_pk_accounts_id_unarchive_post",
@@ -3383,6 +4196,17 @@
           },
           {
             "in": "query",
+            "name": "include_future",
+            "schema": {
+              "type": "integer",
+              "enum": [
+                0,
+                1
+              ]
+            }
+          },
+          {
+            "in": "query",
             "name": "month",
             "schema": {
               "type": "integer"
@@ -3494,6 +4318,18 @@
       "get": {
         "operationId": "daiku_households_household_pk_categories_get",
         "parameters": [
+          {
+            "in": "query",
+            "name": "archived",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "true"
+              ]
+            },
+            "description": "Default: active records. `true`: archived only; `all`: both."
+          },
           {
             "in": "path",
             "name": "household_pk",
@@ -4122,6 +4958,216 @@
           }
         },
         "summary": "Daiku households household pk categories id patch"
+      }
+    },
+    "/api/v1/households/{household_pk}/categories/{id}/archive/": {
+      "post": {
+        "operationId": "daiku_households_household_pk_categories_id_archive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "household_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Households & expenses"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicCategory"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku households household pk categories id archive post"
+      }
+    },
+    "/api/v1/households/{household_pk}/categories/{id}/unarchive/": {
+      "post": {
+        "operationId": "daiku_households_household_pk_categories_id_unarchive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "household_pk",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          },
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Households & expenses"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicCategory"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku households household pk categories id unarchive post"
       }
     },
     "/api/v1/households/{household_pk}/category-budgets/": {
@@ -5287,7 +6333,7 @@
             "schema": {
               "type": "integer"
             },
-            "description": "Results per page (1–200; default 50)."
+            "description": "Results per page (1–200; default 50). Its presence opts into pagination."
           },
           {
             "in": "query",
@@ -9462,6 +10508,103 @@
         "summary": "Daiku households id patch"
       }
     },
+    "/api/v1/households/{id}/archive/": {
+      "post": {
+        "operationId": "daiku_households_id_archive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Households & expenses"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HouseholdWithRole"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku households id archive post"
+      }
+    },
     "/api/v1/households/{id}/mode/": {
       "post": {
         "operationId": "daiku_households_id_mode_post",
@@ -9569,9 +10712,120 @@
         "summary": "Daiku households id mode post"
       }
     },
+    "/api/v1/households/{id}/unarchive/": {
+      "post": {
+        "operationId": "daiku_households_id_unarchive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Households & expenses"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HouseholdWithRole"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku households id unarchive post"
+      }
+    },
     "/api/v1/portfolios/": {
       "get": {
         "operationId": "daiku_portfolios_get",
+        "parameters": [
+          {
+            "in": "query",
+            "name": "archived",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "all",
+                "true"
+              ]
+            },
+            "description": "Default: active records. `true`: archived only; `all`: both."
+          }
+        ],
         "tags": [
           "Portfolios & net worth"
         ],
@@ -10559,6 +11813,103 @@
         "summary": "Daiku portfolios id patch"
       }
     },
+    "/api/v1/portfolios/{id}/archive/": {
+      "post": {
+        "operationId": "daiku_portfolios_id_archive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PortfolioList"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku portfolios id archive post"
+      }
+    },
     "/api/v1/portfolios/{id}/holdings/": {
       "get": {
         "operationId": "daiku_portfolios_id_holdings_get",
@@ -10757,6 +12108,103 @@
           }
         },
         "summary": "Daiku portfolios id totals get"
+      }
+    },
+    "/api/v1/portfolios/{id}/unarchive/": {
+      "post": {
+        "operationId": "daiku_portfolios_id_unarchive_post",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "required": true
+          }
+        ],
+        "tags": [
+          "Portfolios & net worth"
+        ],
+        "security": [
+          {
+            "DaikuOAuth": [
+              "finance:write"
+            ]
+          }
+        ],
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PortfolioList"
+                }
+              }
+            },
+            "description": ""
+          },
+          "400": {
+            "description": "The request or its parameters are invalid.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication is missing, malformed, expired, or revoked.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "The scope, household role, or authentication mode forbids this operation.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The resource does not exist or is not visible to this user.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "The caller exceeded the applicable rate limit.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PublicError"
+                }
+              }
+            },
+            "headers": {
+              "Retry-After": {
+                "description": "Seconds to wait before retrying.",
+                "schema": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "summary": "Daiku portfolios id unarchive post"
       }
     },
     "/api/v1/portfolios/{portfolio_pk}/buckets/": {
@@ -12354,6 +13802,15 @@
           "target_balance"
         ]
       },
+      "AccountAmountOriginEnum": {
+        "enum": [
+          "unknown",
+          "inferred",
+          "manual"
+        ],
+        "type": "string",
+        "description": "* `unknown` - Unknown\n* `inferred` - Inferred\n* `manual` - Manual"
+      },
       "AccountArchive": {
         "type": "object",
         "properties": {
@@ -12418,6 +13875,15 @@
         "type": "string",
         "description": "* `checking` - Checking\n* `savings` - Savings\n* `credit_card` - Credit Card\n* `loan` - Loan\n* `cash` - Cash\n* `investment` - Investment\n* `other` - Other"
       },
+      "AppliesToEnum": {
+        "enum": [
+          "all",
+          "expense",
+          "income"
+        ],
+        "type": "string",
+        "description": "* `all` - All\n* `expense` - Expenses\n* `income` - Income"
+      },
       "AssetCashFlow": {
         "type": "object",
         "properties": {
@@ -12447,7 +13913,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashInCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -12474,7 +13940,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashOutCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -12544,7 +14010,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashInCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -12564,7 +14030,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashOutCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -12623,11 +14089,11 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "notes": {
             "type": "string",
@@ -12661,11 +14127,11 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "notes": {
             "type": "string",
@@ -12796,6 +14262,11 @@
             "format": "decimal",
             "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
           },
+          "pending_spent": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
+          },
           "budget": {
             "type": "string",
             "format": "decimal",
@@ -12820,32 +14291,6 @@
           "spent",
           "status"
         ]
-      },
-      "BudgetCurrencyEnum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
       },
       "BudgetDailyProgress": {
         "type": "object",
@@ -12932,7 +14377,7 @@
             "minimum": 1
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "window": {
             "type": "integer",
@@ -12966,7 +14411,7 @@
         "type": "object",
         "properties": {
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "total_monthly_budget": {
             "type": "string",
@@ -12979,6 +14424,16 @@
             "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
           },
           "budgeted_spent": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
+          },
+          "pending_spent": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
+          },
+          "budgeted_pending_spent": {
             "type": "string",
             "format": "decimal",
             "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
@@ -13039,6 +14494,147 @@
           "total_monthly_budget",
           "total_spent",
           "unconverted"
+        ]
+      },
+      "CashFlowCandidate": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$"
+          },
+          "currency": {
+            "type": "string"
+          },
+          "expense_date": {
+            "type": "string",
+            "format": "date"
+          },
+          "is_income": {
+            "type": "boolean"
+          },
+          "household": {
+            "type": "string"
+          },
+          "account_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "household_name": {
+            "type": "string"
+          },
+          "exact_match": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "account_name",
+          "amount",
+          "currency",
+          "description",
+          "exact_match",
+          "expense_date",
+          "household",
+          "household_name",
+          "id",
+          "is_income"
+        ]
+      },
+      "CashFlowCandidateHousehold": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ]
+      },
+      "CashFlowCandidates": {
+        "type": "object",
+        "properties": {
+          "results": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CashFlowCandidate"
+            }
+          },
+          "households": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CashFlowCandidateHousehold"
+            }
+          }
+        },
+        "required": [
+          "households",
+          "results"
+        ]
+      },
+      "CashFlowLinkCommandRequest": {
+        "type": "object",
+        "properties": {
+          "side": {
+            "$ref": "#/components/schemas/Side071Enum"
+          },
+          "mode": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ModeEnum"
+              }
+            ],
+            "default": "existing"
+          },
+          "expense_id": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Transaction ID for existing mode."
+          },
+          "expense": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CashFlowLinkExpenseRequest"
+              }
+            ],
+            "description": "New transaction for create mode."
+          }
+        },
+        "required": [
+          "side"
+        ]
+      },
+      "CashFlowLinkExpenseRequest": {
+        "type": "object",
+        "properties": {
+          "household": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "account": {
+            "type": "string",
+            "nullable": true,
+            "minLength": 1
+          }
+        },
+        "required": [
+          "description",
+          "household"
         ]
       },
       "CashFlowLinkSummary": {
@@ -13114,7 +14710,7 @@
             "type": "string"
           },
           "side": {
-            "$ref": "#/components/schemas/CashFlowTransactionLinkSideEnum"
+            "$ref": "#/components/schemas/Side071Enum"
           },
           "visibility": {
             "$ref": "#/components/schemas/VisibilityEnum"
@@ -13129,14 +14725,6 @@
           "visibility"
         ]
       },
-      "CashFlowTransactionLinkSideEnum": {
-        "enum": [
-          "cash_in",
-          "cash_out"
-        ],
-        "type": "string",
-        "description": "* `cash_in` - cash_in\n* `cash_out` - cash_out"
-      },
       "CashFlowTransactionLinks": {
         "type": "object",
         "properties": {
@@ -13147,58 +14735,6 @@
             "$ref": "#/components/schemas/CashFlowTransactionLink"
           }
         }
-      },
-      "CashInCurrencyEnum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
-      },
-      "CashOutCurrencyEnum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
       },
       "Category": {
         "type": "object",
@@ -13222,6 +14758,13 @@
           "parent": {
             "type": "string",
             "nullable": true
+          },
+          "default_account": {
+            "type": "string",
+            "nullable": true
+          },
+          "applies_to": {
+            "$ref": "#/components/schemas/AppliesToEnum"
           },
           "subcategories": {
             "type": "array",
@@ -13259,7 +14802,7 @@
           "budget_currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/BudgetCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
@@ -13285,9 +14828,17 @@
             "format": "date-time",
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
+          },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
           }
         },
         "required": [
+          "archived_at",
           "budgets",
           "created_at",
           "created_by",
@@ -13319,7 +14870,7 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "scope": {
             "$ref": "#/components/schemas/CategoryBudgetScopeEnum"
@@ -13377,7 +14928,7 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "scope": {
             "$ref": "#/components/schemas/CategoryBudgetScopeEnum"
@@ -13552,6 +15103,14 @@
             "minLength": 1,
             "nullable": true
           },
+          "default_account": {
+            "type": "string",
+            "minLength": 1,
+            "nullable": true
+          },
+          "applies_to": {
+            "$ref": "#/components/schemas/AppliesToEnum"
+          },
           "budget_amount": {
             "type": "string",
             "format": "decimal",
@@ -13570,7 +15129,7 @@
           "budget_currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/BudgetCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
@@ -13945,39 +15504,52 @@
         "type": "string",
         "description": "* `UY` - Uruguay\n* `AR` - Argentina\n* `BR` - Brazil\n* `CL` - Chile\n* `PY` - Paraguay\n* `US` - United States\n* `ES` - Spain\n* `AF` - Afghanistan\n* `AL` - Albania\n* `DZ` - Algeria\n* `AS` - American Samoa\n* `AD` - Andorra\n* `AO` - Angola\n* `AI` - Anguilla\n* `AQ` - Antarctica\n* `AG` - Antigua and Barbuda\n* `AM` - Armenia\n* `AW` - Aruba\n* `AU` - Australia\n* `AT` - Austria\n* `AZ` - Azerbaijan\n* `BS` - Bahamas\n* `BH` - Bahrain\n* `BD` - Bangladesh\n* `BB` - Barbados\n* `BY` - Belarus\n* `BE` - Belgium\n* `BZ` - Belize\n* `BJ` - Benin\n* `BM` - Bermuda\n* `BT` - Bhutan\n* `BO` - Bolivia, Plurinational State of\n* `BQ` - Bonaire, Sint Eustatius and Saba\n* `BA` - Bosnia and Herzegovina\n* `BW` - Botswana\n* `BV` - Bouvet Island\n* `IO` - British Indian Ocean Territory\n* `BN` - Brunei Darussalam\n* `BG` - Bulgaria\n* `BF` - Burkina Faso\n* `BI` - Burundi\n* `CV` - Cabo Verde\n* `KH` - Cambodia\n* `CM` - Cameroon\n* `CA` - Canada\n* `KY` - Cayman Islands\n* `CF` - Central African Republic\n* `TD` - Chad\n* `CN` - China\n* `CX` - Christmas Island\n* `CC` - Cocos (Keeling) Islands\n* `CO` - Colombia\n* `KM` - Comoros\n* `CG` - Congo\n* `CD` - Congo, The Democratic Republic of the\n* `CK` - Cook Islands\n* `CR` - Costa Rica\n* `HR` - Croatia\n* `CU` - Cuba\n* `CW` - Curaçao\n* `CY` - Cyprus\n* `CZ` - Czechia\n* `CI` - Côte d'Ivoire\n* `DK` - Denmark\n* `DJ` - Djibouti\n* `DM` - Dominica\n* `DO` - Dominican Republic\n* `EC` - Ecuador\n* `EG` - Egypt\n* `SV` - El Salvador\n* `GQ` - Equatorial Guinea\n* `ER` - Eritrea\n* `EE` - Estonia\n* `SZ` - Eswatini\n* `ET` - Ethiopia\n* `FK` - Falkland Islands (Malvinas)\n* `FO` - Faroe Islands\n* `FJ` - Fiji\n* `FI` - Finland\n* `FR` - France\n* `GF` - French Guiana\n* `PF` - French Polynesia\n* `TF` - French Southern Territories\n* `GA` - Gabon\n* `GM` - Gambia\n* `GE` - Georgia\n* `DE` - Germany\n* `GH` - Ghana\n* `GI` - Gibraltar\n* `GR` - Greece\n* `GL` - Greenland\n* `GD` - Grenada\n* `GP` - Guadeloupe\n* `GU` - Guam\n* `GT` - Guatemala\n* `GG` - Guernsey\n* `GN` - Guinea\n* `GW` - Guinea-Bissau\n* `GY` - Guyana\n* `HT` - Haiti\n* `HM` - Heard Island and McDonald Islands\n* `VA` - Holy See (Vatican City State)\n* `HN` - Honduras\n* `HK` - Hong Kong\n* `HU` - Hungary\n* `IS` - Iceland\n* `IN` - India\n* `ID` - Indonesia\n* `IR` - Iran, Islamic Republic of\n* `IQ` - Iraq\n* `IE` - Ireland\n* `IM` - Isle of Man\n* `IL` - Israel\n* `IT` - Italy\n* `JM` - Jamaica\n* `JP` - Japan\n* `JE` - Jersey\n* `JO` - Jordan\n* `KZ` - Kazakhstan\n* `KE` - Kenya\n* `KI` - Kiribati\n* `KP` - Korea, Democratic People's Republic of\n* `KR` - Korea, Republic of\n* `KW` - Kuwait\n* `KG` - Kyrgyzstan\n* `LA` - Lao People's Democratic Republic\n* `LV` - Latvia\n* `LB` - Lebanon\n* `LS` - Lesotho\n* `LR` - Liberia\n* `LY` - Libya\n* `LI` - Liechtenstein\n* `LT` - Lithuania\n* `LU` - Luxembourg\n* `MO` - Macao\n* `MG` - Madagascar\n* `MW` - Malawi\n* `MY` - Malaysia\n* `MV` - Maldives\n* `ML` - Mali\n* `MT` - Malta\n* `MH` - Marshall Islands\n* `MQ` - Martinique\n* `MR` - Mauritania\n* `MU` - Mauritius\n* `YT` - Mayotte\n* `MX` - Mexico\n* `FM` - Micronesia, Federated States of\n* `MD` - Moldova, Republic of\n* `MC` - Monaco\n* `MN` - Mongolia\n* `ME` - Montenegro\n* `MS` - Montserrat\n* `MA` - Morocco\n* `MZ` - Mozambique\n* `MM` - Myanmar\n* `NA` - Namibia\n* `NR` - Nauru\n* `NP` - Nepal\n* `NL` - Netherlands\n* `NC` - New Caledonia\n* `NZ` - New Zealand\n* `NI` - Nicaragua\n* `NE` - Niger\n* `NG` - Nigeria\n* `NU` - Niue\n* `NF` - Norfolk Island\n* `MK` - North Macedonia\n* `MP` - Northern Mariana Islands\n* `NO` - Norway\n* `OM` - Oman\n* `PK` - Pakistan\n* `PW` - Palau\n* `PS` - Palestine, State of\n* `PA` - Panama\n* `PG` - Papua New Guinea\n* `PE` - Peru\n* `PH` - Philippines\n* `PN` - Pitcairn\n* `PL` - Poland\n* `PT` - Portugal\n* `PR` - Puerto Rico\n* `QA` - Qatar\n* `RO` - Romania\n* `RU` - Russian Federation\n* `RW` - Rwanda\n* `RE` - Réunion\n* `BL` - Saint Barthélemy\n* `SH` - Saint Helena, Ascension and Tristan da Cunha\n* `KN` - Saint Kitts and Nevis\n* `LC` - Saint Lucia\n* `MF` - Saint Martin (French part)\n* `PM` - Saint Pierre and Miquelon\n* `VC` - Saint Vincent and the Grenadines\n* `WS` - Samoa\n* `SM` - San Marino\n* `ST` - Sao Tome and Principe\n* `SA` - Saudi Arabia\n* `SN` - Senegal\n* `RS` - Serbia\n* `SC` - Seychelles\n* `SL` - Sierra Leone\n* `SG` - Singapore\n* `SX` - Sint Maarten (Dutch part)\n* `SK` - Slovakia\n* `SI` - Slovenia\n* `SB` - Solomon Islands\n* `SO` - Somalia\n* `ZA` - South Africa\n* `GS` - South Georgia and the South Sandwich Islands\n* `SS` - South Sudan\n* `LK` - Sri Lanka\n* `SD` - Sudan\n* `SR` - Suriname\n* `SJ` - Svalbard and Jan Mayen\n* `SE` - Sweden\n* `CH` - Switzerland\n* `SY` - Syrian Arab Republic\n* `TW` - Taiwan, Province of China\n* `TJ` - Tajikistan\n* `TZ` - Tanzania, United Republic of\n* `TH` - Thailand\n* `TL` - Timor-Leste\n* `TG` - Togo\n* `TK` - Tokelau\n* `TO` - Tonga\n* `TT` - Trinidad and Tobago\n* `TN` - Tunisia\n* `TM` - Turkmenistan\n* `TC` - Turks and Caicos Islands\n* `TV` - Tuvalu\n* `TR` - Türkiye\n* `UG` - Uganda\n* `UA` - Ukraine\n* `AE` - United Arab Emirates\n* `GB` - United Kingdom\n* `UM` - United States Minor Outlying Islands\n* `UZ` - Uzbekistan\n* `VU` - Vanuatu\n* `VE` - Venezuela, Bolivarian Republic of\n* `VN` - Viet Nam\n* `VG` - Virgin Islands, British\n* `VI` - Virgin Islands, U.S.\n* `WF` - Wallis and Futuna\n* `EH` - Western Sahara\n* `YE` - Yemen\n* `ZM` - Zambia\n* `ZW` - Zimbabwe\n* `AX` - Åland Islands"
       },
-      "CreationModeEnum": {
-        "enum": [
-          "auto",
-          "confirm"
-        ],
-        "type": "string",
-        "description": "* `auto` - Auto\n* `confirm` - Confirm"
-      },
-      "Currency3e8Enum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
+      "CreditCardSummary": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "readOnly": true
+          },
+          "name": {
+            "type": "string",
+            "readOnly": true
+          },
+          "network": {
+            "readOnly": true,
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/NetworkEnum"
+              },
+              {
+                "$ref": "#/components/schemas/BlankEnum"
+              }
+            ]
+          },
+          "primary_currency": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
+              }
+            ],
+            "readOnly": true
+          },
+          "foreign_currency_target": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/ForeignCurrencyTargetEnum"
+              }
+            ],
+            "readOnly": true
+          }
+        },
+        "required": [
+          "foreign_currency_target",
+          "id",
+          "name",
+          "network",
+          "primary_currency"
+        ]
       },
       "Currency43eEnum": {
         "enum": [
@@ -14110,32 +15682,6 @@
           "deleted"
         ]
       },
-      "DisplayCurrency3e8Enum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
-      },
       "DisplayCurrency43eEnum": {
         "enum": [
           "UYU",
@@ -14196,10 +15742,10 @@
             "readOnly": true
           },
           "from_currency": {
-            "$ref": "#/components/schemas/FromCurrencyEnum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "to_currency": {
-            "$ref": "#/components/schemas/ToCurrencyEnum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "rate": {
             "type": "string",
@@ -14254,6 +15800,7 @@
           },
           "account_name": {
             "type": "string",
+            "nullable": true,
             "readOnly": true
           },
           "description": {
@@ -14266,13 +15813,22 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "account_amount": {
             "type": "string",
             "format": "decimal",
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
             "nullable": true
+          },
+          "account_amount_origin": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/AccountAmountOriginEnum"
+              }
+            ],
+            "readOnly": true,
+            "description": "Whether account_amount was inferred, entered manually, or predates tracking.\n\n* `unknown` - Unknown\n* `inferred` - Inferred\n* `manual` - Manual"
           },
           "brand_name": {
             "type": "string",
@@ -14345,6 +15901,11 @@
             },
             "readOnly": true
           },
+          "locked_reason": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true
+          },
           "created_by": {
             "type": "string",
             "readOnly": true,
@@ -14364,6 +15925,7 @@
           }
         },
         "required": [
+          "account_amount_origin",
           "account_name",
           "amount",
           "brand_logo_url",
@@ -14380,6 +15942,7 @@
           "installment_plan",
           "installment_total",
           "is_sample",
+          "locked_reason",
           "tags",
           "transfer_group",
           "transfer_peer",
@@ -14501,7 +16064,7 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "account_amount": {
             "type": "string",
@@ -14593,6 +16156,14 @@
         "type": "string",
         "description": "* `ticker` - Ticker\n* `theme` - Theme"
       },
+      "ForeignCurrencyTargetEnum": {
+        "enum": [
+          "primary",
+          "secondary"
+        ],
+        "type": "string",
+        "description": "* `primary` - Primary currency\n* `secondary` - Secondary currency"
+      },
       "FrequencyDceEnum": {
         "enum": [
           "monthly",
@@ -14600,32 +16171,6 @@
         ],
         "type": "string",
         "description": "* `monthly` - Monthly\n* `yearly` - Yearly"
-      },
-      "FromCurrencyEnum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
       },
       "HoldingAsset": {
         "type": "object",
@@ -14662,7 +16207,7 @@
             "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "ticker_symbol": {
             "type": "string",
@@ -14672,7 +16217,7 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "price_per_unit": {
@@ -14710,6 +16255,13 @@
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
           },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
+          },
           "cost_basis": {
             "type": "string",
             "format": "decimal",
@@ -14723,6 +16275,7 @@
           }
         },
         "required": [
+          "archived_at",
           "asset_type",
           "bucket",
           "cost_basis",
@@ -14821,6 +16374,11 @@
             "format": "date-time",
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
+          },
+          "suspended_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true
           }
         },
         "required": [
@@ -14829,6 +16387,7 @@
           "id",
           "joined_at",
           "role",
+          "suspended_at",
           "updated_at",
           "user"
         ]
@@ -14886,7 +16445,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "use_builtin_category_rules": {
             "type": "boolean"
@@ -14949,7 +16508,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "uses_accounts": {
             "type": "boolean",
@@ -15003,6 +16562,11 @@
             "type": "string",
             "readOnly": true
           },
+          "beta_access_until": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -15015,6 +16579,13 @@
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
           },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
+          },
           "role": {
             "allOf": [
               {
@@ -15025,6 +16596,8 @@
           }
         },
         "required": [
+          "archived_at",
+          "beta_access_until",
           "created_at",
           "id",
           "name",
@@ -15060,7 +16633,7 @@
             "description": "Purchase total; must be at least 0.01 per installment."
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "expense_date": {
             "type": "string",
@@ -15144,12 +16717,19 @@
             "type": "string",
             "format": "decimal",
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$",
-            "readOnly": true
+            "readOnly": true,
+            "description": "Base purchase amount used to split cuotas without individual overrides."
+          },
+          "effective_total": {
+            "type": "string",
+            "nullable": true,
+            "readOnly": true,
+            "description": "Recorded amounts plus pending installments in the plan currency, converted at each transaction date. Excludes removed cuotas. Null if a required exchange rate is unavailable."
           },
           "currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/Currency3e8Enum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "readOnly": true
@@ -15213,6 +16793,7 @@
           "created_by",
           "currency",
           "description",
+          "effective_total",
           "household",
           "id",
           "is_active",
@@ -15258,6 +16839,14 @@
           "id",
           "name"
         ]
+      },
+      "ModeEnum": {
+        "enum": [
+          "existing",
+          "create"
+        ],
+        "type": "string",
+        "description": "* `existing` - existing\n* `create` - create"
       },
       "NetWorthPoint": {
         "type": "object",
@@ -15306,6 +16895,28 @@
           "currency",
           "series"
         ]
+      },
+      "NetworkEnum": {
+        "enum": [
+          "visa",
+          "mastercard",
+          "american-express",
+          "maestro",
+          "diners-club",
+          "discover",
+          "jcb",
+          "union-pay",
+          "eftpos",
+          "alipay",
+          "paypal",
+          "apple-pay",
+          "google-pay",
+          "amazon-pay",
+          "shop-pay",
+          "bitcoin"
+        ],
+        "type": "string",
+        "description": "* `` - Unspecified\n* `visa` - Visa\n* `mastercard` - Mastercard\n* `american-express` - American Express\n* `maestro` - Maestro\n* `diners-club` - Diners Club\n* `discover` - Discover\n* `jcb` - JCB\n* `union-pay` - UnionPay\n* `eftpos` - eftpos\n* `alipay` - Alipay\n* `paypal` - PayPal\n* `apple-pay` - Apple Pay\n* `google-pay` - Google Pay\n* `amazon-pay` - Amazon Pay\n* `shop-pay` - Shop Pay\n* `bitcoin` - Bitcoin"
       },
       "NullEnum": {
         "enum": [
@@ -15383,7 +16994,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashInCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -15403,7 +17014,7 @@
             "nullable": true,
             "oneOf": [
               {
-                "$ref": "#/components/schemas/CashOutCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               },
               {
                 "$ref": "#/components/schemas/BlankEnum"
@@ -15430,11 +17041,11 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "notes": {
             "type": "string",
@@ -15478,7 +17089,7 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "scope": {
             "$ref": "#/components/schemas/CategoryBudgetScopeEnum"
@@ -15567,7 +17178,7 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "account_amount": {
             "type": "string",
@@ -15614,7 +17225,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "use_builtin_category_rules": {
             "type": "boolean"
@@ -15659,7 +17270,7 @@
       },
       "PatchedInstallmentPlanUpdateRequest": {
         "type": "object",
-        "description": "Body for PATCH /households/<hh>/installment-plans/<id>/.\n\n``amount`` is the purchase TOTAL, exactly as on create — never a cuota's\nshare. The form relabels the field for this reason; sending a cuota amount\nhere would silently divide the purchase by the count.\n\nPartial: only the keys present are applied. ``count`` and ``start_date`` are\ndeliberately absent — changing how many cuotas exist, or when they fall, is\na rescheduling problem rather than an edit, and lowering the count below the\ncuotas already charged has no sensible answer.",
+        "description": "Body for PATCH /households/<hh>/installment-plans/<id>/.\n\n``amount`` is the BASE purchase amount, exactly as on create — never a\ncuota's share or the effective total. Individual cuota overrides survive\nchanges to that base. New shares are converted into each recorded cuota's\nnative currency at its date. Re-sending the unchanged plan currency does\nnot change individual currencies; changing it explicitly redenominates the\npurchase and re-splits its amounts in that new currency.\n\nPartial: only the keys present are applied. ``count`` and ``start_date`` are\ndeliberately absent — changing how many cuotas exist, or when they fall, is\na rescheduling problem rather than an edit, and lowering the count below the\ncuotas already charged has no sensible answer.",
         "properties": {
           "description": {
             "type": "string",
@@ -15703,7 +17314,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "is_default": {
             "type": "boolean"
@@ -15862,7 +17473,7 @@
             "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "ticker_symbol": {
             "type": "string",
@@ -15872,7 +17483,7 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "price_per_unit": {
@@ -15910,6 +17521,14 @@
             "minLength": 1,
             "pattern": "^cat_[0-9a-f]{32}$"
           },
+          "default_account": {
+            "type": "string",
+            "minLength": 1,
+            "nullable": true
+          },
+          "applies_to": {
+            "$ref": "#/components/schemas/AppliesToEnum"
+          },
           "budget_amount": {
             "type": "string",
             "format": "decimal",
@@ -15928,7 +17547,7 @@
           "budget_currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/BudgetCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
@@ -16009,13 +17628,13 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "transaction_type": {
             "$ref": "#/components/schemas/RecurringExpenseTransactionTypeEnum"
           },
           "creation_mode": {
-            "$ref": "#/components/schemas/CreationModeEnum"
+            "$ref": "#/components/schemas/RecurringExpenseCreationModeEnum"
           },
           "frequency": {
             "$ref": "#/components/schemas/FrequencyDceEnum"
@@ -16135,7 +17754,7 @@
             "pattern": "^-?\\d{0,16}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "scope": {
             "$ref": "#/components/schemas/Scope625Enum"
@@ -16176,7 +17795,7 @@
             "type": "integer"
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "categories": {
             "type": "array",
@@ -16239,7 +17858,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "is_default": {
             "type": "boolean"
@@ -16259,9 +17878,17 @@
             "format": "date-time",
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
+          },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
           }
         },
         "required": [
+          "archived_at",
           "created_at",
           "id",
           "name",
@@ -16285,7 +17912,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "is_default": {
             "type": "boolean"
@@ -16321,14 +17948,39 @@
             "items": {
               "$ref": "#/components/schemas/PortfolioTotalsBucket"
             }
+          },
+          "assets": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PortfolioTotalsAsset"
+            }
           }
         },
         "required": [
+          "assets",
           "buckets",
           "display_currency",
           "net_worth",
           "total_assets",
           "total_liabilities"
+        ]
+      },
+      "PortfolioTotalsAsset": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "converted_value": {
+            "type": "string",
+            "format": "decimal",
+            "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$",
+            "nullable": true
+          }
+        },
+        "required": [
+          "converted_value",
+          "id"
         ]
       },
       "PortfolioTotalsBucket": {
@@ -16368,11 +18020,19 @@
             "maxLength": 255
           },
           "avatar_url": {
-            "type": "string",
-            "format": "uri",
             "nullable": true,
             "description": "URL to user's avatar image",
-            "maxLength": 500
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "maxLength": 500
+              },
+              {
+                "type": "string",
+                "maxLength": 0
+              }
+            ]
           },
           "preferred_language": {
             "type": "string",
@@ -16412,9 +18072,52 @@
             "minimum": 0,
             "maximum": 32767
           },
+          "push_recurring_reminders": {
+            "type": "boolean",
+            "description": "Push a reminder before recurring transactions are due"
+          },
+          "push_budget_alerts": {
+            "type": "boolean",
+            "description": "Push when a category budget crosses 80% or 100%"
+          },
+          "push_household_activity": {
+            "type": "boolean",
+            "description": "Push when another member adds a transaction"
+          },
+          "push_import_ready": {
+            "type": "boolean",
+            "description": "Push when an import preview is ready to review"
+          },
+          "push_assistant_replies": {
+            "type": "boolean",
+            "description": "Push when Daiku AI answers while the app is closed"
+          },
           "onboarding_completed": {
             "type": "boolean",
             "description": "Whether the user has completed the onboarding process"
+          },
+          "guidance_enrolled": {
+            "type": "boolean",
+            "readOnly": true,
+            "description": "Whether the user explicitly or automatically enrolled in Getting Started"
+          },
+          "guidance_orientation_version": {
+            "type": "integer",
+            "readOnly": true,
+            "description": "Latest optional dashboard orientation version finished or skipped"
+          },
+          "guidance_checklist_collapsed": {
+            "type": "boolean",
+            "readOnly": true,
+            "description": "Whether the Getting Started checklist is collapsed"
+          },
+          "guidance_completion_version": {
+            "type": "integer",
+            "readOnly": true,
+            "description": "Latest server-verified Getting Started completion acknowledged by the user"
+          },
+          "guidance_dismissed_milestones": {
+            "readOnly": true
           },
           "theme_color": {
             "allOf": [
@@ -16448,6 +18151,10 @@
             ],
             "description": "User's preferred light/dark mode; 'system' follows the device colour scheme. Clients keep a local copy for the pre-auth shell, but this is the value that travels between devices.\n\n* `light` - Light\n* `dark` - Dark\n* `system` - System"
           },
+          "hide_amounts": {
+            "type": "boolean",
+            "description": "Render every monetary figure as •••• in the clients, so the app can be shown to someone without showing the money. Presentation only: the API still returns real numbers, and this travels between devices."
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -16463,6 +18170,11 @@
         },
         "required": [
           "created_at",
+          "guidance_checklist_collapsed",
+          "guidance_completion_version",
+          "guidance_dismissed_milestones",
+          "guidance_enrolled",
+          "guidance_orientation_version",
           "id",
           "updated_at"
         ]
@@ -17097,6 +18809,24 @@
           "account_type": {
             "$ref": "#/components/schemas/AccountType621Enum"
           },
+          "credit_card": {
+            "type": "string",
+            "readOnly": true,
+            "nullable": true
+          },
+          "credit_card_detail": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/CreditCardSummary"
+              }
+            ],
+            "readOnly": true,
+            "nullable": true
+          },
+          "is_sample": {
+            "type": "boolean",
+            "readOnly": true
+          },
           "institution": {
             "type": "string",
             "readOnly": true,
@@ -17125,7 +18855,12 @@
             "readOnly": true
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
+              }
+            ],
+            "default": "UYU"
           },
           "opening_balance": {
             "type": "string",
@@ -17146,7 +18881,8 @@
             "type": "string",
             "format": "date-time",
             "readOnly": true,
-            "nullable": true
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
           },
           "created_by": {
             "type": "string",
@@ -17172,12 +18908,15 @@
           "archived_at",
           "created_at",
           "created_by",
+          "credit_card",
+          "credit_card_detail",
           "current_balance",
           "group",
           "household",
           "id",
           "institution",
           "institution_detail",
+          "is_sample",
           "name",
           "updated_at"
         ]
@@ -17358,7 +19097,7 @@
             "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "ticker_symbol": {
             "type": "string",
@@ -17368,7 +19107,7 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "price_per_unit": {
@@ -17405,9 +19144,17 @@
             "format": "date-time",
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
+          },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
           }
         },
         "required": [
+          "archived_at",
           "asset_type",
           "bucket",
           "created_at",
@@ -17445,7 +19192,7 @@
             "pattern": "^-?\\d{0,18}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "ticker_symbol": {
             "type": "string",
@@ -17455,7 +19202,7 @@
           "quantity": {
             "type": "string",
             "format": "decimal",
-            "pattern": "^-?\\d{0,12}(?:\\.\\d{0,8})?$",
+            "pattern": "^-?\\d{0,36}(?:\\.\\d{0,24})?$",
             "nullable": true
           },
           "price_per_unit": {
@@ -17561,6 +19308,13 @@
             "nullable": true,
             "pattern": "^cat_[0-9a-f]{32}$"
           },
+          "default_account": {
+            "type": "string",
+            "nullable": true
+          },
+          "applies_to": {
+            "$ref": "#/components/schemas/AppliesToEnum"
+          },
           "subcategories": {
             "type": "array",
             "items": {
@@ -17597,7 +19351,7 @@
           "budget_currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/BudgetCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
@@ -17624,9 +19378,17 @@
             "format": "date-time",
             "readOnly": true,
             "description": "Timestamp when this object was last updated"
+          },
+          "archived_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true,
+            "description": "Timestamp when this object was archived; null while active"
           }
         },
         "required": [
+          "archived_at",
           "budgets",
           "created_at",
           "created_by",
@@ -17657,6 +19419,14 @@
             "minLength": 1,
             "pattern": "^cat_[0-9a-f]{32}$"
           },
+          "default_account": {
+            "type": "string",
+            "minLength": 1,
+            "nullable": true
+          },
+          "applies_to": {
+            "$ref": "#/components/schemas/AppliesToEnum"
+          },
           "budget_amount": {
             "type": "string",
             "format": "decimal",
@@ -17675,7 +19445,7 @@
           "budget_currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/BudgetCurrencyEnum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "description": "Deprecated: reflects the recurring budget only. Use /category-budgets/.\n\n* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
@@ -17859,7 +19629,7 @@
             "maxLength": 10
           },
           "display_currency": {
-            "$ref": "#/components/schemas/DisplayCurrency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "is_default": {
             "type": "boolean"
@@ -18016,13 +19786,13 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "transaction_type": {
             "$ref": "#/components/schemas/RecurringExpenseTransactionTypeEnum"
           },
           "creation_mode": {
-            "$ref": "#/components/schemas/CreationModeEnum"
+            "$ref": "#/components/schemas/RecurringExpenseCreationModeEnum"
           },
           "frequency": {
             "$ref": "#/components/schemas/FrequencyDceEnum"
@@ -18100,6 +19870,14 @@
           "updated_at"
         ]
       },
+      "RecurringExpenseCreationModeEnum": {
+        "enum": [
+          "auto",
+          "confirm"
+        ],
+        "type": "string",
+        "description": "* `auto` - Auto\n* `confirm` - Confirm"
+      },
       "RecurringExpenseRequest": {
         "type": "object",
         "description": "Adds read-only ``brand_name`` / ``brand_logo_url`` to a serializer.\n\nSet ``brand_source`` when the description does not live on the serialized\nobject itself. ``RecurringOccurrence`` is the case: it carries no\ndescription of its own and projects every display field from its template,\nso it resolves against ``recurring`` exactly as its ``description`` field\nalready does.\n\nSubclasses must still list the two field names in ``Meta.fields`` (and in\n``read_only_fields``) — DRF does not infer them from a mixin.",
@@ -18130,13 +19908,13 @@
             "pattern": "^-?\\d{0,10}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           },
           "transaction_type": {
             "$ref": "#/components/schemas/RecurringExpenseTransactionTypeEnum"
           },
           "creation_mode": {
-            "$ref": "#/components/schemas/CreationModeEnum"
+            "$ref": "#/components/schemas/RecurringExpenseCreationModeEnum"
           },
           "frequency": {
             "$ref": "#/components/schemas/FrequencyDceEnum"
@@ -18257,7 +20035,7 @@
           "currency": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/Currency3e8Enum"
+                "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
               }
             ],
             "readOnly": true
@@ -18634,6 +20412,14 @@
         "type": "string",
         "description": "* `monthly` - monthly\n* `yearly` - yearly\n* `month` - month"
       },
+      "Side071Enum": {
+        "enum": [
+          "cash_in",
+          "cash_out"
+        ],
+        "type": "string",
+        "description": "* `cash_in` - cash_in\n* `cash_out` - cash_out"
+      },
       "Status1d1Enum": {
         "enum": [
           "ok",
@@ -18694,32 +20480,6 @@
         ],
         "type": "string",
         "description": "* `cash` - cash\n* `investments` - investments\n* `crypto` - crypto\n* `real_estate` - real_estate\n* `vehicles` - vehicles\n* `other` - other"
-      },
-      "ToCurrencyEnum": {
-        "enum": [
-          "UYU",
-          "USD",
-          "EUR",
-          "BRL",
-          "GBP",
-          "ARS",
-          "UI",
-          "CLP",
-          "COP",
-          "MXN",
-          "PEN",
-          "PYG",
-          "BOB",
-          "VES",
-          "GTQ",
-          "HNL",
-          "CRC",
-          "NIO",
-          "PAB",
-          "DOP"
-        ],
-        "type": "string",
-        "description": "* `UYU` - Uruguayan Peso\n* `USD` - US Dollar\n* `EUR` - Euro\n* `BRL` - Brazilian Real\n* `GBP` - British Pound\n* `ARS` - Argentine Peso\n* `UI` - Unidad Indexada\n* `CLP` - Chilean Peso\n* `COP` - Colombian Peso\n* `MXN` - Mexican Peso\n* `PEN` - Peruvian Sol\n* `PYG` - Paraguayan Guaraní\n* `BOB` - Bolivian Boliviano\n* `VES` - Venezuelan Bolívar Soberano\n* `GTQ` - Guatemalan Quetzal\n* `HNL` - Honduran Lempira\n* `CRC` - Costa Rican Colón\n* `NIO` - Nicaraguan Córdoba\n* `PAB` - Panamanian Balboa\n* `DOP` - Dominican Peso"
       },
       "TransferConvertRequestRequest": {
         "type": "object",
@@ -18791,7 +20551,7 @@
             "pattern": "^-?\\d{0,13}(?:\\.\\d{0,2})?$"
           },
           "currency": {
-            "$ref": "#/components/schemas/Currency3e8Enum"
+            "$ref": "#/components/schemas/DashboardCurrency3e8Enum"
           }
         },
         "required": [
@@ -18902,11 +20662,23 @@
               }
             ],
             "readOnly": true
+          },
+          "email_verified_at": {
+            "type": "string",
+            "format": "date-time",
+            "readOnly": true,
+            "nullable": true
+          },
+          "email_verification_requested": {
+            "type": "boolean",
+            "readOnly": true
           }
         },
         "required": [
           "date_joined",
           "email",
+          "email_verification_requested",
+          "email_verified_at",
           "id",
           "is_active",
           "profile"

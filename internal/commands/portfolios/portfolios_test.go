@@ -376,7 +376,7 @@ func TestSetAndClearErrorIsFullySpanish(t *testing.T) {
 
 func TestContractHeadersAreSpanish(t *testing.T) {
 	now := time.Date(2026, 8, 30, 12, 0, 0, 0, time.UTC)
-	currency := daikuv1.Currency3e8Enum("BRL")
+	currency := daikuv1.DashboardCurrency3e8Enum("BRL")
 	value := "10"
 	excluded := true
 	institution := "ins_1"
@@ -454,5 +454,28 @@ func TestDestructiveCommandRequiresConfirmationWhenPiped(t *testing.T) {
 	code, _, stderr := execute(t, &fakeService{}, "assets", "delete", "ast_1", "--bucket", "bkt_1", "--json")
 	if code != int(cli.ExitUsage) || !strings.Contains(stderr, "confirmation_required") {
 		t.Fatalf("code=%d stderr=%s", code, stderr)
+	}
+}
+
+func (f *fakeService) CashflowCandidates(context.Context, string, string, string, string) (*daikuv1.CashFlowCandidates, error) {
+	return &daikuv1.CashFlowCandidates{}, nil
+}
+func (f *fakeService) CashflowLink(context.Context, string, string, daikuv1.CashFlowLinkCommandRequest, bool) (*daikuv1.AssetCashFlow, error) {
+	return &daikuv1.AssetCashFlow{}, nil
+}
+func (f *fakeService) CashflowUnlink(context.Context, string, string, string) error { return nil }
+
+func TestInvalidLinkArguments(t *testing.T) {
+	for _, flags := range [][]string{
+		{"--side", "wrong", "--expense-id", "exp_1"},
+		{"--side", "cash_in", "--expense-id", "exp_1", "--account", "acc_1"},
+		{"--side", "cash_out", "--account", "acc_1"},
+		{"--side", "cash_out", "--household", "hh_1", "--description", "  "},
+	} {
+		args := append([]string{"assets", "cashflows", "link", "cf_1", "--asset", "ast_1", "--agent"}, flags...)
+		code, _, stderr := execute(t, &fakeService{}, args...)
+		if code != int(cli.ExitUsage) || !strings.Contains(stderr, "usage_error") {
+			t.Fatalf("args=%v code=%d error=%s", flags, code, stderr)
+		}
 	}
 }

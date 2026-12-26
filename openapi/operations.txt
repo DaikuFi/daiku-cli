@@ -1,4 +1,5 @@
 DELETE /api/v1/assets/{id}/cashflows/{cf_pk}/ daiku_assets_id_cashflows_cf_pk_delete
+DELETE /api/v1/assets/{id}/cashflows/{cf_pk}/transaction-link/ daiku_assets_id_cashflows_cf_pk_transaction_link_delete
 DELETE /api/v1/assets/{id}/value-history/{vh_pk}/ daiku_assets_id_value_history_vh_pk_delete
 DELETE /api/v1/buckets/{bucket_pk}/assets/{id}/ daiku_buckets_bucket_pk_assets_id_delete
 DELETE /api/v1/households/{household_pk}/account-groups/{id}/ daiku_households_household_pk_account_groups_id_delete
@@ -18,6 +19,7 @@ DELETE /api/v1/portfolios/{portfolio_pk}/buckets/{id}/ daiku_portfolios_portfoli
 DELETE /api/v1/portfolios/{portfolio_pk}/scenarios/{id}/ daiku_portfolios_portfolio_pk_scenarios_id_delete
 DELETE /api/v1/scenarios/{scenario_pk}/rules/{id}/ daiku_scenarios_scenario_pk_rules_id_delete
 GET /api/v1/assets/{id}/cashflows/ daiku_assets_id_cashflows_get
+GET /api/v1/assets/{id}/cashflows/{cf_pk}/transaction-candidates/ daiku_assets_id_cashflows_cf_pk_transaction_candidates_get
 GET /api/v1/assets/{id}/value-history/ daiku_assets_id_value_history_get
 GET /api/v1/buckets/{bucket_pk}/assets/ daiku_buckets_bucket_pk_assets_get
 GET /api/v1/exchange-rates/ daiku_exchange_rates_get
@@ -58,6 +60,7 @@ GET /api/v1/portfolios/{portfolio_pk}/scenarios/{id}/retirement/ daiku_portfolio
 GET /api/v1/rule-types/ daiku_rule_types_get
 GET /api/v1/scenarios/{scenario_pk}/rules/ daiku_scenarios_scenario_pk_rules_get
 PATCH /api/v1/assets/{id}/cashflows/{cf_pk}/ daiku_assets_id_cashflows_cf_pk_patch
+PATCH /api/v1/assets/{id}/cashflows/{cf_pk}/transaction-link/ daiku_assets_id_cashflows_cf_pk_transaction_link_patch
 PATCH /api/v1/assets/{id}/value-history/{vh_pk}/ daiku_assets_id_value_history_vh_pk_patch
 PATCH /api/v1/buckets/{bucket_pk}/assets/{id}/ daiku_buckets_bucket_pk_assets_id_patch
 PATCH /api/v1/households/{household_pk}/account-groups/{id}/ daiku_households_household_pk_account_groups_id_patch
@@ -78,8 +81,11 @@ PATCH /api/v1/portfolios/{portfolio_pk}/buckets/{id}/ daiku_portfolios_portfolio
 PATCH /api/v1/portfolios/{portfolio_pk}/scenarios/{id}/ daiku_portfolios_portfolio_pk_scenarios_id_patch
 PATCH /api/v1/scenarios/{scenario_pk}/rules/{id}/ daiku_scenarios_scenario_pk_rules_id_patch
 POST /api/v1/assets/{id}/cashflows/ daiku_assets_id_cashflows_post
+POST /api/v1/assets/{id}/cashflows/{cf_pk}/transaction-link/ daiku_assets_id_cashflows_cf_pk_transaction_link_post
 POST /api/v1/assets/{id}/value-history/ daiku_assets_id_value_history_post
 POST /api/v1/buckets/{bucket_pk}/assets/ daiku_buckets_bucket_pk_assets_post
+POST /api/v1/buckets/{bucket_pk}/assets/{id}/archive/ daiku_buckets_bucket_pk_assets_id_archive_post
+POST /api/v1/buckets/{bucket_pk}/assets/{id}/unarchive/ daiku_buckets_bucket_pk_assets_id_unarchive_post
 POST /api/v1/households/ daiku_households_post
 POST /api/v1/households/reorder/ daiku_households_reorder_post
 POST /api/v1/households/{household_pk}/account-groups/ daiku_households_household_pk_account_groups_post
@@ -88,10 +94,13 @@ POST /api/v1/households/{household_pk}/accounts/ daiku_households_household_pk_a
 POST /api/v1/households/{household_pk}/accounts/bulk/ daiku_households_household_pk_accounts_bulk_post
 POST /api/v1/households/{household_pk}/accounts/reorder/ daiku_households_household_pk_accounts_reorder_post
 POST /api/v1/households/{household_pk}/accounts/{id}/adjust/ daiku_households_household_pk_accounts_id_adjust_post
+POST /api/v1/households/{household_pk}/accounts/{id}/archive/ daiku_households_household_pk_accounts_id_archive_post
 POST /api/v1/households/{household_pk}/accounts/{id}/unarchive/ daiku_households_household_pk_accounts_id_unarchive_post
 POST /api/v1/households/{household_pk}/categories/ daiku_households_household_pk_categories_post
 POST /api/v1/households/{household_pk}/categories/bulk/ daiku_households_household_pk_categories_bulk_post
 POST /api/v1/households/{household_pk}/categories/reorder/ daiku_households_household_pk_categories_reorder_post
+POST /api/v1/households/{household_pk}/categories/{id}/archive/ daiku_households_household_pk_categories_id_archive_post
+POST /api/v1/households/{household_pk}/categories/{id}/unarchive/ daiku_households_household_pk_categories_id_unarchive_post
 POST /api/v1/households/{household_pk}/category-budgets/ daiku_households_household_pk_category_budgets_post
 POST /api/v1/households/{household_pk}/category-rules/ daiku_households_household_pk_category_rules_post
 POST /api/v1/households/{household_pk}/expenses/ daiku_households_household_pk_expenses_post
@@ -107,8 +116,12 @@ POST /api/v1/households/{household_pk}/recurring/occurrences/{id}/skip/ daiku_ho
 POST /api/v1/households/{household_pk}/recurring/occurrences/{id}/snooze/ daiku_households_household_pk_recurring_occurrences_id_snooze_post
 POST /api/v1/households/{household_pk}/tags/ daiku_households_household_pk_tags_post
 POST /api/v1/households/{household_pk}/transfers/ daiku_households_household_pk_transfers_post
+POST /api/v1/households/{id}/archive/ daiku_households_id_archive_post
 POST /api/v1/households/{id}/mode/ daiku_households_id_mode_post
+POST /api/v1/households/{id}/unarchive/ daiku_households_id_unarchive_post
 POST /api/v1/portfolios/ daiku_portfolios_post
+POST /api/v1/portfolios/{id}/archive/ daiku_portfolios_id_archive_post
+POST /api/v1/portfolios/{id}/unarchive/ daiku_portfolios_id_unarchive_post
 POST /api/v1/portfolios/{portfolio_pk}/buckets/ daiku_portfolios_portfolio_pk_buckets_post
 POST /api/v1/portfolios/{portfolio_pk}/scenarios/ daiku_portfolios_portfolio_pk_scenarios_post
 POST /api/v1/scenarios/{scenario_pk}/rules/ daiku_scenarios_scenario_pk_rules_post

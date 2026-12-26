@@ -157,6 +157,18 @@ Flags:
 - `--opening-balance` (string): opening balance
 - `--type` (string): account type: checking, savings, credit_card, loan, investment, cash, other
 
+## `daiku assets cashflows candidates`
+
+Find matching transactions for a cashflow before linking or creating one
+
+Usage: `daiku assets cashflows candidates <id>`
+
+Flags:
+
+- `--asset` (string) (required): asset ID
+- `--q` (string): filter transaction descriptions
+- `--side` (string) (required): cash_in for contributions (expenses), cash_out for returns (income)
+
 ## `daiku assets cashflows create`
 
 Create a cashflow
@@ -184,6 +196,21 @@ Flags:
 - `--asset` (string) (required): asset ID
 - `--yes` (bool): skip the interactive confirmation
 
+## `daiku assets cashflows link`
+
+Link a transaction to a cashflow. Check candidates first. Use --expense-id or create with --household and --description
+
+Usage: `daiku assets cashflows link <id>`
+
+Flags:
+
+- `--account` (string): account ID to credit or debit for a new transaction
+- `--asset` (string) (required): asset ID
+- `--description` (string): new transaction description
+- `--expense-id` (string): existing transaction ID; copies its date, amount and currency to the cashflow
+- `--household` (string): household ID for a new transaction using cashflow values
+- `--side` (string) (required): cash_in for contributions (expenses), cash_out for returns (income)
+
 ## `daiku assets cashflows list`
 
 List cashflows, including transaction links
@@ -193,6 +220,34 @@ Usage: `daiku assets cashflows list`
 Flags:
 
 - `--asset` (string) (required): asset ID
+
+## `daiku assets cashflows relink`
+
+Replace a cashflow link and keep the previous transaction. Check candidates first. Use --expense-id or create with --household and --description
+
+Usage: `daiku assets cashflows relink <id>`
+
+Flags:
+
+- `--account` (string): account ID to credit or debit for a new transaction
+- `--asset` (string) (required): asset ID
+- `--description` (string): new transaction description
+- `--expense-id` (string): existing transaction ID; copies its date, amount and currency to the cashflow
+- `--household` (string): household ID for a new transaction using cashflow values
+- `--side` (string) (required): cash_in for contributions (expenses), cash_out for returns (income)
+- `--yes` (bool): required for non-interactive replacement after user confirmation
+
+## `daiku assets cashflows unlink`
+
+Unlink a cashflow side and preserve both records and the account balance
+
+Usage: `daiku assets cashflows unlink <id>`
+
+Flags:
+
+- `--asset` (string) (required): asset ID
+- `--side` (string) (required): cash_in for contributions (expenses), cash_out for returns (income)
+- `--yes` (bool): required for non-interactive unlinking after user confirmation
 
 ## `daiku assets cashflows update`
 

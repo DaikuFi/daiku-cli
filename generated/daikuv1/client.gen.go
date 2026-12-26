@@ -23,6 +23,13 @@ const (
 	IntegrationKeyScopes = "IntegrationKey.Scopes"
 )
 
+// Defines values for AccountAmountOriginEnum.
+const (
+	Inferred AccountAmountOriginEnum = "inferred"
+	Manual   AccountAmountOriginEnum = "manual"
+	Unknown  AccountAmountOriginEnum = "unknown"
+)
+
 // Defines values for AccountType621Enum.
 const (
 	AccountType621EnumCash       AccountType621Enum = "cash"
@@ -32,6 +39,13 @@ const (
 	AccountType621EnumLoan       AccountType621Enum = "loan"
 	AccountType621EnumOther      AccountType621Enum = "other"
 	AccountType621EnumSavings    AccountType621Enum = "savings"
+)
+
+// Defines values for AppliesToEnum.
+const (
+	AppliesToEnumAll     AppliesToEnum = "all"
+	AppliesToEnumExpense AppliesToEnum = "expense"
+	AppliesToEnumIncome  AppliesToEnum = "income"
 )
 
 // Defines values for AssetTypeEnum.
@@ -63,30 +77,6 @@ const (
 	BucketTypeEnumVehicles    BucketTypeEnum = "vehicles"
 )
 
-// Defines values for BudgetCurrencyEnum.
-const (
-	BudgetCurrencyEnumARS BudgetCurrencyEnum = "ARS"
-	BudgetCurrencyEnumBOB BudgetCurrencyEnum = "BOB"
-	BudgetCurrencyEnumBRL BudgetCurrencyEnum = "BRL"
-	BudgetCurrencyEnumCLP BudgetCurrencyEnum = "CLP"
-	BudgetCurrencyEnumCOP BudgetCurrencyEnum = "COP"
-	BudgetCurrencyEnumCRC BudgetCurrencyEnum = "CRC"
-	BudgetCurrencyEnumDOP BudgetCurrencyEnum = "DOP"
-	BudgetCurrencyEnumEUR BudgetCurrencyEnum = "EUR"
-	BudgetCurrencyEnumGBP BudgetCurrencyEnum = "GBP"
-	BudgetCurrencyEnumGTQ BudgetCurrencyEnum = "GTQ"
-	BudgetCurrencyEnumHNL BudgetCurrencyEnum = "HNL"
-	BudgetCurrencyEnumMXN BudgetCurrencyEnum = "MXN"
-	BudgetCurrencyEnumNIO BudgetCurrencyEnum = "NIO"
-	BudgetCurrencyEnumPAB BudgetCurrencyEnum = "PAB"
-	BudgetCurrencyEnumPEN BudgetCurrencyEnum = "PEN"
-	BudgetCurrencyEnumPYG BudgetCurrencyEnum = "PYG"
-	BudgetCurrencyEnumUI  BudgetCurrencyEnum = "UI"
-	BudgetCurrencyEnumUSD BudgetCurrencyEnum = "USD"
-	BudgetCurrencyEnumUYU BudgetCurrencyEnum = "UYU"
-	BudgetCurrencyEnumVES BudgetCurrencyEnum = "VES"
-)
-
 // Defines values for BudgetPeriodEnum.
 const (
 	BudgetPeriodEnumMonthly BudgetPeriodEnum = "monthly"
@@ -97,60 +87,6 @@ const (
 const (
 	CashFlowLinkSummarySideEnumCashIn  CashFlowLinkSummarySideEnum = "cash_in"
 	CashFlowLinkSummarySideEnumCashOut CashFlowLinkSummarySideEnum = "cash_out"
-)
-
-// Defines values for CashFlowTransactionLinkSideEnum.
-const (
-	CashFlowTransactionLinkSideEnumCashIn  CashFlowTransactionLinkSideEnum = "cash_in"
-	CashFlowTransactionLinkSideEnumCashOut CashFlowTransactionLinkSideEnum = "cash_out"
-)
-
-// Defines values for CashInCurrencyEnum.
-const (
-	CashInCurrencyEnumARS CashInCurrencyEnum = "ARS"
-	CashInCurrencyEnumBOB CashInCurrencyEnum = "BOB"
-	CashInCurrencyEnumBRL CashInCurrencyEnum = "BRL"
-	CashInCurrencyEnumCLP CashInCurrencyEnum = "CLP"
-	CashInCurrencyEnumCOP CashInCurrencyEnum = "COP"
-	CashInCurrencyEnumCRC CashInCurrencyEnum = "CRC"
-	CashInCurrencyEnumDOP CashInCurrencyEnum = "DOP"
-	CashInCurrencyEnumEUR CashInCurrencyEnum = "EUR"
-	CashInCurrencyEnumGBP CashInCurrencyEnum = "GBP"
-	CashInCurrencyEnumGTQ CashInCurrencyEnum = "GTQ"
-	CashInCurrencyEnumHNL CashInCurrencyEnum = "HNL"
-	CashInCurrencyEnumMXN CashInCurrencyEnum = "MXN"
-	CashInCurrencyEnumNIO CashInCurrencyEnum = "NIO"
-	CashInCurrencyEnumPAB CashInCurrencyEnum = "PAB"
-	CashInCurrencyEnumPEN CashInCurrencyEnum = "PEN"
-	CashInCurrencyEnumPYG CashInCurrencyEnum = "PYG"
-	CashInCurrencyEnumUI  CashInCurrencyEnum = "UI"
-	CashInCurrencyEnumUSD CashInCurrencyEnum = "USD"
-	CashInCurrencyEnumUYU CashInCurrencyEnum = "UYU"
-	CashInCurrencyEnumVES CashInCurrencyEnum = "VES"
-)
-
-// Defines values for CashOutCurrencyEnum.
-const (
-	CashOutCurrencyEnumARS CashOutCurrencyEnum = "ARS"
-	CashOutCurrencyEnumBOB CashOutCurrencyEnum = "BOB"
-	CashOutCurrencyEnumBRL CashOutCurrencyEnum = "BRL"
-	CashOutCurrencyEnumCLP CashOutCurrencyEnum = "CLP"
-	CashOutCurrencyEnumCOP CashOutCurrencyEnum = "COP"
-	CashOutCurrencyEnumCRC CashOutCurrencyEnum = "CRC"
-	CashOutCurrencyEnumDOP CashOutCurrencyEnum = "DOP"
-	CashOutCurrencyEnumEUR CashOutCurrencyEnum = "EUR"
-	CashOutCurrencyEnumGBP CashOutCurrencyEnum = "GBP"
-	CashOutCurrencyEnumGTQ CashOutCurrencyEnum = "GTQ"
-	CashOutCurrencyEnumHNL CashOutCurrencyEnum = "HNL"
-	CashOutCurrencyEnumMXN CashOutCurrencyEnum = "MXN"
-	CashOutCurrencyEnumNIO CashOutCurrencyEnum = "NIO"
-	CashOutCurrencyEnumPAB CashOutCurrencyEnum = "PAB"
-	CashOutCurrencyEnumPEN CashOutCurrencyEnum = "PEN"
-	CashOutCurrencyEnumPYG CashOutCurrencyEnum = "PYG"
-	CashOutCurrencyEnumUI  CashOutCurrencyEnum = "UI"
-	CashOutCurrencyEnumUSD CashOutCurrencyEnum = "USD"
-	CashOutCurrencyEnumUYU CashOutCurrencyEnum = "UYU"
-	CashOutCurrencyEnumVES CashOutCurrencyEnum = "VES"
 )
 
 // Defines values for CategoryBudgetScopeEnum.
@@ -421,36 +357,6 @@ const (
 	ZW Country806Enum = "ZW"
 )
 
-// Defines values for CreationModeEnum.
-const (
-	Auto    CreationModeEnum = "auto"
-	Confirm CreationModeEnum = "confirm"
-)
-
-// Defines values for Currency3e8Enum.
-const (
-	Currency3e8EnumARS Currency3e8Enum = "ARS"
-	Currency3e8EnumBOB Currency3e8Enum = "BOB"
-	Currency3e8EnumBRL Currency3e8Enum = "BRL"
-	Currency3e8EnumCLP Currency3e8Enum = "CLP"
-	Currency3e8EnumCOP Currency3e8Enum = "COP"
-	Currency3e8EnumCRC Currency3e8Enum = "CRC"
-	Currency3e8EnumDOP Currency3e8Enum = "DOP"
-	Currency3e8EnumEUR Currency3e8Enum = "EUR"
-	Currency3e8EnumGBP Currency3e8Enum = "GBP"
-	Currency3e8EnumGTQ Currency3e8Enum = "GTQ"
-	Currency3e8EnumHNL Currency3e8Enum = "HNL"
-	Currency3e8EnumMXN Currency3e8Enum = "MXN"
-	Currency3e8EnumNIO Currency3e8Enum = "NIO"
-	Currency3e8EnumPAB Currency3e8Enum = "PAB"
-	Currency3e8EnumPEN Currency3e8Enum = "PEN"
-	Currency3e8EnumPYG Currency3e8Enum = "PYG"
-	Currency3e8EnumUI  Currency3e8Enum = "UI"
-	Currency3e8EnumUSD Currency3e8Enum = "USD"
-	Currency3e8EnumUYU Currency3e8Enum = "UYU"
-	Currency3e8EnumVES Currency3e8Enum = "VES"
-)
-
 // Defines values for Currency43eEnum.
 const (
 	Currency43eEnumEUR Currency43eEnum = "EUR"
@@ -506,30 +412,6 @@ const (
 	DashboardCurrency3e8EnumVES DashboardCurrency3e8Enum = "VES"
 )
 
-// Defines values for DisplayCurrency3e8Enum.
-const (
-	DisplayCurrency3e8EnumARS DisplayCurrency3e8Enum = "ARS"
-	DisplayCurrency3e8EnumBOB DisplayCurrency3e8Enum = "BOB"
-	DisplayCurrency3e8EnumBRL DisplayCurrency3e8Enum = "BRL"
-	DisplayCurrency3e8EnumCLP DisplayCurrency3e8Enum = "CLP"
-	DisplayCurrency3e8EnumCOP DisplayCurrency3e8Enum = "COP"
-	DisplayCurrency3e8EnumCRC DisplayCurrency3e8Enum = "CRC"
-	DisplayCurrency3e8EnumDOP DisplayCurrency3e8Enum = "DOP"
-	DisplayCurrency3e8EnumEUR DisplayCurrency3e8Enum = "EUR"
-	DisplayCurrency3e8EnumGBP DisplayCurrency3e8Enum = "GBP"
-	DisplayCurrency3e8EnumGTQ DisplayCurrency3e8Enum = "GTQ"
-	DisplayCurrency3e8EnumHNL DisplayCurrency3e8Enum = "HNL"
-	DisplayCurrency3e8EnumMXN DisplayCurrency3e8Enum = "MXN"
-	DisplayCurrency3e8EnumNIO DisplayCurrency3e8Enum = "NIO"
-	DisplayCurrency3e8EnumPAB DisplayCurrency3e8Enum = "PAB"
-	DisplayCurrency3e8EnumPEN DisplayCurrency3e8Enum = "PEN"
-	DisplayCurrency3e8EnumPYG DisplayCurrency3e8Enum = "PYG"
-	DisplayCurrency3e8EnumUI  DisplayCurrency3e8Enum = "UI"
-	DisplayCurrency3e8EnumUSD DisplayCurrency3e8Enum = "USD"
-	DisplayCurrency3e8EnumUYU DisplayCurrency3e8Enum = "UYU"
-	DisplayCurrency3e8EnumVES DisplayCurrency3e8Enum = "VES"
-)
-
 // Defines values for DisplayCurrency43eEnum.
 const (
 	DisplayCurrency43eEnumEUR DisplayCurrency43eEnum = "EUR"
@@ -551,34 +433,16 @@ const (
 	ExposureWatchKindEnumTicker ExposureWatchKindEnum = "ticker"
 )
 
+// Defines values for ForeignCurrencyTargetEnum.
+const (
+	Primary   ForeignCurrencyTargetEnum = "primary"
+	Secondary ForeignCurrencyTargetEnum = "secondary"
+)
+
 // Defines values for FrequencyDceEnum.
 const (
 	FrequencyDceEnumMonthly FrequencyDceEnum = "monthly"
 	FrequencyDceEnumYearly  FrequencyDceEnum = "yearly"
-)
-
-// Defines values for FromCurrencyEnum.
-const (
-	FromCurrencyEnumARS FromCurrencyEnum = "ARS"
-	FromCurrencyEnumBOB FromCurrencyEnum = "BOB"
-	FromCurrencyEnumBRL FromCurrencyEnum = "BRL"
-	FromCurrencyEnumCLP FromCurrencyEnum = "CLP"
-	FromCurrencyEnumCOP FromCurrencyEnum = "COP"
-	FromCurrencyEnumCRC FromCurrencyEnum = "CRC"
-	FromCurrencyEnumDOP FromCurrencyEnum = "DOP"
-	FromCurrencyEnumEUR FromCurrencyEnum = "EUR"
-	FromCurrencyEnumGBP FromCurrencyEnum = "GBP"
-	FromCurrencyEnumGTQ FromCurrencyEnum = "GTQ"
-	FromCurrencyEnumHNL FromCurrencyEnum = "HNL"
-	FromCurrencyEnumMXN FromCurrencyEnum = "MXN"
-	FromCurrencyEnumNIO FromCurrencyEnum = "NIO"
-	FromCurrencyEnumPAB FromCurrencyEnum = "PAB"
-	FromCurrencyEnumPEN FromCurrencyEnum = "PEN"
-	FromCurrencyEnumPYG FromCurrencyEnum = "PYG"
-	FromCurrencyEnumUI  FromCurrencyEnum = "UI"
-	FromCurrencyEnumUSD FromCurrencyEnum = "USD"
-	FromCurrencyEnumUYU FromCurrencyEnum = "UYU"
-	FromCurrencyEnumVES FromCurrencyEnum = "VES"
 )
 
 // Defines values for HouseholdMemberRoleEnum.
@@ -595,6 +459,32 @@ const (
 	HouseholdWithRoleRoleEnumEditor HouseholdWithRoleRoleEnum = "editor"
 	HouseholdWithRoleRoleEnumOwner  HouseholdWithRoleRoleEnum = "owner"
 	HouseholdWithRoleRoleEnumViewer HouseholdWithRoleRoleEnum = "viewer"
+)
+
+// Defines values for ModeEnum.
+const (
+	Create   ModeEnum = "create"
+	Existing ModeEnum = "existing"
+)
+
+// Defines values for NetworkEnum.
+const (
+	Alipay          NetworkEnum = "alipay"
+	AmazonPay       NetworkEnum = "amazon-pay"
+	AmericanExpress NetworkEnum = "american-express"
+	ApplePay        NetworkEnum = "apple-pay"
+	Bitcoin         NetworkEnum = "bitcoin"
+	DinersClub      NetworkEnum = "diners-club"
+	Discover        NetworkEnum = "discover"
+	Eftpos          NetworkEnum = "eftpos"
+	GooglePay       NetworkEnum = "google-pay"
+	Jcb             NetworkEnum = "jcb"
+	Maestro         NetworkEnum = "maestro"
+	Mastercard      NetworkEnum = "mastercard"
+	Paypal          NetworkEnum = "paypal"
+	ShopPay         NetworkEnum = "shop-pay"
+	UnionPay        NetworkEnum = "union-pay"
+	Visa            NetworkEnum = "visa"
 )
 
 // Defines values for OperatorEnum.
@@ -621,10 +511,10 @@ const (
 
 // Defines values for ProfileRecurringReminderDaysEnum.
 const (
-	N1 ProfileRecurringReminderDaysEnum = 1
-	N2 ProfileRecurringReminderDaysEnum = 2
-	N3 ProfileRecurringReminderDaysEnum = 3
-	N7 ProfileRecurringReminderDaysEnum = 7
+	ProfileRecurringReminderDaysEnumN1 ProfileRecurringReminderDaysEnum = 1
+	ProfileRecurringReminderDaysEnumN2 ProfileRecurringReminderDaysEnum = 2
+	ProfileRecurringReminderDaysEnumN3 ProfileRecurringReminderDaysEnum = 3
+	ProfileRecurringReminderDaysEnumN7 ProfileRecurringReminderDaysEnum = 7
 )
 
 // Defines values for ProfileThemeColorEnum.
@@ -680,6 +570,12 @@ const (
 	PublicAccountWriteAccountTypeEnumSavings    PublicAccountWriteAccountTypeEnum = "savings"
 )
 
+// Defines values for RecurringExpenseCreationModeEnum.
+const (
+	Auto    RecurringExpenseCreationModeEnum = "auto"
+	Confirm RecurringExpenseCreationModeEnum = "confirm"
+)
+
 // Defines values for RecurringExpenseTransactionTypeEnum.
 const (
 	RecurringExpenseTransactionTypeEnumExpense  RecurringExpenseTransactionTypeEnum = "expense"
@@ -723,6 +619,12 @@ const (
 	Scope6feEnumYearly  Scope6feEnum = "yearly"
 )
 
+// Defines values for Side071Enum.
+const (
+	Side071EnumCashIn  Side071Enum = "cash_in"
+	Side071EnumCashOut Side071Enum = "cash_out"
+)
+
 // Defines values for Status1d1Enum.
 const (
 	Status1d1EnumOk      Status1d1Enum = "ok"
@@ -738,30 +640,6 @@ const (
 	Other       TargetBucketTypeEnum = "other"
 	RealEstate  TargetBucketTypeEnum = "real_estate"
 	Vehicles    TargetBucketTypeEnum = "vehicles"
-)
-
-// Defines values for ToCurrencyEnum.
-const (
-	ToCurrencyEnumARS ToCurrencyEnum = "ARS"
-	ToCurrencyEnumBOB ToCurrencyEnum = "BOB"
-	ToCurrencyEnumBRL ToCurrencyEnum = "BRL"
-	ToCurrencyEnumCLP ToCurrencyEnum = "CLP"
-	ToCurrencyEnumCOP ToCurrencyEnum = "COP"
-	ToCurrencyEnumCRC ToCurrencyEnum = "CRC"
-	ToCurrencyEnumDOP ToCurrencyEnum = "DOP"
-	ToCurrencyEnumEUR ToCurrencyEnum = "EUR"
-	ToCurrencyEnumGBP ToCurrencyEnum = "GBP"
-	ToCurrencyEnumGTQ ToCurrencyEnum = "GTQ"
-	ToCurrencyEnumHNL ToCurrencyEnum = "HNL"
-	ToCurrencyEnumMXN ToCurrencyEnum = "MXN"
-	ToCurrencyEnumNIO ToCurrencyEnum = "NIO"
-	ToCurrencyEnumPAB ToCurrencyEnum = "PAB"
-	ToCurrencyEnumPEN ToCurrencyEnum = "PEN"
-	ToCurrencyEnumPYG ToCurrencyEnum = "PYG"
-	ToCurrencyEnumUI  ToCurrencyEnum = "UI"
-	ToCurrencyEnumUSD ToCurrencyEnum = "USD"
-	ToCurrencyEnumUYU ToCurrencyEnum = "UYU"
-	ToCurrencyEnumVES ToCurrencyEnum = "VES"
 )
 
 // Defines values for TypeEnum.
@@ -784,6 +662,30 @@ const (
 const (
 	Redacted VisibilityEnum = "redacted"
 	Visible  VisibilityEnum = "visible"
+)
+
+// Defines values for DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide.
+const (
+	DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSideCashIn  DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide = "cash_in"
+	DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSideCashOut DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide = "cash_out"
+)
+
+// Defines values for DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide.
+const (
+	DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSideCashIn  DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide = "cash_in"
+	DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSideCashOut DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide = "cash_out"
+)
+
+// Defines values for DaikuBucketsBucketPkAssetsGetParamsArchived.
+const (
+	DaikuBucketsBucketPkAssetsGetParamsArchivedAll  DaikuBucketsBucketPkAssetsGetParamsArchived = "all"
+	DaikuBucketsBucketPkAssetsGetParamsArchivedTrue DaikuBucketsBucketPkAssetsGetParamsArchived = "true"
+)
+
+// Defines values for DaikuHouseholdsGetParamsArchived.
+const (
+	DaikuHouseholdsGetParamsArchivedAll  DaikuHouseholdsGetParamsArchived = "all"
+	DaikuHouseholdsGetParamsArchivedTrue DaikuHouseholdsGetParamsArchived = "true"
 )
 
 // Defines values for DaikuHouseholdsHouseholdPkAccountsGetParamsArchived.
@@ -864,6 +766,18 @@ const (
 	DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrencyVES DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrency = "VES"
 )
 
+// Defines values for DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture.
+const (
+	DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFutureN0 DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture = 0
+	DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFutureN1 DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture = 1
+)
+
+// Defines values for DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived.
+const (
+	DaikuHouseholdsHouseholdPkCategoriesGetParamsArchivedAll  DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived = "all"
+	DaikuHouseholdsHouseholdPkCategoriesGetParamsArchivedTrue DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived = "true"
+)
+
 // Defines values for DaikuHouseholdsHouseholdPkExpensesGetParamsCurrency.
 const (
 	DaikuHouseholdsHouseholdPkExpensesGetParamsCurrencyARS DaikuHouseholdsHouseholdPkExpensesGetParamsCurrency = "ARS"
@@ -904,6 +818,12 @@ const (
 	DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatusSuperseded DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatus = "superseded"
 )
 
+// Defines values for DaikuPortfoliosGetParamsArchived.
+const (
+	DaikuPortfoliosGetParamsArchivedAll  DaikuPortfoliosGetParamsArchived = "all"
+	DaikuPortfoliosGetParamsArchivedTrue DaikuPortfoliosGetParamsArchived = "true"
+)
+
 // Defines values for DaikuPortfoliosReportsCurrencyExposureGetParamsCurrency.
 const (
 	DaikuPortfoliosReportsCurrencyExposureGetParamsCurrencyARS DaikuPortfoliosReportsCurrencyExposureGetParamsCurrency = "ARS"
@@ -930,26 +850,26 @@ const (
 
 // Defines values for DaikuPortfoliosReportsNetWorthGetParamsCurrency.
 const (
-	ARS DaikuPortfoliosReportsNetWorthGetParamsCurrency = "ARS"
-	BOB DaikuPortfoliosReportsNetWorthGetParamsCurrency = "BOB"
-	BRL DaikuPortfoliosReportsNetWorthGetParamsCurrency = "BRL"
-	CLP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "CLP"
-	COP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "COP"
-	CRC DaikuPortfoliosReportsNetWorthGetParamsCurrency = "CRC"
-	DOP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "DOP"
-	EUR DaikuPortfoliosReportsNetWorthGetParamsCurrency = "EUR"
-	GBP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "GBP"
-	GTQ DaikuPortfoliosReportsNetWorthGetParamsCurrency = "GTQ"
-	HNL DaikuPortfoliosReportsNetWorthGetParamsCurrency = "HNL"
-	MXN DaikuPortfoliosReportsNetWorthGetParamsCurrency = "MXN"
-	NIO DaikuPortfoliosReportsNetWorthGetParamsCurrency = "NIO"
-	PAB DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PAB"
-	PEN DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PEN"
-	PYG DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PYG"
-	UI  DaikuPortfoliosReportsNetWorthGetParamsCurrency = "UI"
-	USD DaikuPortfoliosReportsNetWorthGetParamsCurrency = "USD"
-	UYU DaikuPortfoliosReportsNetWorthGetParamsCurrency = "UYU"
-	VES DaikuPortfoliosReportsNetWorthGetParamsCurrency = "VES"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyARS DaikuPortfoliosReportsNetWorthGetParamsCurrency = "ARS"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyBOB DaikuPortfoliosReportsNetWorthGetParamsCurrency = "BOB"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyBRL DaikuPortfoliosReportsNetWorthGetParamsCurrency = "BRL"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyCLP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "CLP"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyCOP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "COP"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyCRC DaikuPortfoliosReportsNetWorthGetParamsCurrency = "CRC"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyDOP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "DOP"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyEUR DaikuPortfoliosReportsNetWorthGetParamsCurrency = "EUR"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyGBP DaikuPortfoliosReportsNetWorthGetParamsCurrency = "GBP"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyGTQ DaikuPortfoliosReportsNetWorthGetParamsCurrency = "GTQ"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyHNL DaikuPortfoliosReportsNetWorthGetParamsCurrency = "HNL"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyMXN DaikuPortfoliosReportsNetWorthGetParamsCurrency = "MXN"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyNIO DaikuPortfoliosReportsNetWorthGetParamsCurrency = "NIO"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyPAB DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PAB"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyPEN DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PEN"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyPYG DaikuPortfoliosReportsNetWorthGetParamsCurrency = "PYG"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyUI  DaikuPortfoliosReportsNetWorthGetParamsCurrency = "UI"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyUSD DaikuPortfoliosReportsNetWorthGetParamsCurrency = "USD"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyUYU DaikuPortfoliosReportsNetWorthGetParamsCurrency = "UYU"
+	DaikuPortfoliosReportsNetWorthGetParamsCurrencyVES DaikuPortfoliosReportsNetWorthGetParamsCurrency = "VES"
 )
 
 // AccountAdjustNoop defines model for AccountAdjustNoop.
@@ -963,6 +883,11 @@ type AccountAdjustRequestRequest struct {
 	Note          *string             `json:"note,omitempty"`
 	TargetBalance string              `json:"target_balance"`
 }
+
+// AccountAmountOriginEnum * `unknown` - Unknown
+// * `inferred` - Inferred
+// * `manual` - Manual
+type AccountAmountOriginEnum string
 
 // AccountArchive defines model for AccountArchive.
 type AccountArchive struct {
@@ -990,6 +915,11 @@ type AccountReorderItemRequest struct {
 // * `investment` - Investment
 // * `other` - Other
 type AccountType621Enum string
+
+// AppliesToEnum * `all` - All
+// * `expense` - Expenses
+// * `income` - Income
+type AppliesToEnum string
 
 // AssetCashFlow defines model for AssetCashFlow.
 type AssetCashFlow struct {
@@ -1083,13 +1013,13 @@ type AssetValueHistory struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency   *Currency3e8Enum   `json:"currency,omitempty"`
-	Date       openapi_types.Date `json:"date"`
-	Id         *string            `json:"id,omitempty"`
-	Notes      *string            `json:"notes,omitempty"`
-	Quantity   *string            `json:"quantity"`
-	RecordedAt *time.Time         `json:"recorded_at,omitempty"`
-	Value      *string            `json:"value,omitempty"`
+	Currency   *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Date       openapi_types.Date        `json:"date"`
+	Id         *string                   `json:"id,omitempty"`
+	Notes      *string                   `json:"notes,omitempty"`
+	Quantity   *string                   `json:"quantity"`
+	RecordedAt *time.Time                `json:"recorded_at,omitempty"`
+	Value      *string                   `json:"value,omitempty"`
 }
 
 // AssetValueHistoryRequest defines model for AssetValueHistoryRequest.
@@ -1114,11 +1044,11 @@ type AssetValueHistoryRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency *Currency3e8Enum   `json:"currency,omitempty"`
-	Date     openapi_types.Date `json:"date"`
-	Notes    *string            `json:"notes,omitempty"`
-	Quantity *string            `json:"quantity"`
-	Value    *string            `json:"value,omitempty"`
+	Currency *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Date     openapi_types.Date        `json:"date"`
+	Notes    *string                   `json:"notes,omitempty"`
+	Quantity *string                   `json:"quantity"`
+	Value    *string                   `json:"value,omitempty"`
 }
 
 // BlankEnum defines model for BlankEnum.
@@ -1170,13 +1100,14 @@ type BucketTypeEnum string
 
 // BudgetCategorySummary defines model for BudgetCategorySummary.
 type BudgetCategorySummary struct {
-	Budget     string  `json:"budget"`
-	Emoji      *string `json:"emoji"`
-	Id         string  `json:"id"`
-	IsOverride bool    `json:"is_override"`
-	IsYearly   bool    `json:"is_yearly"`
-	Name       string  `json:"name"`
-	Pct        int     `json:"pct"`
+	Budget       string  `json:"budget"`
+	Emoji        *string `json:"emoji"`
+	Id           string  `json:"id"`
+	IsOverride   bool    `json:"is_override"`
+	IsYearly     bool    `json:"is_yearly"`
+	Name         string  `json:"name"`
+	Pct          int     `json:"pct"`
+	PendingSpent *string `json:"pending_spent,omitempty"`
 
 	// Scope * `monthly` - monthly
 	// * `yearly` - yearly
@@ -1189,28 +1120,6 @@ type BudgetCategorySummary struct {
 	// * `over` - over
 	Status Status1d1Enum `json:"status"`
 }
-
-// BudgetCurrencyEnum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type BudgetCurrencyEnum string
 
 // BudgetDailyProgress defines model for BudgetDailyProgress.
 type BudgetDailyProgress struct {
@@ -1257,20 +1166,21 @@ type BudgetSuggestionsResponse struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency DisplayCurrency3e8Enum `json:"display_currency"`
-	Month           int                    `json:"month"`
-	Unconverted     *UnconvertedCurrencies `json:"unconverted"`
-	Window          int                    `json:"window"`
-	Year            int                    `json:"year"`
+	DisplayCurrency DashboardCurrency3e8Enum `json:"display_currency"`
+	Month           int                      `json:"month"`
+	Unconverted     *UnconvertedCurrencies   `json:"unconverted"`
+	Window          int                      `json:"window"`
+	Year            int                      `json:"year"`
 }
 
 // BudgetSummary defines model for BudgetSummary.
 type BudgetSummary struct {
-	BudgetedSpent string                  `json:"budgeted_spent"`
-	CategoryRows  []BudgetCategorySummary `json:"category_rows"`
-	DailyProgress []BudgetDailyProgress   `json:"daily_progress"`
-	DaysElapsed   int                     `json:"days_elapsed"`
-	DaysInMonth   int                     `json:"days_in_month"`
+	BudgetedPendingSpent *string                 `json:"budgeted_pending_spent,omitempty"`
+	BudgetedSpent        string                  `json:"budgeted_spent"`
+	CategoryRows         []BudgetCategorySummary `json:"category_rows"`
+	DailyProgress        []BudgetDailyProgress   `json:"daily_progress"`
+	DaysElapsed          int                     `json:"days_elapsed"`
+	DaysInMonth          int                     `json:"days_in_month"`
 
 	// DisplayCurrency * `UYU` - Uruguayan Peso
 	// * `USD` - US Dollar
@@ -1292,9 +1202,10 @@ type BudgetSummary struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency    DisplayCurrency3e8Enum    `json:"display_currency"`
+	DisplayCurrency    DashboardCurrency3e8Enum  `json:"display_currency"`
 	FreeToSpend        *string                   `json:"free_to_spend"`
 	PaceStatus         *BudgetSummary_PaceStatus `json:"pace_status"`
+	PendingSpent       *string                   `json:"pending_spent,omitempty"`
 	TotalMonthlyBudget string                    `json:"total_monthly_budget"`
 	TotalSpent         string                    `json:"total_spent"`
 	Unconverted        *UnconvertedCurrencies    `json:"unconverted"`
@@ -1303,6 +1214,53 @@ type BudgetSummary struct {
 // BudgetSummary_PaceStatus defines model for BudgetSummary.PaceStatus.
 type BudgetSummary_PaceStatus struct {
 	union json.RawMessage
+}
+
+// CashFlowCandidate defines model for CashFlowCandidate.
+type CashFlowCandidate struct {
+	AccountName   *string            `json:"account_name"`
+	Amount        string             `json:"amount"`
+	Currency      string             `json:"currency"`
+	Description   string             `json:"description"`
+	ExactMatch    bool               `json:"exact_match"`
+	ExpenseDate   openapi_types.Date `json:"expense_date"`
+	Household     string             `json:"household"`
+	HouseholdName string             `json:"household_name"`
+	Id            string             `json:"id"`
+	IsIncome      bool               `json:"is_income"`
+}
+
+// CashFlowCandidateHousehold defines model for CashFlowCandidateHousehold.
+type CashFlowCandidateHousehold struct {
+	Id   string `json:"id"`
+	Name string `json:"name"`
+}
+
+// CashFlowCandidates defines model for CashFlowCandidates.
+type CashFlowCandidates struct {
+	Households []CashFlowCandidateHousehold `json:"households"`
+	Results    []CashFlowCandidate          `json:"results"`
+}
+
+// CashFlowLinkCommandRequest defines model for CashFlowLinkCommandRequest.
+type CashFlowLinkCommandRequest struct {
+	// Expense New transaction for create mode.
+	Expense *CashFlowLinkExpenseRequest `json:"expense,omitempty"`
+
+	// ExpenseId Transaction ID for existing mode.
+	ExpenseId *string   `json:"expense_id,omitempty"`
+	Mode      *ModeEnum `json:"mode,omitempty"`
+
+	// Side * `cash_in` - cash_in
+	// * `cash_out` - cash_out
+	Side Side071Enum `json:"side"`
+}
+
+// CashFlowLinkExpenseRequest defines model for CashFlowLinkExpenseRequest.
+type CashFlowLinkExpenseRequest struct {
+	Account     *string `json:"account"`
+	Description string  `json:"description"`
+	Household   string  `json:"household"`
 }
 
 // CashFlowLinkSummary defines model for CashFlowLinkSummary.
@@ -1336,17 +1294,13 @@ type CashFlowTransactionLink struct {
 
 	// Side * `cash_in` - cash_in
 	// * `cash_out` - cash_out
-	Side        CashFlowTransactionLinkSideEnum `json:"side"`
-	Transaction *CashFlowLinkedTransaction      `json:"transaction,omitempty"`
+	Side        Side071Enum                `json:"side"`
+	Transaction *CashFlowLinkedTransaction `json:"transaction,omitempty"`
 
 	// Visibility * `visible` - visible
 	// * `redacted` - redacted
 	Visibility VisibilityEnum `json:"visibility"`
 }
-
-// CashFlowTransactionLinkSideEnum * `cash_in` - cash_in
-// * `cash_out` - cash_out
-type CashFlowTransactionLinkSideEnum string
 
 // CashFlowTransactionLinks defines model for CashFlowTransactionLinks.
 type CashFlowTransactionLinks struct {
@@ -1354,52 +1308,16 @@ type CashFlowTransactionLinks struct {
 	CashOut *CashFlowTransactionLink `json:"cash_out,omitempty"`
 }
 
-// CashInCurrencyEnum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type CashInCurrencyEnum string
-
-// CashOutCurrencyEnum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type CashOutCurrencyEnum string
-
 // Category defines model for Category.
 type Category struct {
+	// AppliesTo * `all` - All
+	// * `expense` - Expenses
+	// * `income` - Income
+	AppliesTo *AppliesToEnum `json:"applies_to,omitempty"`
+
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
 	// BudgetAmount Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	BudgetAmount *string `json:"budget_amount"`
 
@@ -1425,7 +1343,7 @@ type Category struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	BudgetCurrency *BudgetCurrencyEnum `json:"budget_currency,omitempty"`
+	BudgetCurrency *DashboardCurrency3e8Enum `json:"budget_currency,omitempty"`
 
 	// BudgetPeriod Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	//
@@ -1437,6 +1355,7 @@ type Category struct {
 	// CreatedAt Timestamp when this object was created
 	CreatedAt       *time.Time  `json:"created_at,omitempty"`
 	CreatedBy       *string     `json:"created_by"`
+	DefaultAccount  *string     `json:"default_account"`
 	Emoji           *string     `json:"emoji,omitempty"`
 	HasMonthBudgets *bool       `json:"has_month_budgets,omitempty"`
 	Household       *string     `json:"household,omitempty"`
@@ -1479,10 +1398,10 @@ type CategoryBudget struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency  *Currency3e8Enum `json:"currency,omitempty"`
-	Household *string          `json:"household,omitempty"`
-	Id        *string          `json:"id,omitempty"`
-	Month     *int             `json:"month"`
+	Currency  *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Household *string                   `json:"household,omitempty"`
+	Id        *string                   `json:"id,omitempty"`
+	Month     *int                      `json:"month"`
 
 	// Scope * `monthly` - Recurring monthly
 	// * `yearly` - Recurring yearly
@@ -1519,8 +1438,8 @@ type CategoryBudgetRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency *Currency3e8Enum `json:"currency,omitempty"`
-	Month    *int             `json:"month"`
+	Currency *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Month    *int                      `json:"month"`
 
 	// Scope * `monthly` - Recurring monthly
 	// * `yearly` - Recurring yearly
@@ -1575,6 +1494,11 @@ type CategoryReorderItemRequest struct {
 
 // CategoryRequest defines model for CategoryRequest.
 type CategoryRequest struct {
+	// AppliesTo * `all` - All
+	// * `expense` - Expenses
+	// * `income` - Income
+	AppliesTo *AppliesToEnum `json:"applies_to,omitempty"`
+
 	// BudgetAmount Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	BudgetAmount *string `json:"budget_amount"`
 
@@ -1600,17 +1524,18 @@ type CategoryRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	BudgetCurrency *BudgetCurrencyEnum `json:"budget_currency,omitempty"`
+	BudgetCurrency *DashboardCurrency3e8Enum `json:"budget_currency,omitempty"`
 
 	// BudgetPeriod Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	//
 	// * `monthly` - Monthly
 	// * `yearly` - Yearly
-	BudgetPeriod *BudgetPeriodEnum `json:"budget_period,omitempty"`
-	Emoji        *string           `json:"emoji,omitempty"`
-	Name         string            `json:"name"`
-	Parent       *string           `json:"parent"`
-	SortOrder    *int              `json:"sort_order,omitempty"`
+	BudgetPeriod   *BudgetPeriodEnum `json:"budget_period,omitempty"`
+	DefaultAccount *string           `json:"default_account"`
+	Emoji          *string           `json:"emoji,omitempty"`
+	Name           string            `json:"name"`
+	Parent         *string           `json:"parent"`
+	SortOrder      *int              `json:"sort_order,omitempty"`
 }
 
 // CategoryRule defines model for CategoryRule.
@@ -1905,31 +1830,19 @@ type CategoryRuleRequest struct {
 // * `AX` - Åland Islands
 type Country806Enum string
 
-// CreationModeEnum * `auto` - Auto
-// * `confirm` - Confirm
-type CreationModeEnum string
+// CreditCardSummary defines model for CreditCardSummary.
+type CreditCardSummary struct {
+	ForeignCurrencyTarget *ForeignCurrencyTargetEnum `json:"foreign_currency_target,omitempty"`
+	Id                    *string                    `json:"id,omitempty"`
+	Name                  *string                    `json:"name,omitempty"`
+	Network               *CreditCardSummary_Network `json:"network,omitempty"`
+	PrimaryCurrency       *DashboardCurrency3e8Enum  `json:"primary_currency,omitempty"`
+}
 
-// Currency3e8Enum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type Currency3e8Enum string
+// CreditCardSummary_Network defines model for CreditCardSummary.Network.
+type CreditCardSummary_Network struct {
+	union json.RawMessage
+}
 
 // Currency43eEnum * `UYU` - UYU
 // * `USD` - USD
@@ -2043,28 +1956,6 @@ type DeletedCount struct {
 	Deleted int `json:"deleted"`
 }
 
-// DisplayCurrency3e8Enum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type DisplayCurrency3e8Enum string
-
 // DisplayCurrency43eEnum * `UYU` - UYU
 // * `USD` - USD
 // * `EUR` - EUR
@@ -2106,9 +1997,9 @@ type ExchangeRate struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	FromCurrency FromCurrencyEnum `json:"from_currency"`
-	Id           *string          `json:"id,omitempty"`
-	Rate         string           `json:"rate"`
+	FromCurrency DashboardCurrency3e8Enum `json:"from_currency"`
+	Id           *string                  `json:"id,omitempty"`
+	Rate         string                   `json:"rate"`
 
 	// ToCurrency * `UYU` - Uruguayan Peso
 	// * `USD` - US Dollar
@@ -2130,7 +2021,7 @@ type ExchangeRate struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	ToCurrency ToCurrencyEnum `json:"to_currency"`
+	ToCurrency DashboardCurrency3e8Enum `json:"to_currency"`
 }
 
 // Expense Adds read-only “brand_name“ / “brand_logo_url“ to a serializer.
@@ -2144,16 +2035,23 @@ type ExchangeRate struct {
 // Subclasses must still list the two field names in “Meta.fields“ (and in
 // “read_only_fields“) — DRF does not infer them from a mixin.
 type Expense struct {
-	Account       *string              `json:"account"`
-	AccountAmount *string              `json:"account_amount"`
-	AccountName   *string              `json:"account_name,omitempty"`
-	Amount        string               `json:"amount"`
-	BrandLogoUrl  *string              `json:"brand_logo_url,omitempty"`
-	BrandName     *string              `json:"brand_name,omitempty"`
-	CashFlowLink  *CashFlowLinkSummary `json:"cash_flow_link"`
-	Category      *string              `json:"category"`
-	CategoryEmoji *string              `json:"category_emoji,omitempty"`
-	CategoryName  *string              `json:"category_name,omitempty"`
+	Account       *string `json:"account"`
+	AccountAmount *string `json:"account_amount"`
+
+	// AccountAmountOrigin Whether account_amount was inferred, entered manually, or predates tracking.
+	//
+	// * `unknown` - Unknown
+	// * `inferred` - Inferred
+	// * `manual` - Manual
+	AccountAmountOrigin *AccountAmountOriginEnum `json:"account_amount_origin,omitempty"`
+	AccountName         *string                  `json:"account_name"`
+	Amount              string                   `json:"amount"`
+	BrandLogoUrl        *string                  `json:"brand_logo_url,omitempty"`
+	BrandName           *string                  `json:"brand_name,omitempty"`
+	CashFlowLink        *CashFlowLinkSummary     `json:"cash_flow_link"`
+	Category            *string                  `json:"category"`
+	CategoryEmoji       *string                  `json:"category_emoji,omitempty"`
+	CategoryName        *string                  `json:"category_name,omitempty"`
 
 	// CreatedAt Timestamp when this object was created
 	CreatedAt *time.Time `json:"created_at,omitempty"`
@@ -2179,18 +2077,19 @@ type Expense struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency          *Currency3e8Enum    `json:"currency,omitempty"`
-	Description       string              `json:"description"`
-	ExpenseDate       *openapi_types.Date `json:"expense_date,omitempty"`
-	Household         *string             `json:"household,omitempty"`
-	Id                *string             `json:"id,omitempty"`
-	InstallmentNumber *int                `json:"installment_number"`
-	InstallmentPlan   *string             `json:"installment_plan"`
-	InstallmentTotal  *int                `json:"installment_total"`
-	IsIncome          *bool               `json:"is_income,omitempty"`
-	IsSample          *bool               `json:"is_sample,omitempty"`
-	RecurringExpense  *string             `json:"recurring_expense"`
-	Tags              *[]Tag              `json:"tags,omitempty"`
+	Currency          *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Description       string                    `json:"description"`
+	ExpenseDate       *openapi_types.Date       `json:"expense_date,omitempty"`
+	Household         *string                   `json:"household,omitempty"`
+	Id                *string                   `json:"id,omitempty"`
+	InstallmentNumber *int                      `json:"installment_number"`
+	InstallmentPlan   *string                   `json:"installment_plan"`
+	InstallmentTotal  *int                      `json:"installment_total"`
+	IsIncome          *bool                     `json:"is_income,omitempty"`
+	IsSample          *bool                     `json:"is_sample,omitempty"`
+	LockedReason      *string                   `json:"locked_reason"`
+	RecurringExpense  *string                   `json:"recurring_expense"`
+	Tags              *[]Tag                    `json:"tags,omitempty"`
 
 	// TransactionType * `expense` - Expense
 	// * `income` - Income
@@ -2273,12 +2172,12 @@ type ExpenseRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency         *Currency3e8Enum    `json:"currency,omitempty"`
-	Description      string              `json:"description"`
-	ExpenseDate      *openapi_types.Date `json:"expense_date,omitempty"`
-	IsIncome         *bool               `json:"is_income,omitempty"`
-	RecurringExpense *string             `json:"recurring_expense"`
-	TagIds           *[]string           `json:"tag_ids,omitempty"`
+	Currency         *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Description      string                    `json:"description"`
+	ExpenseDate      *openapi_types.Date       `json:"expense_date,omitempty"`
+	IsIncome         *bool                     `json:"is_income,omitempty"`
+	RecurringExpense *string                   `json:"recurring_expense"`
+	TagIds           *[]string                 `json:"tag_ids,omitempty"`
 
 	// TransactionType * `expense` - Expense
 	// * `income` - Income
@@ -2316,34 +2215,19 @@ type ExposureWatch struct {
 // * `theme` - Theme
 type ExposureWatchKindEnum string
 
+// ForeignCurrencyTargetEnum * `primary` - Primary currency
+// * `secondary` - Secondary currency
+type ForeignCurrencyTargetEnum string
+
 // FrequencyDceEnum * `monthly` - Monthly
 // * `yearly` - Yearly
 type FrequencyDceEnum string
 
-// FromCurrencyEnum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type FromCurrencyEnum string
-
 // HoldingAsset Stable external asset shape; internal provider metadata is deliberately omitted.
 type HoldingAsset struct {
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
 	// AssetType * `checking` - Checking
 	// * `savings` - Savings
 	// * `brokerage` - Brokerage
@@ -2386,20 +2270,20 @@ type HoldingAsset struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency               *Currency3e8Enum `json:"currency,omitempty"`
-	CurrentValue           *string          `json:"current_value,omitempty"`
-	ExcludeFromProjections *bool            `json:"exclude_from_projections,omitempty"`
-	Id                     *string          `json:"id,omitempty"`
-	Institution            *string          `json:"institution,omitempty"`
-	Irr                    *float64         `json:"irr"`
-	IsLiability            *bool            `json:"is_liability,omitempty"`
-	LastPriceUpdate        *time.Time       `json:"last_price_update"`
-	LinkedAccount          *LinkedAccount   `json:"linked_account"`
-	Name                   string           `json:"name"`
-	Notes                  *string          `json:"notes,omitempty"`
-	PricePerUnit           *string          `json:"price_per_unit"`
-	Quantity               *string          `json:"quantity"`
-	TickerSymbol           *string          `json:"ticker_symbol"`
+	Currency               *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentValue           *string                   `json:"current_value,omitempty"`
+	ExcludeFromProjections *bool                     `json:"exclude_from_projections,omitempty"`
+	Id                     *string                   `json:"id,omitempty"`
+	Institution            *string                   `json:"institution,omitempty"`
+	Irr                    *float64                  `json:"irr"`
+	IsLiability            *bool                     `json:"is_liability,omitempty"`
+	LastPriceUpdate        *time.Time                `json:"last_price_update"`
+	LinkedAccount          *LinkedAccount            `json:"linked_account"`
+	Name                   string                    `json:"name"`
+	Notes                  *string                   `json:"notes,omitempty"`
+	PricePerUnit           *string                   `json:"price_per_unit"`
+	Quantity               *string                   `json:"quantity"`
+	TickerSymbol           *string                   `json:"ticker_symbol"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -2429,7 +2313,8 @@ type HouseholdMember struct {
 	// * `admin` - Admin
 	// * `editor` - Editor
 	// * `viewer` - Viewer
-	Role HouseholdMemberRoleEnum `json:"role"`
+	Role        HouseholdMemberRoleEnum `json:"role"`
+	SuspendedAt *time.Time              `json:"suspended_at,omitempty"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -2477,15 +2362,19 @@ type HouseholdRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency         *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji                   *string                 `json:"emoji,omitempty"`
-	FirstAccountableDate    *openapi_types.Date     `json:"first_accountable_date"`
-	Name                    string                  `json:"name"`
-	UseBuiltinCategoryRules *bool                   `json:"use_builtin_category_rules,omitempty"`
+	DisplayCurrency         *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji                   *string                   `json:"emoji,omitempty"`
+	FirstAccountableDate    *openapi_types.Date       `json:"first_accountable_date"`
+	Name                    string                    `json:"name"`
+	UseBuiltinCategoryRules *bool                     `json:"use_builtin_category_rules,omitempty"`
 }
 
 // HouseholdWithRole defines model for HouseholdWithRole.
 type HouseholdWithRole struct {
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt      *time.Time `json:"archived_at"`
+	BetaAccessUntil *time.Time `json:"beta_access_until,omitempty"`
+
 	// CreatedAt Timestamp when this object was created
 	CreatedAt                 *time.Time         `json:"created_at,omitempty"`
 	DefaultAccountsByCurrency *map[string]string `json:"default_accounts_by_currency,omitempty"`
@@ -2510,7 +2399,7 @@ type HouseholdWithRole struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency      *DisplayCurrency3e8Enum    `json:"display_currency,omitempty"`
+	DisplayCurrency      *DashboardCurrency3e8Enum  `json:"display_currency,omitempty"`
 	Emoji                *string                    `json:"emoji,omitempty"`
 	FirstAccountableDate *openapi_types.Date        `json:"first_accountable_date"`
 	Id                   *string                    `json:"id,omitempty"`
@@ -2560,17 +2449,19 @@ type InstallmentCreateRequestRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency     Currency3e8Enum    `json:"currency"`
-	Description  string             `json:"description"`
-	ExpenseDate  openapi_types.Date `json:"expense_date"`
-	Installments int                `json:"installments"`
-	TagIds       *[]string          `json:"tag_ids,omitempty"`
+	Currency     DashboardCurrency3e8Enum `json:"currency"`
+	Description  string                   `json:"description"`
+	ExpenseDate  openapi_types.Date       `json:"expense_date"`
+	Installments int                      `json:"installments"`
+	TagIds       *[]string                `json:"tag_ids,omitempty"`
 }
 
 // InstallmentPlan defines model for InstallmentPlan.
 type InstallmentPlan struct {
-	Account       *string `json:"account"`
-	AccountName   *string `json:"account_name,omitempty"`
+	Account     *string `json:"account"`
+	AccountName *string `json:"account_name,omitempty"`
+
+	// Amount Base purchase amount used to split cuotas without individual overrides.
 	Amount        *string `json:"amount,omitempty"`
 	Category      *string `json:"category"`
 	CategoryEmoji *string `json:"category_emoji,omitempty"`
@@ -2579,16 +2470,19 @@ type InstallmentPlan struct {
 	Count         *int    `json:"count,omitempty"`
 
 	// CreatedAt Timestamp when this object was created
-	CreatedAt   *time.Time          `json:"created_at,omitempty"`
-	CreatedBy   *string             `json:"created_by"`
-	Currency    *Currency3e8Enum    `json:"currency,omitempty"`
-	Description *string             `json:"description,omitempty"`
-	Household   *string             `json:"household,omitempty"`
-	Id          *string             `json:"id,omitempty"`
-	IsActive    *bool               `json:"is_active,omitempty"`
-	Schedule    *string             `json:"schedule,omitempty"`
-	StartDate   *openapi_types.Date `json:"start_date,omitempty"`
-	Tags        *[]Tag              `json:"tags,omitempty"`
+	CreatedAt   *time.Time                `json:"created_at,omitempty"`
+	CreatedBy   *string                   `json:"created_by"`
+	Currency    *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Description *string                   `json:"description,omitempty"`
+
+	// EffectiveTotal Recorded amounts plus pending installments in the plan currency, converted at each transaction date. Excludes removed cuotas. Null if a required exchange rate is unavailable.
+	EffectiveTotal *string             `json:"effective_total"`
+	Household      *string             `json:"household,omitempty"`
+	Id             *string             `json:"id,omitempty"`
+	IsActive       *bool               `json:"is_active,omitempty"`
+	Schedule       *string             `json:"schedule,omitempty"`
+	StartDate      *openapi_types.Date `json:"start_date,omitempty"`
+	Tags           *[]Tag              `json:"tags,omitempty"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -2606,6 +2500,10 @@ type LinkedAccount struct {
 	Id   string `json:"id"`
 	Name string `json:"name"`
 }
+
+// ModeEnum * `existing` - existing
+// * `create` - create
+type ModeEnum string
 
 // NetWorthPoint defines model for NetWorthPoint.
 type NetWorthPoint struct {
@@ -2640,6 +2538,25 @@ type NetWorthSeries struct {
 	Currency Currency595Enum `json:"currency"`
 	Series   []NetWorthPoint `json:"series"`
 }
+
+// NetworkEnum * “ - Unspecified
+// * `visa` - Visa
+// * `mastercard` - Mastercard
+// * `american-express` - American Express
+// * `maestro` - Maestro
+// * `diners-club` - Diners Club
+// * `discover` - Discover
+// * `jcb` - JCB
+// * `union-pay` - UnionPay
+// * `eftpos` - eftpos
+// * `alipay` - Alipay
+// * `paypal` - PayPal
+// * `apple-pay` - Apple Pay
+// * `google-pay` - Google Pay
+// * `amazon-pay` - Amazon Pay
+// * `shop-pay` - Shop Pay
+// * `bitcoin` - Bitcoin
+type NetworkEnum string
 
 // NullEnum defines model for NullEnum.
 type NullEnum = interface{}
@@ -2705,11 +2622,11 @@ type PatchedAssetValueHistoryRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency *Currency3e8Enum    `json:"currency,omitempty"`
-	Date     *openapi_types.Date `json:"date,omitempty"`
-	Notes    *string             `json:"notes,omitempty"`
-	Quantity *string             `json:"quantity"`
-	Value    *string             `json:"value,omitempty"`
+	Currency *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Date     *openapi_types.Date       `json:"date,omitempty"`
+	Notes    *string                   `json:"notes,omitempty"`
+	Quantity *string                   `json:"quantity"`
+	Value    *string                   `json:"value,omitempty"`
 }
 
 // PatchedBucketListRequest defines model for PatchedBucketListRequest.
@@ -2751,8 +2668,8 @@ type PatchedCategoryBudgetRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency *Currency3e8Enum `json:"currency,omitempty"`
-	Month    *int             `json:"month"`
+	Currency *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Month    *int                      `json:"month"`
 
 	// Scope * `monthly` - Recurring monthly
 	// * `yearly` - Recurring yearly
@@ -2818,12 +2735,12 @@ type PatchedExpenseRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency         *Currency3e8Enum    `json:"currency,omitempty"`
-	Description      *string             `json:"description,omitempty"`
-	ExpenseDate      *openapi_types.Date `json:"expense_date,omitempty"`
-	IsIncome         *bool               `json:"is_income,omitempty"`
-	RecurringExpense *string             `json:"recurring_expense"`
-	TagIds           *[]string           `json:"tag_ids,omitempty"`
+	Currency         *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	Description      *string                   `json:"description,omitempty"`
+	ExpenseDate      *openapi_types.Date       `json:"expense_date,omitempty"`
+	IsIncome         *bool                     `json:"is_income,omitempty"`
+	RecurringExpense *string                   `json:"recurring_expense"`
+	TagIds           *[]string                 `json:"tag_ids,omitempty"`
 
 	// TransactionType * `expense` - Expense
 	// * `income` - Income
@@ -2856,18 +2773,21 @@ type PatchedHouseholdRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency         *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji                   *string                 `json:"emoji,omitempty"`
-	FirstAccountableDate    *openapi_types.Date     `json:"first_accountable_date"`
-	Name                    *string                 `json:"name,omitempty"`
-	UseBuiltinCategoryRules *bool                   `json:"use_builtin_category_rules,omitempty"`
+	DisplayCurrency         *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji                   *string                   `json:"emoji,omitempty"`
+	FirstAccountableDate    *openapi_types.Date       `json:"first_accountable_date"`
+	Name                    *string                   `json:"name,omitempty"`
+	UseBuiltinCategoryRules *bool                     `json:"use_builtin_category_rules,omitempty"`
 }
 
 // PatchedInstallmentPlanUpdateRequest Body for PATCH /households/<hh>/installment-plans/<id>/.
 //
-// “amount“ is the purchase TOTAL, exactly as on create — never a cuota's
-// share. The form relabels the field for this reason; sending a cuota amount
-// here would silently divide the purchase by the count.
+// “amount“ is the BASE purchase amount, exactly as on create — never a
+// cuota's share or the effective total. Individual cuota overrides survive
+// changes to that base. New shares are converted into each recorded cuota's
+// native currency at its date. Re-sending the unchanged plan currency does
+// not change individual currencies; changing it explicitly redenominates the
+// purchase and re-splits its amounts in that new currency.
 //
 // Partial: only the keys present are applied. “count“ and “start_date“ are
 // deliberately absent — changing how many cuotas exist, or when they fall, is
@@ -2912,10 +2832,10 @@ type PatchedPortfolioListRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji           *string                 `json:"emoji,omitempty"`
-	IsDefault       *bool                   `json:"is_default,omitempty"`
-	Name            *string                 `json:"name,omitempty"`
+	DisplayCurrency *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji           *string                   `json:"emoji,omitempty"`
+	IsDefault       *bool                     `json:"is_default,omitempty"`
+	Name            *string                   `json:"name,omitempty"`
 }
 
 // PatchedProjectionRuleRequest defines model for PatchedProjectionRuleRequest.
@@ -3032,21 +2952,26 @@ type PatchedPublicAssetRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency               *Currency3e8Enum `json:"currency,omitempty"`
-	CurrentValue           *string          `json:"current_value,omitempty"`
-	ExcludeFromProjections *bool            `json:"exclude_from_projections,omitempty"`
-	Institution            *string          `json:"institution,omitempty"`
-	IsLiability            *bool            `json:"is_liability,omitempty"`
-	LastPriceUpdate        *time.Time       `json:"last_price_update"`
-	Name                   *string          `json:"name,omitempty"`
-	Notes                  *string          `json:"notes,omitempty"`
-	PricePerUnit           *string          `json:"price_per_unit"`
-	Quantity               *string          `json:"quantity"`
-	TickerSymbol           *string          `json:"ticker_symbol"`
+	Currency               *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentValue           *string                   `json:"current_value,omitempty"`
+	ExcludeFromProjections *bool                     `json:"exclude_from_projections,omitempty"`
+	Institution            *string                   `json:"institution,omitempty"`
+	IsLiability            *bool                     `json:"is_liability,omitempty"`
+	LastPriceUpdate        *time.Time                `json:"last_price_update"`
+	Name                   *string                   `json:"name,omitempty"`
+	Notes                  *string                   `json:"notes,omitempty"`
+	PricePerUnit           *string                   `json:"price_per_unit"`
+	Quantity               *string                   `json:"quantity"`
+	TickerSymbol           *string                   `json:"ticker_symbol"`
 }
 
 // PatchedPublicCategoryRequest defines model for PatchedPublicCategoryRequest.
 type PatchedPublicCategoryRequest struct {
+	// AppliesTo * `all` - All
+	// * `expense` - Expenses
+	// * `income` - Income
+	AppliesTo *AppliesToEnum `json:"applies_to,omitempty"`
+
 	// BudgetAmount Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	BudgetAmount *string `json:"budget_amount"`
 
@@ -3072,17 +2997,18 @@ type PatchedPublicCategoryRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	BudgetCurrency *BudgetCurrencyEnum `json:"budget_currency,omitempty"`
+	BudgetCurrency *DashboardCurrency3e8Enum `json:"budget_currency,omitempty"`
 
 	// BudgetPeriod Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	//
 	// * `monthly` - Monthly
 	// * `yearly` - Yearly
-	BudgetPeriod *BudgetPeriodEnum `json:"budget_period,omitempty"`
-	Emoji        *string           `json:"emoji,omitempty"`
-	Name         *string           `json:"name,omitempty"`
-	Parent       *string           `json:"parent"`
-	SortOrder    *int              `json:"sort_order,omitempty"`
+	BudgetPeriod   *BudgetPeriodEnum `json:"budget_period,omitempty"`
+	DefaultAccount *string           `json:"default_account"`
+	Emoji          *string           `json:"emoji,omitempty"`
+	Name           *string           `json:"name,omitempty"`
+	Parent         *string           `json:"parent"`
+	SortOrder      *int              `json:"sort_order,omitempty"`
 }
 
 // PatchedPublicFinancialInstitutionRequest defines model for PatchedPublicFinancialInstitutionRequest.
@@ -3120,7 +3046,7 @@ type PatchedRecurringExpenseRequest struct {
 
 	// CreationMode * `auto` - Auto
 	// * `confirm` - Confirm
-	CreationMode *CreationModeEnum `json:"creation_mode,omitempty"`
+	CreationMode *RecurringExpenseCreationModeEnum `json:"creation_mode,omitempty"`
 
 	// Currency * `UYU` - Uruguayan Peso
 	// * `USD` - US Dollar
@@ -3142,10 +3068,10 @@ type PatchedRecurringExpenseRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency           *Currency3e8Enum `json:"currency,omitempty"`
-	DayOfMonth         *int             `json:"day_of_month,omitempty"`
-	Description        *string          `json:"description,omitempty"`
-	DestinationAccount *string          `json:"destination_account"`
+	Currency           *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	DayOfMonth         *int                      `json:"day_of_month,omitempty"`
+	Description        *string                   `json:"description,omitempty"`
+	DestinationAccount *string                   `json:"destination_account"`
 
 	// Frequency * `monthly` - Monthly
 	// * `yearly` - Yearly
@@ -3215,7 +3141,7 @@ type PlannedBudgetRecurring struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency Currency3e8Enum `json:"currency"`
+	Currency DashboardCurrency3e8Enum `json:"currency"`
 
 	// Scope * `monthly` - monthly
 	// * `yearly` - yearly
@@ -3252,10 +3178,10 @@ type PlannedBudgets struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency DisplayCurrency3e8Enum `json:"display_currency"`
-	Totals          PlannedBudgetTotals    `json:"totals"`
-	Unconverted     *UnconvertedCurrencies `json:"unconverted"`
-	Year            int                    `json:"year"`
+	DisplayCurrency DashboardCurrency3e8Enum `json:"display_currency"`
+	Totals          PlannedBudgetTotals      `json:"totals"`
+	Unconverted     *UnconvertedCurrencies   `json:"unconverted"`
+	Year            int                      `json:"year"`
 }
 
 // PortfolioHoldings defines model for PortfolioHoldings.
@@ -3274,6 +3200,9 @@ type PortfolioHoldings struct {
 // list doesn't fire one share query per row. Without it we fall back to a
 // per-object lookup, which keeps ad-hoc serialization correct.
 type PortfolioList struct {
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
 	// CreatedAt Timestamp when this object was created
 	CreatedAt *time.Time `json:"created_at,omitempty"`
 
@@ -3297,13 +3226,13 @@ type PortfolioList struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji           *string                 `json:"emoji,omitempty"`
-	Id              *string                 `json:"id,omitempty"`
-	IsDefault       *bool                   `json:"is_default,omitempty"`
-	Name            string                  `json:"name"`
-	Owner           *string                 `json:"owner,omitempty"`
-	Permission      *string                 `json:"permission,omitempty"`
+	DisplayCurrency *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji           *string                   `json:"emoji,omitempty"`
+	Id              *string                   `json:"id,omitempty"`
+	IsDefault       *bool                     `json:"is_default,omitempty"`
+	Name            string                    `json:"name"`
+	Owner           *string                   `json:"owner,omitempty"`
+	Permission      *string                   `json:"permission,omitempty"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -3340,14 +3269,15 @@ type PortfolioListRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji           *string                 `json:"emoji,omitempty"`
-	IsDefault       *bool                   `json:"is_default,omitempty"`
-	Name            string                  `json:"name"`
+	DisplayCurrency *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji           *string                   `json:"emoji,omitempty"`
+	IsDefault       *bool                     `json:"is_default,omitempty"`
+	Name            string                    `json:"name"`
 }
 
 // PortfolioTotals defines model for PortfolioTotals.
 type PortfolioTotals struct {
+	Assets  []PortfolioTotalsAsset  `json:"assets"`
 	Buckets []PortfolioTotalsBucket `json:"buckets"`
 
 	// DisplayCurrency * `UYU` - UYU
@@ -3357,6 +3287,12 @@ type PortfolioTotals struct {
 	NetWorth         string                 `json:"net_worth"`
 	TotalAssets      string                 `json:"total_assets"`
 	TotalLiabilities string                 `json:"total_liabilities"`
+}
+
+// PortfolioTotalsAsset defines model for PortfolioTotalsAsset.
+type PortfolioTotalsAsset struct {
+	ConvertedValue *string `json:"converted_value"`
+	Id             string  `json:"id"`
 }
 
 // PortfolioTotalsBucket defines model for PortfolioTotalsBucket.
@@ -3369,7 +3305,7 @@ type PortfolioTotalsBucket struct {
 // Profile Serializer for user profile data.
 type Profile struct {
 	// AvatarUrl URL to user's avatar image
-	AvatarUrl *string `json:"avatar_url"`
+	AvatarUrl *Profile_AvatarUrl `json:"avatar_url"`
 
 	// Country User's country as an ISO 3166-1 alpha-2 code (used to tailor the experience). Blank means we do not know yet: onboarding asks, and the clients stay neutral rather than assuming a market. Defaulting this to UY made every new signup look Uruguayan before they had told us anything.
 	//
@@ -3653,7 +3589,23 @@ type Profile struct {
 
 	// FullName User's full name
 	FullName *string `json:"full_name,omitempty"`
-	Id       *string `json:"id,omitempty"`
+
+	// GuidanceChecklistCollapsed Whether the Getting Started checklist is collapsed
+	GuidanceChecklistCollapsed *bool `json:"guidance_checklist_collapsed,omitempty"`
+
+	// GuidanceCompletionVersion Latest server-verified Getting Started completion acknowledged by the user
+	GuidanceCompletionVersion   *int         `json:"guidance_completion_version,omitempty"`
+	GuidanceDismissedMilestones *interface{} `json:"guidance_dismissed_milestones,omitempty"`
+
+	// GuidanceEnrolled Whether the user explicitly or automatically enrolled in Getting Started
+	GuidanceEnrolled *bool `json:"guidance_enrolled,omitempty"`
+
+	// GuidanceOrientationVersion Latest optional dashboard orientation version finished or skipped
+	GuidanceOrientationVersion *int `json:"guidance_orientation_version,omitempty"`
+
+	// HideAmounts Render every monetary figure as •••• in the clients, so the app can be shown to someone without showing the money. Presentation only: the API still returns real numbers, and this travels between devices.
+	HideAmounts *bool   `json:"hide_amounts,omitempty"`
+	Id          *string `json:"id,omitempty"`
 
 	// OnboardingCompleted Whether the user has completed the onboarding process
 	OnboardingCompleted *bool `json:"onboarding_completed,omitempty"`
@@ -3667,6 +3619,21 @@ type Profile struct {
 	// * `dark` - Dark
 	// * `system` - System
 	PreferredTheme *ProfilePreferredThemeEnum `json:"preferred_theme,omitempty"`
+
+	// PushAssistantReplies Push when Daiku AI answers while the app is closed
+	PushAssistantReplies *bool `json:"push_assistant_replies,omitempty"`
+
+	// PushBudgetAlerts Push when a category budget crosses 80% or 100%
+	PushBudgetAlerts *bool `json:"push_budget_alerts,omitempty"`
+
+	// PushHouseholdActivity Push when another member adds a transaction
+	PushHouseholdActivity *bool `json:"push_household_activity,omitempty"`
+
+	// PushImportReady Push when an import preview is ready to review
+	PushImportReady *bool `json:"push_import_ready,omitempty"`
+
+	// PushRecurringReminders Push a reminder before recurring transactions are due
+	PushRecurringReminders *bool `json:"push_recurring_reminders,omitempty"`
 
 	// RecurringReminderDays How many days before a recurring transaction to send its reminder
 	//
@@ -3707,6 +3674,17 @@ type Profile struct {
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
+}
+
+// ProfileAvatarUrl0 defines model for .
+type ProfileAvatarUrl0 = string
+
+// ProfileAvatarUrl1 defines model for .
+type ProfileAvatarUrl1 = string
+
+// Profile_AvatarUrl URL to user's avatar image
+type Profile_AvatarUrl struct {
+	union json.RawMessage
 }
 
 // Profile_Country User's country as an ISO 3166-1 alpha-2 code (used to tailor the experience). Blank means we do not know yet: onboarding asks, and the clients stay neutral rather than assuming a market. Defaulting this to UY made every new signup look Uruguayan before they had told us anything.
@@ -4229,44 +4207,28 @@ type PublicAccount struct {
 	// * `investment` - Investment
 	// * `other` - Other
 	AccountType *AccountType621Enum `json:"account_type,omitempty"`
-	ArchivedAt  *time.Time          `json:"archived_at"`
+
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
 
 	// CreatedAt Timestamp when this object was created
-	CreatedAt *time.Time `json:"created_at,omitempty"`
-	CreatedBy *string    `json:"created_by"`
-
-	// Currency * `UYU` - Uruguayan Peso
-	// * `USD` - US Dollar
-	// * `EUR` - Euro
-	// * `BRL` - Brazilian Real
-	// * `GBP` - British Pound
-	// * `ARS` - Argentine Peso
-	// * `UI` - Unidad Indexada
-	// * `CLP` - Chilean Peso
-	// * `COP` - Colombian Peso
-	// * `MXN` - Mexican Peso
-	// * `PEN` - Peruvian Sol
-	// * `PYG` - Paraguayan Guaraní
-	// * `BOB` - Bolivian Boliviano
-	// * `VES` - Venezuelan Bolívar Soberano
-	// * `GTQ` - Guatemalan Quetzal
-	// * `HNL` - Honduran Lempira
-	// * `CRC` - Costa Rican Colón
-	// * `NIO` - Nicaraguan Córdoba
-	// * `PAB` - Panamanian Balboa
-	// * `DOP` - Dominican Peso
-	Currency          *Currency3e8Enum    `json:"currency,omitempty"`
-	CurrentBalance    *string             `json:"current_balance"`
-	Emoji             *string             `json:"emoji,omitempty"`
-	Group             *string             `json:"group"`
-	Household         *string             `json:"household,omitempty"`
-	Id                *string             `json:"id,omitempty"`
-	Institution       *string             `json:"institution"`
-	InstitutionDetail *InstitutionSummary `json:"institution_detail"`
-	IsDefault         *bool               `json:"is_default,omitempty"`
-	Name              string              `json:"name"`
-	OpeningBalance    *string             `json:"opening_balance,omitempty"`
-	SortOrder         *int                `json:"sort_order,omitempty"`
+	CreatedAt         *time.Time                `json:"created_at,omitempty"`
+	CreatedBy         *string                   `json:"created_by"`
+	CreditCard        *string                   `json:"credit_card"`
+	CreditCardDetail  *CreditCardSummary        `json:"credit_card_detail"`
+	Currency          *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentBalance    *string                   `json:"current_balance"`
+	Emoji             *string                   `json:"emoji,omitempty"`
+	Group             *string                   `json:"group"`
+	Household         *string                   `json:"household,omitempty"`
+	Id                *string                   `json:"id,omitempty"`
+	Institution       *string                   `json:"institution"`
+	InstitutionDetail *InstitutionSummary       `json:"institution_detail"`
+	IsDefault         *bool                     `json:"is_default,omitempty"`
+	IsSample          *bool                     `json:"is_sample,omitempty"`
+	Name              string                    `json:"name"`
+	OpeningBalance    *string                   `json:"opening_balance,omitempty"`
+	SortOrder         *int                      `json:"sort_order,omitempty"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -4349,6 +4311,9 @@ type PublicAccountWriteRequest struct {
 
 // PublicAsset Stable external asset shape; internal provider metadata is deliberately omitted.
 type PublicAsset struct {
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
 	// AssetType * `checking` - Checking
 	// * `savings` - Savings
 	// * `brokerage` - Brokerage
@@ -4390,19 +4355,19 @@ type PublicAsset struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency               *Currency3e8Enum `json:"currency,omitempty"`
-	CurrentValue           *string          `json:"current_value,omitempty"`
-	ExcludeFromProjections *bool            `json:"exclude_from_projections,omitempty"`
-	Id                     *string          `json:"id,omitempty"`
-	Institution            *string          `json:"institution,omitempty"`
-	IsLiability            *bool            `json:"is_liability,omitempty"`
-	LastPriceUpdate        *time.Time       `json:"last_price_update"`
-	LinkedAccount          *LinkedAccount   `json:"linked_account"`
-	Name                   string           `json:"name"`
-	Notes                  *string          `json:"notes,omitempty"`
-	PricePerUnit           *string          `json:"price_per_unit"`
-	Quantity               *string          `json:"quantity"`
-	TickerSymbol           *string          `json:"ticker_symbol"`
+	Currency               *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentValue           *string                   `json:"current_value,omitempty"`
+	ExcludeFromProjections *bool                     `json:"exclude_from_projections,omitempty"`
+	Id                     *string                   `json:"id,omitempty"`
+	Institution            *string                   `json:"institution,omitempty"`
+	IsLiability            *bool                     `json:"is_liability,omitempty"`
+	LastPriceUpdate        *time.Time                `json:"last_price_update"`
+	LinkedAccount          *LinkedAccount            `json:"linked_account"`
+	Name                   string                    `json:"name"`
+	Notes                  *string                   `json:"notes,omitempty"`
+	PricePerUnit           *string                   `json:"price_per_unit"`
+	Quantity               *string                   `json:"quantity"`
+	TickerSymbol           *string                   `json:"ticker_symbol"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -4447,17 +4412,17 @@ type PublicAssetRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency               *Currency3e8Enum `json:"currency,omitempty"`
-	CurrentValue           *string          `json:"current_value,omitempty"`
-	ExcludeFromProjections *bool            `json:"exclude_from_projections,omitempty"`
-	Institution            *string          `json:"institution,omitempty"`
-	IsLiability            *bool            `json:"is_liability,omitempty"`
-	LastPriceUpdate        *time.Time       `json:"last_price_update"`
-	Name                   string           `json:"name"`
-	Notes                  *string          `json:"notes,omitempty"`
-	PricePerUnit           *string          `json:"price_per_unit"`
-	Quantity               *string          `json:"quantity"`
-	TickerSymbol           *string          `json:"ticker_symbol"`
+	Currency               *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	CurrentValue           *string                   `json:"current_value,omitempty"`
+	ExcludeFromProjections *bool                     `json:"exclude_from_projections,omitempty"`
+	Institution            *string                   `json:"institution,omitempty"`
+	IsLiability            *bool                     `json:"is_liability,omitempty"`
+	LastPriceUpdate        *time.Time                `json:"last_price_update"`
+	Name                   string                    `json:"name"`
+	Notes                  *string                   `json:"notes,omitempty"`
+	PricePerUnit           *string                   `json:"price_per_unit"`
+	Quantity               *string                   `json:"quantity"`
+	TickerSymbol           *string                   `json:"ticker_symbol"`
 }
 
 // PublicBucket defines model for PublicBucket.
@@ -4486,6 +4451,14 @@ type PublicBucket struct {
 
 // PublicCategory defines model for PublicCategory.
 type PublicCategory struct {
+	// AppliesTo * `all` - All
+	// * `expense` - Expenses
+	// * `income` - Income
+	AppliesTo *AppliesToEnum `json:"applies_to,omitempty"`
+
+	// ArchivedAt Timestamp when this object was archived; null while active
+	ArchivedAt *time.Time `json:"archived_at"`
+
 	// BudgetAmount Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	BudgetAmount *string `json:"budget_amount"`
 
@@ -4511,7 +4484,7 @@ type PublicCategory struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	BudgetCurrency *BudgetCurrencyEnum `json:"budget_currency,omitempty"`
+	BudgetCurrency *DashboardCurrency3e8Enum `json:"budget_currency,omitempty"`
 
 	// BudgetPeriod Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	//
@@ -4523,6 +4496,7 @@ type PublicCategory struct {
 	// CreatedAt Timestamp when this object was created
 	CreatedAt       *time.Time        `json:"created_at,omitempty"`
 	CreatedBy       *string           `json:"created_by"`
+	DefaultAccount  *string           `json:"default_account"`
 	Emoji           *string           `json:"emoji,omitempty"`
 	HasMonthBudgets *bool             `json:"has_month_budgets,omitempty"`
 	Household       *string           `json:"household,omitempty"`
@@ -4538,6 +4512,11 @@ type PublicCategory struct {
 
 // PublicCategoryRequest defines model for PublicCategoryRequest.
 type PublicCategoryRequest struct {
+	// AppliesTo * `all` - All
+	// * `expense` - Expenses
+	// * `income` - Income
+	AppliesTo *AppliesToEnum `json:"applies_to,omitempty"`
+
 	// BudgetAmount Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	BudgetAmount *string `json:"budget_amount"`
 
@@ -4563,17 +4542,18 @@ type PublicCategoryRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	BudgetCurrency *BudgetCurrencyEnum `json:"budget_currency,omitempty"`
+	BudgetCurrency *DashboardCurrency3e8Enum `json:"budget_currency,omitempty"`
 
 	// BudgetPeriod Deprecated: reflects the recurring budget only. Use /category-budgets/.
 	//
 	// * `monthly` - Monthly
 	// * `yearly` - Yearly
-	BudgetPeriod *BudgetPeriodEnum `json:"budget_period,omitempty"`
-	Emoji        *string           `json:"emoji,omitempty"`
-	Name         string            `json:"name"`
-	Parent       *string           `json:"parent"`
-	SortOrder    *int              `json:"sort_order,omitempty"`
+	BudgetPeriod   *BudgetPeriodEnum `json:"budget_period,omitempty"`
+	DefaultAccount *string           `json:"default_account"`
+	Emoji          *string           `json:"emoji,omitempty"`
+	Name           string            `json:"name"`
+	Parent         *string           `json:"parent"`
+	SortOrder      *int              `json:"sort_order,omitempty"`
 }
 
 // PublicError defines model for PublicError.
@@ -4656,13 +4636,13 @@ type PublicPortfolio struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	DisplayCurrency *DisplayCurrency3e8Enum `json:"display_currency,omitempty"`
-	Emoji           *string                 `json:"emoji,omitempty"`
-	Id              *string                 `json:"id,omitempty"`
-	IsDefault       *bool                   `json:"is_default,omitempty"`
-	Name            string                  `json:"name"`
-	Owner           *string                 `json:"owner,omitempty"`
-	Permission      *string                 `json:"permission,omitempty"`
+	DisplayCurrency *DashboardCurrency3e8Enum `json:"display_currency,omitempty"`
+	Emoji           *string                   `json:"emoji,omitempty"`
+	Id              *string                   `json:"id,omitempty"`
+	IsDefault       *bool                     `json:"is_default,omitempty"`
+	Name            string                    `json:"name"`
+	Owner           *string                   `json:"owner,omitempty"`
+	Permission      *string                   `json:"permission,omitempty"`
 
 	// UpdatedAt Timestamp when this object was last updated
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
@@ -4715,7 +4695,7 @@ type RecurringExpense struct {
 
 	// CreationMode * `auto` - Auto
 	// * `confirm` - Confirm
-	CreationMode *CreationModeEnum `json:"creation_mode,omitempty"`
+	CreationMode *RecurringExpenseCreationModeEnum `json:"creation_mode,omitempty"`
 
 	// Currency * `UYU` - Uruguayan Peso
 	// * `USD` - US Dollar
@@ -4737,11 +4717,11 @@ type RecurringExpense struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency               *Currency3e8Enum `json:"currency,omitempty"`
-	DayOfMonth             int              `json:"day_of_month"`
-	Description            string           `json:"description"`
-	DestinationAccount     *string          `json:"destination_account"`
-	DestinationAccountName *string          `json:"destination_account_name,omitempty"`
+	Currency               *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	DayOfMonth             int                       `json:"day_of_month"`
+	Description            string                    `json:"description"`
+	DestinationAccount     *string                   `json:"destination_account"`
+	DestinationAccountName *string                   `json:"destination_account_name,omitempty"`
 
 	// Frequency * `monthly` - Monthly
 	// * `yearly` - Yearly
@@ -4763,6 +4743,10 @@ type RecurringExpense struct {
 	UpdatedAt *time.Time `json:"updated_at,omitempty"`
 }
 
+// RecurringExpenseCreationModeEnum * `auto` - Auto
+// * `confirm` - Confirm
+type RecurringExpenseCreationModeEnum string
+
 // RecurringExpenseRequest Adds read-only “brand_name“ / “brand_logo_url“ to a serializer.
 //
 // Set “brand_source“ when the description does not live on the serialized
@@ -4780,7 +4764,7 @@ type RecurringExpenseRequest struct {
 
 	// CreationMode * `auto` - Auto
 	// * `confirm` - Confirm
-	CreationMode *CreationModeEnum `json:"creation_mode,omitempty"`
+	CreationMode *RecurringExpenseCreationModeEnum `json:"creation_mode,omitempty"`
 
 	// Currency * `UYU` - Uruguayan Peso
 	// * `USD` - US Dollar
@@ -4802,10 +4786,10 @@ type RecurringExpenseRequest struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency           *Currency3e8Enum `json:"currency,omitempty"`
-	DayOfMonth         int              `json:"day_of_month"`
-	Description        string           `json:"description"`
-	DestinationAccount *string          `json:"destination_account"`
+	Currency           *DashboardCurrency3e8Enum `json:"currency,omitempty"`
+	DayOfMonth         int                       `json:"day_of_month"`
+	Description        string                    `json:"description"`
+	DestinationAccount *string                   `json:"destination_account"`
 
 	// Frequency * `monthly` - Monthly
 	// * `yearly` - Yearly
@@ -4842,7 +4826,7 @@ type RecurringOccurrence struct {
 
 	// CreatedAt Timestamp when this object was created
 	CreatedAt              *time.Time                     `json:"created_at,omitempty"`
-	Currency               *Currency3e8Enum               `json:"currency,omitempty"`
+	Currency               *DashboardCurrency3e8Enum      `json:"currency,omitempty"`
 	Description            *string                        `json:"description,omitempty"`
 	DestinationAccountName *string                        `json:"destination_account_name,omitempty"`
 	DueDate                *openapi_types.Date            `json:"due_date,omitempty"`
@@ -4981,6 +4965,10 @@ type Scope625Enum string
 // * `month` - month
 type Scope6feEnum string
 
+// Side071Enum * `cash_in` - cash_in
+// * `cash_out` - cash_out
+type Side071Enum string
+
 // Status1d1Enum * `ok` - ok
 // * `warning` - warning
 // * `over` - over
@@ -5007,28 +4995,6 @@ type Tag struct {
 // * `vehicles` - vehicles
 // * `other` - other
 type TargetBucketTypeEnum string
-
-// ToCurrencyEnum * `UYU` - Uruguayan Peso
-// * `USD` - US Dollar
-// * `EUR` - Euro
-// * `BRL` - Brazilian Real
-// * `GBP` - British Pound
-// * `ARS` - Argentine Peso
-// * `UI` - Unidad Indexada
-// * `CLP` - Chilean Peso
-// * `COP` - Colombian Peso
-// * `MXN` - Mexican Peso
-// * `PEN` - Peruvian Sol
-// * `PYG` - Paraguayan Guaraní
-// * `BOB` - Bolivian Boliviano
-// * `VES` - Venezuelan Bolívar Soberano
-// * `GTQ` - Guatemalan Quetzal
-// * `HNL` - Honduran Lempira
-// * `CRC` - Costa Rican Colón
-// * `NIO` - Nicaraguan Córdoba
-// * `PAB` - Panamanian Balboa
-// * `DOP` - Dominican Peso
-type ToCurrencyEnum string
 
 // TransferConvertRequestRequest defines model for TransferConvertRequestRequest.
 type TransferConvertRequestRequest struct {
@@ -5073,7 +5039,7 @@ type TransferPeer struct {
 	// * `NIO` - Nicaraguan Córdoba
 	// * `PAB` - Panamanian Balboa
 	// * `DOP` - Dominican Peso
-	Currency Currency3e8Enum `json:"currency"`
+	Currency DashboardCurrency3e8Enum `json:"currency"`
 }
 
 // TransferResponse defines model for TransferResponse.
@@ -5113,8 +5079,10 @@ type User struct {
 	DateJoined *time.Time `json:"date_joined,omitempty"`
 
 	// Email User's email address (used for authentication)
-	Email openapi_types.Email `json:"email"`
-	Id    *string             `json:"id,omitempty"`
+	Email                      openapi_types.Email `json:"email"`
+	EmailVerificationRequested *bool               `json:"email_verification_requested,omitempty"`
+	EmailVerifiedAt            *time.Time          `json:"email_verified_at"`
+	Id                         *string             `json:"id,omitempty"`
 
 	// IsActive Designates whether this user should be treated as active. Unselect this instead of deleting accounts.
 	IsActive *bool    `json:"is_active,omitempty"`
@@ -5125,11 +5093,50 @@ type User struct {
 // * `redacted` - redacted
 type VisibilityEnum string
 
+// DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams defines parameters for DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet.
+type DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams struct {
+	// Q Search transaction descriptions.
+	Q    *string                                                      `form:"q,omitempty" json:"q,omitempty"`
+	Side DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide `form:"side" json:"side"`
+}
+
+// DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide defines parameters for DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet.
+type DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParamsSide string
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams defines parameters for DaikuAssetsIdCashflowsCfPkTransactionLinkDelete.
+type DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams struct {
+	Side DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide `form:"side" json:"side"`
+}
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide defines parameters for DaikuAssetsIdCashflowsCfPkTransactionLinkDelete.
+type DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParamsSide string
+
+// DaikuBucketsBucketPkAssetsGetParams defines parameters for DaikuBucketsBucketPkAssetsGet.
+type DaikuBucketsBucketPkAssetsGetParams struct {
+	// Archived Default: active records. `true`: archived only; `all`: both.
+	Archived *DaikuBucketsBucketPkAssetsGetParamsArchived `form:"archived,omitempty" json:"archived,omitempty"`
+}
+
+// DaikuBucketsBucketPkAssetsGetParamsArchived defines parameters for DaikuBucketsBucketPkAssetsGet.
+type DaikuBucketsBucketPkAssetsGetParamsArchived string
+
 // DaikuExchangeRatesGetParams defines parameters for DaikuExchangeRatesGet.
 type DaikuExchangeRatesGetParams struct {
 	// Date Optional `YYYY-MM-DD`. Returns the rate matrix for the most recent date on or before this one (weekends/holidays resolve to the prior business day). Omit for the latest available rates.
 	Date *openapi_types.Date `form:"date,omitempty" json:"date,omitempty"`
+
+	// HistoryDays Return daily rates for 1–90 calendar days ending on the latest available date. Cannot be combined with date.
+	HistoryDays *int `form:"history_days,omitempty" json:"history_days,omitempty"`
 }
+
+// DaikuHouseholdsGetParams defines parameters for DaikuHouseholdsGet.
+type DaikuHouseholdsGetParams struct {
+	// Archived Default: active records. `true`: archived only; `all`: both.
+	Archived *DaikuHouseholdsGetParamsArchived `form:"archived,omitempty" json:"archived,omitempty"`
+}
+
+// DaikuHouseholdsGetParamsArchived defines parameters for DaikuHouseholdsGet.
+type DaikuHouseholdsGetParamsArchived string
 
 // DaikuHouseholdsReorderPostJSONBody defines parameters for DaikuHouseholdsReorderPost.
 type DaikuHouseholdsReorderPostJSONBody = []HouseholdReorderItemRequest
@@ -5139,7 +5146,7 @@ type DaikuHouseholdsHouseholdPkAccountGroupsReorderPostJSONBody = []AccountGroup
 
 // DaikuHouseholdsHouseholdPkAccountsGetParams defines parameters for DaikuHouseholdsHouseholdPkAccountsGet.
 type DaikuHouseholdsHouseholdPkAccountsGetParams struct {
-	// Archived Default: active accounts. `true`: archived only; `all`: both.
+	// Archived Default: active records. `true`: archived only; `all`: both.
 	Archived *DaikuHouseholdsHouseholdPkAccountsGetParamsArchived `form:"archived,omitempty" json:"archived,omitempty"`
 }
 
@@ -5174,6 +5181,7 @@ type DaikuHouseholdsHouseholdPkBudgetsSuggestionsGetParamsDisplayCurrency string
 // DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams defines parameters for DaikuHouseholdsHouseholdPkBudgetsSummaryGet.
 type DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams struct {
 	DisplayCurrency *DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrency `form:"display_currency,omitempty" json:"display_currency,omitempty"`
+	IncludeFuture   *DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture   `form:"include_future,omitempty" json:"include_future,omitempty"`
 	Month           *int                                                              `form:"month,omitempty" json:"month,omitempty"`
 	Top             *string                                                           `form:"top,omitempty" json:"top,omitempty"`
 	Year            *int                                                              `form:"year,omitempty" json:"year,omitempty"`
@@ -5181,6 +5189,18 @@ type DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams struct {
 
 // DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrency defines parameters for DaikuHouseholdsHouseholdPkBudgetsSummaryGet.
 type DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsDisplayCurrency string
+
+// DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture defines parameters for DaikuHouseholdsHouseholdPkBudgetsSummaryGet.
+type DaikuHouseholdsHouseholdPkBudgetsSummaryGetParamsIncludeFuture int
+
+// DaikuHouseholdsHouseholdPkCategoriesGetParams defines parameters for DaikuHouseholdsHouseholdPkCategoriesGet.
+type DaikuHouseholdsHouseholdPkCategoriesGetParams struct {
+	// Archived Default: active records. `true`: archived only; `all`: both.
+	Archived *DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived `form:"archived,omitempty" json:"archived,omitempty"`
+}
+
+// DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived defines parameters for DaikuHouseholdsHouseholdPkCategoriesGet.
+type DaikuHouseholdsHouseholdPkCategoriesGetParamsArchived string
 
 // DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONBody defines parameters for DaikuHouseholdsHouseholdPkCategoriesBulkPost.
 type DaikuHouseholdsHouseholdPkCategoriesBulkPostJSONBody = []CategoryRequest
@@ -5217,7 +5237,7 @@ type DaikuHouseholdsHouseholdPkExpensesGetParams struct {
 	// Page Page number. Its presence opts into pagination.
 	Page *int `form:"page,omitempty" json:"page,omitempty"`
 
-	// PageSize Results per page (1–200; default 50).
+	// PageSize Results per page (1–200; default 50). Its presence opts into pagination.
 	PageSize *int `form:"page_size,omitempty" json:"page_size,omitempty"`
 
 	// Paginated Opt into a paged {count,next,previous,results} envelope. Without it (or ?page=) the response is the legacy bare array.
@@ -5261,6 +5281,15 @@ type DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParams struct {
 
 // DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatus defines parameters for DaikuHouseholdsHouseholdPkRecurringOccurrencesGet.
 type DaikuHouseholdsHouseholdPkRecurringOccurrencesGetParamsStatus string
+
+// DaikuPortfoliosGetParams defines parameters for DaikuPortfoliosGet.
+type DaikuPortfoliosGetParams struct {
+	// Archived Default: active records. `true`: archived only; `all`: both.
+	Archived *DaikuPortfoliosGetParamsArchived `form:"archived,omitempty" json:"archived,omitempty"`
+}
+
+// DaikuPortfoliosGetParamsArchived defines parameters for DaikuPortfoliosGet.
+type DaikuPortfoliosGetParamsArchived string
 
 // DaikuPortfoliosExposureWatchesGetParams defines parameters for DaikuPortfoliosExposureWatchesGet.
 type DaikuPortfoliosExposureWatchesGetParams struct {
@@ -5312,6 +5341,12 @@ type DaikuAssetsIdCashflowsPostJSONRequestBody = AssetCashFlowRequest
 
 // DaikuAssetsIdCashflowsCfPkPatchJSONRequestBody defines body for DaikuAssetsIdCashflowsCfPkPatch for application/json ContentType.
 type DaikuAssetsIdCashflowsCfPkPatchJSONRequestBody = PatchedAssetCashFlowRequest
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody defines body for DaikuAssetsIdCashflowsCfPkTransactionLinkPatch for application/json ContentType.
+type DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody = CashFlowLinkCommandRequest
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody defines body for DaikuAssetsIdCashflowsCfPkTransactionLinkPost for application/json ContentType.
+type DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody = CashFlowLinkCommandRequest
 
 // DaikuAssetsIdValueHistoryPostJSONRequestBody defines body for DaikuAssetsIdValueHistoryPost for application/json ContentType.
 type DaikuAssetsIdValueHistoryPostJSONRequestBody = AssetValueHistoryRequest
@@ -5460,22 +5495,22 @@ type DaikuScenariosScenarioPkRulesPostJSONRequestBody = ProjectionRuleRequest
 // DaikuScenariosScenarioPkRulesIdPatchJSONRequestBody defines body for DaikuScenariosScenarioPkRulesIdPatch for application/json ContentType.
 type DaikuScenariosScenarioPkRulesIdPatchJSONRequestBody = PatchedProjectionRuleRequest
 
-// AsCashInCurrencyEnum returns the union data inside the AssetCashFlow_CashInCurrency as a CashInCurrencyEnum
-func (t AssetCashFlow_CashInCurrency) AsCashInCurrencyEnum() (CashInCurrencyEnum, error) {
-	var body CashInCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the AssetCashFlow_CashInCurrency as a DashboardCurrency3e8Enum
+func (t AssetCashFlow_CashInCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashInCurrencyEnum overwrites any union data inside the AssetCashFlow_CashInCurrency as the provided CashInCurrencyEnum
-func (t *AssetCashFlow_CashInCurrency) FromCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the AssetCashFlow_CashInCurrency as the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlow_CashInCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashInCurrencyEnum performs a merge with any union data inside the AssetCashFlow_CashInCurrency, using the provided CashInCurrencyEnum
-func (t *AssetCashFlow_CashInCurrency) MergeCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the AssetCashFlow_CashInCurrency, using the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlow_CashInCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -5548,22 +5583,22 @@ func (t *AssetCashFlow_CashInCurrency) UnmarshalJSON(b []byte) error {
 	return err
 }
 
-// AsCashOutCurrencyEnum returns the union data inside the AssetCashFlow_CashOutCurrency as a CashOutCurrencyEnum
-func (t AssetCashFlow_CashOutCurrency) AsCashOutCurrencyEnum() (CashOutCurrencyEnum, error) {
-	var body CashOutCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the AssetCashFlow_CashOutCurrency as a DashboardCurrency3e8Enum
+func (t AssetCashFlow_CashOutCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashOutCurrencyEnum overwrites any union data inside the AssetCashFlow_CashOutCurrency as the provided CashOutCurrencyEnum
-func (t *AssetCashFlow_CashOutCurrency) FromCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the AssetCashFlow_CashOutCurrency as the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlow_CashOutCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashOutCurrencyEnum performs a merge with any union data inside the AssetCashFlow_CashOutCurrency, using the provided CashOutCurrencyEnum
-func (t *AssetCashFlow_CashOutCurrency) MergeCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the AssetCashFlow_CashOutCurrency, using the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlow_CashOutCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -5636,22 +5671,22 @@ func (t *AssetCashFlow_CashOutCurrency) UnmarshalJSON(b []byte) error {
 	return err
 }
 
-// AsCashInCurrencyEnum returns the union data inside the AssetCashFlowRequest_CashInCurrency as a CashInCurrencyEnum
-func (t AssetCashFlowRequest_CashInCurrency) AsCashInCurrencyEnum() (CashInCurrencyEnum, error) {
-	var body CashInCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the AssetCashFlowRequest_CashInCurrency as a DashboardCurrency3e8Enum
+func (t AssetCashFlowRequest_CashInCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashInCurrencyEnum overwrites any union data inside the AssetCashFlowRequest_CashInCurrency as the provided CashInCurrencyEnum
-func (t *AssetCashFlowRequest_CashInCurrency) FromCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the AssetCashFlowRequest_CashInCurrency as the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlowRequest_CashInCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashInCurrencyEnum performs a merge with any union data inside the AssetCashFlowRequest_CashInCurrency, using the provided CashInCurrencyEnum
-func (t *AssetCashFlowRequest_CashInCurrency) MergeCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the AssetCashFlowRequest_CashInCurrency, using the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlowRequest_CashInCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -5724,22 +5759,22 @@ func (t *AssetCashFlowRequest_CashInCurrency) UnmarshalJSON(b []byte) error {
 	return err
 }
 
-// AsCashOutCurrencyEnum returns the union data inside the AssetCashFlowRequest_CashOutCurrency as a CashOutCurrencyEnum
-func (t AssetCashFlowRequest_CashOutCurrency) AsCashOutCurrencyEnum() (CashOutCurrencyEnum, error) {
-	var body CashOutCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the AssetCashFlowRequest_CashOutCurrency as a DashboardCurrency3e8Enum
+func (t AssetCashFlowRequest_CashOutCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashOutCurrencyEnum overwrites any union data inside the AssetCashFlowRequest_CashOutCurrency as the provided CashOutCurrencyEnum
-func (t *AssetCashFlowRequest_CashOutCurrency) FromCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the AssetCashFlowRequest_CashOutCurrency as the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlowRequest_CashOutCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashOutCurrencyEnum performs a merge with any union data inside the AssetCashFlowRequest_CashOutCurrency, using the provided CashOutCurrencyEnum
-func (t *AssetCashFlowRequest_CashOutCurrency) MergeCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the AssetCashFlowRequest_CashOutCurrency, using the provided DashboardCurrency3e8Enum
+func (t *AssetCashFlowRequest_CashOutCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -5874,6 +5909,68 @@ func (t *BudgetSummary_PaceStatus) UnmarshalJSON(b []byte) error {
 	return err
 }
 
+// AsNetworkEnum returns the union data inside the CreditCardSummary_Network as a NetworkEnum
+func (t CreditCardSummary_Network) AsNetworkEnum() (NetworkEnum, error) {
+	var body NetworkEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromNetworkEnum overwrites any union data inside the CreditCardSummary_Network as the provided NetworkEnum
+func (t *CreditCardSummary_Network) FromNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeNetworkEnum performs a merge with any union data inside the CreditCardSummary_Network, using the provided NetworkEnum
+func (t *CreditCardSummary_Network) MergeNetworkEnum(v NetworkEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsBlankEnum returns the union data inside the CreditCardSummary_Network as a BlankEnum
+func (t CreditCardSummary_Network) AsBlankEnum() (BlankEnum, error) {
+	var body BlankEnum
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromBlankEnum overwrites any union data inside the CreditCardSummary_Network as the provided BlankEnum
+func (t *CreditCardSummary_Network) FromBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeBlankEnum performs a merge with any union data inside the CreditCardSummary_Network, using the provided BlankEnum
+func (t *CreditCardSummary_Network) MergeBlankEnum(v BlankEnum) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t CreditCardSummary_Network) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *CreditCardSummary_Network) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
 // AsExpenseListResponse0 returns the union data inside the ExpenseListResponse as a ExpenseListResponse0
 func (t ExpenseListResponse) AsExpenseListResponse0() (ExpenseListResponse0, error) {
 	var body ExpenseListResponse0
@@ -5936,22 +6033,22 @@ func (t *ExpenseListResponse) UnmarshalJSON(b []byte) error {
 	return err
 }
 
-// AsCashInCurrencyEnum returns the union data inside the PatchedAssetCashFlowRequest_CashInCurrency as a CashInCurrencyEnum
-func (t PatchedAssetCashFlowRequest_CashInCurrency) AsCashInCurrencyEnum() (CashInCurrencyEnum, error) {
-	var body CashInCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the PatchedAssetCashFlowRequest_CashInCurrency as a DashboardCurrency3e8Enum
+func (t PatchedAssetCashFlowRequest_CashInCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashInCurrencyEnum overwrites any union data inside the PatchedAssetCashFlowRequest_CashInCurrency as the provided CashInCurrencyEnum
-func (t *PatchedAssetCashFlowRequest_CashInCurrency) FromCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the PatchedAssetCashFlowRequest_CashInCurrency as the provided DashboardCurrency3e8Enum
+func (t *PatchedAssetCashFlowRequest_CashInCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashInCurrencyEnum performs a merge with any union data inside the PatchedAssetCashFlowRequest_CashInCurrency, using the provided CashInCurrencyEnum
-func (t *PatchedAssetCashFlowRequest_CashInCurrency) MergeCashInCurrencyEnum(v CashInCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the PatchedAssetCashFlowRequest_CashInCurrency, using the provided DashboardCurrency3e8Enum
+func (t *PatchedAssetCashFlowRequest_CashInCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -6024,22 +6121,22 @@ func (t *PatchedAssetCashFlowRequest_CashInCurrency) UnmarshalJSON(b []byte) err
 	return err
 }
 
-// AsCashOutCurrencyEnum returns the union data inside the PatchedAssetCashFlowRequest_CashOutCurrency as a CashOutCurrencyEnum
-func (t PatchedAssetCashFlowRequest_CashOutCurrency) AsCashOutCurrencyEnum() (CashOutCurrencyEnum, error) {
-	var body CashOutCurrencyEnum
+// AsDashboardCurrency3e8Enum returns the union data inside the PatchedAssetCashFlowRequest_CashOutCurrency as a DashboardCurrency3e8Enum
+func (t PatchedAssetCashFlowRequest_CashOutCurrency) AsDashboardCurrency3e8Enum() (DashboardCurrency3e8Enum, error) {
+	var body DashboardCurrency3e8Enum
 	err := json.Unmarshal(t.union, &body)
 	return body, err
 }
 
-// FromCashOutCurrencyEnum overwrites any union data inside the PatchedAssetCashFlowRequest_CashOutCurrency as the provided CashOutCurrencyEnum
-func (t *PatchedAssetCashFlowRequest_CashOutCurrency) FromCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// FromDashboardCurrency3e8Enum overwrites any union data inside the PatchedAssetCashFlowRequest_CashOutCurrency as the provided DashboardCurrency3e8Enum
+func (t *PatchedAssetCashFlowRequest_CashOutCurrency) FromDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	t.union = b
 	return err
 }
 
-// MergeCashOutCurrencyEnum performs a merge with any union data inside the PatchedAssetCashFlowRequest_CashOutCurrency, using the provided CashOutCurrencyEnum
-func (t *PatchedAssetCashFlowRequest_CashOutCurrency) MergeCashOutCurrencyEnum(v CashOutCurrencyEnum) error {
+// MergeDashboardCurrency3e8Enum performs a merge with any union data inside the PatchedAssetCashFlowRequest_CashOutCurrency, using the provided DashboardCurrency3e8Enum
+func (t *PatchedAssetCashFlowRequest_CashOutCurrency) MergeDashboardCurrency3e8Enum(v DashboardCurrency3e8Enum) error {
 	b, err := json.Marshal(v)
 	if err != nil {
 		return err
@@ -6232,6 +6329,68 @@ func (t PlannedBudgetMonth_Scope) MarshalJSON() ([]byte, error) {
 }
 
 func (t *PlannedBudgetMonth_Scope) UnmarshalJSON(b []byte) error {
+	err := t.union.UnmarshalJSON(b)
+	return err
+}
+
+// AsProfileAvatarUrl0 returns the union data inside the Profile_AvatarUrl as a ProfileAvatarUrl0
+func (t Profile_AvatarUrl) AsProfileAvatarUrl0() (ProfileAvatarUrl0, error) {
+	var body ProfileAvatarUrl0
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProfileAvatarUrl0 overwrites any union data inside the Profile_AvatarUrl as the provided ProfileAvatarUrl0
+func (t *Profile_AvatarUrl) FromProfileAvatarUrl0(v ProfileAvatarUrl0) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProfileAvatarUrl0 performs a merge with any union data inside the Profile_AvatarUrl, using the provided ProfileAvatarUrl0
+func (t *Profile_AvatarUrl) MergeProfileAvatarUrl0(v ProfileAvatarUrl0) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+// AsProfileAvatarUrl1 returns the union data inside the Profile_AvatarUrl as a ProfileAvatarUrl1
+func (t Profile_AvatarUrl) AsProfileAvatarUrl1() (ProfileAvatarUrl1, error) {
+	var body ProfileAvatarUrl1
+	err := json.Unmarshal(t.union, &body)
+	return body, err
+}
+
+// FromProfileAvatarUrl1 overwrites any union data inside the Profile_AvatarUrl as the provided ProfileAvatarUrl1
+func (t *Profile_AvatarUrl) FromProfileAvatarUrl1(v ProfileAvatarUrl1) error {
+	b, err := json.Marshal(v)
+	t.union = b
+	return err
+}
+
+// MergeProfileAvatarUrl1 performs a merge with any union data inside the Profile_AvatarUrl, using the provided ProfileAvatarUrl1
+func (t *Profile_AvatarUrl) MergeProfileAvatarUrl1(v ProfileAvatarUrl1) error {
+	b, err := json.Marshal(v)
+	if err != nil {
+		return err
+	}
+
+	merged, err := runtime.JSONMerge(t.union, b)
+	t.union = merged
+	return err
+}
+
+func (t Profile_AvatarUrl) MarshalJSON() ([]byte, error) {
+	b, err := t.union.MarshalJSON()
+	return b, err
+}
+
+func (t *Profile_AvatarUrl) UnmarshalJSON(b []byte) error {
 	err := t.union.UnmarshalJSON(b)
 	return err
 }
@@ -6635,6 +6794,22 @@ type ClientInterface interface {
 
 	DaikuAssetsIdCashflowsCfPkPatch(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet request
+	DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkDelete request
+	DaikuAssetsIdCashflowsCfPkTransactionLinkDelete(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBody request with any body
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBody(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPatch(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBody request with any body
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBody(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPost(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuAssetsIdValueHistoryGet request
 	DaikuAssetsIdValueHistoryGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6652,7 +6827,7 @@ type ClientInterface interface {
 	DaikuAssetsIdValueHistoryVhPkPatch(ctx context.Context, id string, vhPk string, body DaikuAssetsIdValueHistoryVhPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuBucketsBucketPkAssetsGet request
-	DaikuBucketsBucketPkAssetsGet(ctx context.Context, bucketPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuBucketsBucketPkAssetsGet(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuBucketsBucketPkAssetsPostWithBody request with any body
 	DaikuBucketsBucketPkAssetsPostWithBody(ctx context.Context, bucketPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6667,11 +6842,17 @@ type ClientInterface interface {
 
 	DaikuBucketsBucketPkAssetsIdPatch(ctx context.Context, bucketPk string, id string, body DaikuBucketsBucketPkAssetsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuBucketsBucketPkAssetsIdArchivePost request
+	DaikuBucketsBucketPkAssetsIdArchivePost(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuBucketsBucketPkAssetsIdUnarchivePost request
+	DaikuBucketsBucketPkAssetsIdUnarchivePost(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuExchangeRatesGet request
 	DaikuExchangeRatesGet(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsGet request
-	DaikuHouseholdsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuHouseholdsGet(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsPostWithBody request with any body
 	DaikuHouseholdsPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6735,6 +6916,9 @@ type ClientInterface interface {
 
 	DaikuHouseholdsHouseholdPkAccountsIdAdjustPost(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdAdjustPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsHouseholdPkAccountsIdArchivePost request
+	DaikuHouseholdsHouseholdPkAccountsIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost request
 	DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
@@ -6748,7 +6932,7 @@ type ClientInterface interface {
 	DaikuHouseholdsHouseholdPkBudgetsSummaryGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkCategoriesGet request
-	DaikuHouseholdsHouseholdPkCategoriesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuHouseholdsHouseholdPkCategoriesGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkCategoriesPostWithBody request with any body
 	DaikuHouseholdsHouseholdPkCategoriesPostWithBody(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6772,6 +6956,12 @@ type ClientInterface interface {
 	DaikuHouseholdsHouseholdPkCategoriesIdPatchWithBody(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuHouseholdsHouseholdPkCategoriesIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCategoriesIdArchivePost request
+	DaikuHouseholdsHouseholdPkCategoriesIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost request
+	DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsGet request
 	DaikuHouseholdsHouseholdPkCategoryBudgetsGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -6964,13 +7154,19 @@ type ClientInterface interface {
 
 	DaikuHouseholdsIdPatch(ctx context.Context, id string, body DaikuHouseholdsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsIdArchivePost request
+	DaikuHouseholdsIdArchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuHouseholdsIdModePostWithBody request with any body
 	DaikuHouseholdsIdModePostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	DaikuHouseholdsIdModePost(ctx context.Context, id string, body DaikuHouseholdsIdModePostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuHouseholdsIdUnarchivePost request
+	DaikuHouseholdsIdUnarchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuPortfoliosGet request
-	DaikuPortfoliosGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error)
+	DaikuPortfoliosGet(ctx context.Context, params *DaikuPortfoliosGetParams, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosPostWithBody request with any body
 	DaikuPortfoliosPostWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7000,11 +7196,17 @@ type ClientInterface interface {
 
 	DaikuPortfoliosIdPatch(ctx context.Context, id string, body DaikuPortfoliosIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// DaikuPortfoliosIdArchivePost request
+	DaikuPortfoliosIdArchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// DaikuPortfoliosIdHoldingsGet request
 	DaikuPortfoliosIdHoldingsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosIdTotalsGet request
 	DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// DaikuPortfoliosIdUnarchivePost request
+	DaikuPortfoliosIdUnarchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// DaikuPortfoliosPortfolioPkBucketsGet request
 	DaikuPortfoliosPortfolioPkBucketsGet(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*http.Response, error)
@@ -7136,6 +7338,78 @@ func (c *Client) DaikuAssetsIdCashflowsCfPkPatch(ctx context.Context, id string,
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetRequest(c.Server, id, cfPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkDelete(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteRequest(c.Server, id, cfPk, params)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBody(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequestWithBody(c.Server, id, cfPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkPatch(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequest(c.Server, id, cfPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBody(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequestWithBody(c.Server, id, cfPk, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuAssetsIdCashflowsCfPkTransactionLinkPost(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequest(c.Server, id, cfPk, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuAssetsIdValueHistoryGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuAssetsIdValueHistoryGetRequest(c.Server, id)
 	if err != nil {
@@ -7208,8 +7482,8 @@ func (c *Client) DaikuAssetsIdValueHistoryVhPkPatch(ctx context.Context, id stri
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuBucketsBucketPkAssetsGet(ctx context.Context, bucketPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuBucketsBucketPkAssetsGetRequest(c.Server, bucketPk)
+func (c *Client) DaikuBucketsBucketPkAssetsGet(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuBucketsBucketPkAssetsGetRequest(c.Server, bucketPk, params)
 	if err != nil {
 		return nil, err
 	}
@@ -7280,6 +7554,30 @@ func (c *Client) DaikuBucketsBucketPkAssetsIdPatch(ctx context.Context, bucketPk
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuBucketsBucketPkAssetsIdArchivePost(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuBucketsBucketPkAssetsIdArchivePostRequest(c.Server, bucketPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuBucketsBucketPkAssetsIdUnarchivePost(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuBucketsBucketPkAssetsIdUnarchivePostRequest(c.Server, bucketPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuExchangeRatesGet(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuExchangeRatesGetRequest(c.Server, params)
 	if err != nil {
@@ -7292,8 +7590,8 @@ func (c *Client) DaikuExchangeRatesGet(ctx context.Context, params *DaikuExchang
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuHouseholdsGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuHouseholdsGetRequest(c.Server)
+func (c *Client) DaikuHouseholdsGet(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -7592,6 +7890,18 @@ func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdAdjustPost(ctx context.Cont
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdArchivePostRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest(c.Server, householdPk, id)
 	if err != nil {
@@ -7640,8 +7950,8 @@ func (c *Client) DaikuHouseholdsHouseholdPkBudgetsSummaryGet(ctx context.Context
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuHouseholdsHouseholdPkCategoriesGet(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuHouseholdsHouseholdPkCategoriesGetRequest(c.Server, householdPk)
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesGet(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoriesGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesGetRequest(c.Server, householdPk, params)
 	if err != nil {
 		return nil, err
 	}
@@ -7750,6 +8060,30 @@ func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdPatchWithBody(ctx context
 
 func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdPatch(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdPatchRequest(c.Server, householdPk, id, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdArchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdArchivePostRequest(c.Server, householdPk, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest(c.Server, householdPk, id)
 	if err != nil {
 		return nil, err
 	}
@@ -8612,6 +8946,18 @@ func (c *Client) DaikuHouseholdsIdPatch(ctx context.Context, id string, body Dai
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuHouseholdsIdArchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsIdArchivePostRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuHouseholdsIdModePostWithBody(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuHouseholdsIdModePostRequestWithBody(c.Server, id, contentType, body)
 	if err != nil {
@@ -8636,8 +8982,20 @@ func (c *Client) DaikuHouseholdsIdModePost(ctx context.Context, id string, body 
 	return c.Client.Do(req)
 }
 
-func (c *Client) DaikuPortfoliosGet(ctx context.Context, reqEditors ...RequestEditorFn) (*http.Response, error) {
-	req, err := NewDaikuPortfoliosGetRequest(c.Server)
+func (c *Client) DaikuHouseholdsIdUnarchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuHouseholdsIdUnarchivePostRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosGet(ctx context.Context, params *DaikuPortfoliosGetParams, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosGetRequest(c.Server, params)
 	if err != nil {
 		return nil, err
 	}
@@ -8768,6 +9126,18 @@ func (c *Client) DaikuPortfoliosIdPatch(ctx context.Context, id string, body Dai
 	return c.Client.Do(req)
 }
 
+func (c *Client) DaikuPortfoliosIdArchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosIdArchivePostRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 func (c *Client) DaikuPortfoliosIdHoldingsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuPortfoliosIdHoldingsGetRequest(c.Server, id)
 	if err != nil {
@@ -8782,6 +9152,18 @@ func (c *Client) DaikuPortfoliosIdHoldingsGet(ctx context.Context, id string, re
 
 func (c *Client) DaikuPortfoliosIdTotalsGet(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewDaikuPortfoliosIdTotalsGetRequest(c.Server, id)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+func (c *Client) DaikuPortfoliosIdUnarchivePost(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewDaikuPortfoliosIdUnarchivePostRequest(c.Server, id)
 	if err != nil {
 		return nil, err
 	}
@@ -9220,6 +9602,248 @@ func NewDaikuAssetsIdCashflowsCfPkPatchRequestWithBody(server string, id string,
 	return req, nil
 }
 
+// NewDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetRequest generates requests for DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet
+func NewDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetRequest(server string, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "cf_pk", runtime.ParamLocationPath, cfPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/cashflows/%s/transaction-candidates/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Q != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "q", runtime.ParamLocationQuery, *params.Q); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "side", runtime.ParamLocationQuery, params.Side); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteRequest generates requests for DaikuAssetsIdCashflowsCfPkTransactionLinkDelete
+func NewDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteRequest(server string, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "cf_pk", runtime.ParamLocationPath, cfPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/cashflows/%s/transaction-link/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if queryFrag, err := runtime.StyleParamWithLocation("form", true, "side", runtime.ParamLocationQuery, params.Side); err != nil {
+			return nil, err
+		} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+			return nil, err
+		} else {
+			for k, v := range parsed {
+				for _, v2 := range v {
+					queryValues.Add(k, v2)
+				}
+			}
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
+	}
+
+	req, err := http.NewRequest("DELETE", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequest calls the generic DaikuAssetsIdCashflowsCfPkTransactionLinkPatch builder with application/json body
+func NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequest(server string, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequestWithBody(server, id, cfPk, "application/json", bodyReader)
+}
+
+// NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequestWithBody generates requests for DaikuAssetsIdCashflowsCfPkTransactionLinkPatch with any type of body
+func NewDaikuAssetsIdCashflowsCfPkTransactionLinkPatchRequestWithBody(server string, id string, cfPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "cf_pk", runtime.ParamLocationPath, cfPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/cashflows/%s/transaction-link/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("PATCH", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequest calls the generic DaikuAssetsIdCashflowsCfPkTransactionLinkPost builder with application/json body
+func NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequest(server string, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := json.Marshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequestWithBody(server, id, cfPk, "application/json", bodyReader)
+}
+
+// NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequestWithBody generates requests for DaikuAssetsIdCashflowsCfPkTransactionLinkPost with any type of body
+func NewDaikuAssetsIdCashflowsCfPkTransactionLinkPostRequestWithBody(server string, id string, cfPk string, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "cf_pk", runtime.ParamLocationPath, cfPk)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/assets/%s/cashflows/%s/transaction-link/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
 // NewDaikuAssetsIdValueHistoryGetRequest generates requests for DaikuAssetsIdValueHistoryGet
 func NewDaikuAssetsIdValueHistoryGetRequest(server string, id string) (*http.Request, error) {
 	var err error
@@ -9397,7 +10021,7 @@ func NewDaikuAssetsIdValueHistoryVhPkPatchRequestWithBody(server string, id stri
 }
 
 // NewDaikuBucketsBucketPkAssetsGetRequest generates requests for DaikuBucketsBucketPkAssetsGet
-func NewDaikuBucketsBucketPkAssetsGetRequest(server string, bucketPk string) (*http.Request, error) {
+func NewDaikuBucketsBucketPkAssetsGetRequest(server string, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -9420,6 +10044,28 @@ func NewDaikuBucketsBucketPkAssetsGetRequest(server string, bucketPk string) (*h
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Archived != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "archived", runtime.ParamLocationQuery, *params.Archived); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -9572,6 +10218,88 @@ func NewDaikuBucketsBucketPkAssetsIdPatchRequestWithBody(server string, bucketPk
 	return req, nil
 }
 
+// NewDaikuBucketsBucketPkAssetsIdArchivePostRequest generates requests for DaikuBucketsBucketPkAssetsIdArchivePost
+func NewDaikuBucketsBucketPkAssetsIdArchivePostRequest(server string, bucketPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "bucket_pk", runtime.ParamLocationPath, bucketPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/buckets/%s/assets/%s/archive/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuBucketsBucketPkAssetsIdUnarchivePostRequest generates requests for DaikuBucketsBucketPkAssetsIdUnarchivePost
+func NewDaikuBucketsBucketPkAssetsIdUnarchivePostRequest(server string, bucketPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "bucket_pk", runtime.ParamLocationPath, bucketPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/buckets/%s/assets/%s/unarchive/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuExchangeRatesGetRequest generates requests for DaikuExchangeRatesGet
 func NewDaikuExchangeRatesGetRequest(server string, params *DaikuExchangeRatesGetParams) (*http.Request, error) {
 	var err error
@@ -9610,6 +10338,22 @@ func NewDaikuExchangeRatesGetRequest(server string, params *DaikuExchangeRatesGe
 
 		}
 
+		if params.HistoryDays != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "history_days", runtime.ParamLocationQuery, *params.HistoryDays); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
 		queryURL.RawQuery = queryValues.Encode()
 	}
 
@@ -9622,7 +10366,7 @@ func NewDaikuExchangeRatesGetRequest(server string, params *DaikuExchangeRatesGe
 }
 
 // NewDaikuHouseholdsGetRequest generates requests for DaikuHouseholdsGet
-func NewDaikuHouseholdsGetRequest(server string) (*http.Request, error) {
+func NewDaikuHouseholdsGetRequest(server string, params *DaikuHouseholdsGetParams) (*http.Request, error) {
 	var err error
 
 	serverURL, err := url.Parse(server)
@@ -9638,6 +10382,28 @@ func NewDaikuHouseholdsGetRequest(server string) (*http.Request, error) {
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Archived != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "archived", runtime.ParamLocationQuery, *params.Archived); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -10297,6 +11063,47 @@ func NewDaikuHouseholdsHouseholdPkAccountsIdAdjustPostRequestWithBody(server str
 	return req, nil
 }
 
+// NewDaikuHouseholdsHouseholdPkAccountsIdArchivePostRequest generates requests for DaikuHouseholdsHouseholdPkAccountsIdArchivePost
+func NewDaikuHouseholdsHouseholdPkAccountsIdArchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/accounts/%s/archive/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest generates requests for DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost
 func NewDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
 	var err error
@@ -10543,6 +11350,22 @@ func NewDaikuHouseholdsHouseholdPkBudgetsSummaryGetRequest(server string, househ
 
 		}
 
+		if params.IncludeFuture != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "include_future", runtime.ParamLocationQuery, *params.IncludeFuture); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
 		if params.Month != nil {
 
 			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "month", runtime.ParamLocationQuery, *params.Month); err != nil {
@@ -10603,7 +11426,7 @@ func NewDaikuHouseholdsHouseholdPkBudgetsSummaryGetRequest(server string, househ
 }
 
 // NewDaikuHouseholdsHouseholdPkCategoriesGetRequest generates requests for DaikuHouseholdsHouseholdPkCategoriesGet
-func NewDaikuHouseholdsHouseholdPkCategoriesGetRequest(server string, householdPk string) (*http.Request, error) {
+func NewDaikuHouseholdsHouseholdPkCategoriesGetRequest(server string, householdPk string, params *DaikuHouseholdsHouseholdPkCategoriesGetParams) (*http.Request, error) {
 	var err error
 
 	var pathParam0 string
@@ -10626,6 +11449,28 @@ func NewDaikuHouseholdsHouseholdPkCategoriesGetRequest(server string, householdP
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Archived != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "archived", runtime.ParamLocationQuery, *params.Archived); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -10868,6 +11713,88 @@ func NewDaikuHouseholdsHouseholdPkCategoriesIdPatchRequestWithBody(server string
 	}
 
 	req.Header.Add("Content-Type", contentType)
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCategoriesIdArchivePostRequest generates requests for DaikuHouseholdsHouseholdPkCategoriesIdArchivePost
+func NewDaikuHouseholdsHouseholdPkCategoriesIdArchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/categories/%s/archive/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest generates requests for DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost
+func NewDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostRequest(server string, householdPk string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "household_pk", runtime.ParamLocationPath, householdPk)
+	if err != nil {
+		return nil, err
+	}
+
+	var pathParam1 string
+
+	pathParam1, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/categories/%s/unarchive/", pathParam0, pathParam1)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
 
 	return req, nil
 }
@@ -13304,6 +14231,40 @@ func NewDaikuHouseholdsIdPatchRequestWithBody(server string, id string, contentT
 	return req, nil
 }
 
+// NewDaikuHouseholdsIdArchivePostRequest generates requests for DaikuHouseholdsIdArchivePost
+func NewDaikuHouseholdsIdArchivePostRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/archive/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuHouseholdsIdModePostRequest calls the generic DaikuHouseholdsIdModePost builder with application/json body
 func NewDaikuHouseholdsIdModePostRequest(server string, id string, body DaikuHouseholdsIdModePostJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -13351,8 +14312,42 @@ func NewDaikuHouseholdsIdModePostRequestWithBody(server string, id string, conte
 	return req, nil
 }
 
+// NewDaikuHouseholdsIdUnarchivePostRequest generates requests for DaikuHouseholdsIdUnarchivePost
+func NewDaikuHouseholdsIdUnarchivePostRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/households/%s/unarchive/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuPortfoliosGetRequest generates requests for DaikuPortfoliosGet
-func NewDaikuPortfoliosGetRequest(server string) (*http.Request, error) {
+func NewDaikuPortfoliosGetRequest(server string, params *DaikuPortfoliosGetParams) (*http.Request, error) {
 	var err error
 
 	serverURL, err := url.Parse(server)
@@ -13368,6 +14363,28 @@ func NewDaikuPortfoliosGetRequest(server string) (*http.Request, error) {
 	queryURL, err := serverURL.Parse(operationPath)
 	if err != nil {
 		return nil, err
+	}
+
+	if params != nil {
+		queryValues := queryURL.Query()
+
+		if params.Archived != nil {
+
+			if queryFrag, err := runtime.StyleParamWithLocation("form", true, "archived", runtime.ParamLocationQuery, *params.Archived); err != nil {
+				return nil, err
+			} else if parsed, err := url.ParseQuery(queryFrag); err != nil {
+				return nil, err
+			} else {
+				for k, v := range parsed {
+					for _, v2 := range v {
+						queryValues.Add(k, v2)
+					}
+				}
+			}
+
+		}
+
+		queryURL.RawQuery = queryValues.Encode()
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
@@ -13826,6 +14843,40 @@ func NewDaikuPortfoliosIdPatchRequestWithBody(server string, id string, contentT
 	return req, nil
 }
 
+// NewDaikuPortfoliosIdArchivePostRequest generates requests for DaikuPortfoliosIdArchivePost
+func NewDaikuPortfoliosIdArchivePostRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/%s/archive/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
 // NewDaikuPortfoliosIdHoldingsGetRequest generates requests for DaikuPortfoliosIdHoldingsGet
 func NewDaikuPortfoliosIdHoldingsGetRequest(server string, id string) (*http.Request, error) {
 	var err error
@@ -13887,6 +14938,40 @@ func NewDaikuPortfoliosIdTotalsGetRequest(server string, id string) (*http.Reque
 	}
 
 	req, err := http.NewRequest("GET", queryURL.String(), nil)
+	if err != nil {
+		return nil, err
+	}
+
+	return req, nil
+}
+
+// NewDaikuPortfoliosIdUnarchivePostRequest generates requests for DaikuPortfoliosIdUnarchivePost
+func NewDaikuPortfoliosIdUnarchivePostRequest(server string, id string) (*http.Request, error) {
+	var err error
+
+	var pathParam0 string
+
+	pathParam0, err = runtime.StyleParamWithLocation("simple", false, "id", runtime.ParamLocationPath, id)
+	if err != nil {
+		return nil, err
+	}
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := fmt.Sprintf("/api/v1/portfolios/%s/unarchive/", pathParam0)
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest("POST", queryURL.String(), nil)
 	if err != nil {
 		return nil, err
 	}
@@ -14590,6 +15675,22 @@ type ClientWithResponsesInterface interface {
 
 	DaikuAssetsIdCashflowsCfPkPatchWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkPatchResponse, error)
 
+	// DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse request
+	DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse request
+	DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBodyWithResponse request with any body
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBodyWithResponse(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse, error)
+
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse, error)
+
+	// DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBodyWithResponse request with any body
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBodyWithResponse(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error)
+
+	DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error)
+
 	// DaikuAssetsIdValueHistoryGetWithResponse request
 	DaikuAssetsIdValueHistoryGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryGetResponse, error)
 
@@ -14607,7 +15708,7 @@ type ClientWithResponsesInterface interface {
 	DaikuAssetsIdValueHistoryVhPkPatchWithResponse(ctx context.Context, id string, vhPk string, body DaikuAssetsIdValueHistoryVhPkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryVhPkPatchResponse, error)
 
 	// DaikuBucketsBucketPkAssetsGetWithResponse request
-	DaikuBucketsBucketPkAssetsGetWithResponse(ctx context.Context, bucketPk string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsGetResponse, error)
+	DaikuBucketsBucketPkAssetsGetWithResponse(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsGetResponse, error)
 
 	// DaikuBucketsBucketPkAssetsPostWithBodyWithResponse request with any body
 	DaikuBucketsBucketPkAssetsPostWithBodyWithResponse(ctx context.Context, bucketPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsPostResponse, error)
@@ -14622,11 +15723,17 @@ type ClientWithResponsesInterface interface {
 
 	DaikuBucketsBucketPkAssetsIdPatchWithResponse(ctx context.Context, bucketPk string, id string, body DaikuBucketsBucketPkAssetsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsIdPatchResponse, error)
 
+	// DaikuBucketsBucketPkAssetsIdArchivePostWithResponse request
+	DaikuBucketsBucketPkAssetsIdArchivePostWithResponse(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsIdArchivePostResponse, error)
+
+	// DaikuBucketsBucketPkAssetsIdUnarchivePostWithResponse request
+	DaikuBucketsBucketPkAssetsIdUnarchivePostWithResponse(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsIdUnarchivePostResponse, error)
+
 	// DaikuExchangeRatesGetWithResponse request
 	DaikuExchangeRatesGetWithResponse(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*DaikuExchangeRatesGetResponse, error)
 
 	// DaikuHouseholdsGetWithResponse request
-	DaikuHouseholdsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuHouseholdsGetResponse, error)
+	DaikuHouseholdsGetWithResponse(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsGetResponse, error)
 
 	// DaikuHouseholdsPostWithBodyWithResponse request with any body
 	DaikuHouseholdsPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsPostResponse, error)
@@ -14690,6 +15797,9 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsHouseholdPkAccountsIdAdjustPostWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkAccountsIdAdjustPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdAdjustPostResponse, error)
 
+	// DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse request
+	DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse, error)
+
 	// DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse request
 	DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error)
 
@@ -14703,7 +15813,7 @@ type ClientWithResponsesInterface interface {
 	DaikuHouseholdsHouseholdPkBudgetsSummaryGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkBudgetsSummaryGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkBudgetsSummaryGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkCategoriesGetWithResponse request
-	DaikuHouseholdsHouseholdPkCategoriesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesGetResponse, error)
+	DaikuHouseholdsHouseholdPkCategoriesGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoriesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesGetResponse, error)
 
 	// DaikuHouseholdsHouseholdPkCategoriesPostWithBodyWithResponse request with any body
 	DaikuHouseholdsHouseholdPkCategoriesPostWithBodyWithResponse(ctx context.Context, householdPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesPostResponse, error)
@@ -14727,6 +15837,12 @@ type ClientWithResponsesInterface interface {
 	DaikuHouseholdsHouseholdPkCategoriesIdPatchWithBodyWithResponse(ctx context.Context, householdPk string, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdPatchResponse, error)
 
 	DaikuHouseholdsHouseholdPkCategoriesIdPatchWithResponse(ctx context.Context, householdPk string, id string, body DaikuHouseholdsHouseholdPkCategoriesIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdPatchResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse request
+	DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse, error)
+
+	// DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse request
+	DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse, error)
 
 	// DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse request
 	DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse, error)
@@ -14919,13 +16035,19 @@ type ClientWithResponsesInterface interface {
 
 	DaikuHouseholdsIdPatchWithResponse(ctx context.Context, id string, body DaikuHouseholdsIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdPatchResponse, error)
 
+	// DaikuHouseholdsIdArchivePostWithResponse request
+	DaikuHouseholdsIdArchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdArchivePostResponse, error)
+
 	// DaikuHouseholdsIdModePostWithBodyWithResponse request with any body
 	DaikuHouseholdsIdModePostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdModePostResponse, error)
 
 	DaikuHouseholdsIdModePostWithResponse(ctx context.Context, id string, body DaikuHouseholdsIdModePostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdModePostResponse, error)
 
+	// DaikuHouseholdsIdUnarchivePostWithResponse request
+	DaikuHouseholdsIdUnarchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdUnarchivePostResponse, error)
+
 	// DaikuPortfoliosGetWithResponse request
-	DaikuPortfoliosGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuPortfoliosGetResponse, error)
+	DaikuPortfoliosGetWithResponse(ctx context.Context, params *DaikuPortfoliosGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosGetResponse, error)
 
 	// DaikuPortfoliosPostWithBodyWithResponse request with any body
 	DaikuPortfoliosPostWithBodyWithResponse(ctx context.Context, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPostResponse, error)
@@ -14955,11 +16077,17 @@ type ClientWithResponsesInterface interface {
 
 	DaikuPortfoliosIdPatchWithResponse(ctx context.Context, id string, body DaikuPortfoliosIdPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdPatchResponse, error)
 
+	// DaikuPortfoliosIdArchivePostWithResponse request
+	DaikuPortfoliosIdArchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdArchivePostResponse, error)
+
 	// DaikuPortfoliosIdHoldingsGetWithResponse request
 	DaikuPortfoliosIdHoldingsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdHoldingsGetResponse, error)
 
 	// DaikuPortfoliosIdTotalsGetWithResponse request
 	DaikuPortfoliosIdTotalsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdTotalsGetResponse, error)
+
+	// DaikuPortfoliosIdUnarchivePostWithResponse request
+	DaikuPortfoliosIdUnarchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdUnarchivePostResponse, error)
 
 	// DaikuPortfoliosPortfolioPkBucketsGetWithResponse request
 	DaikuPortfoliosPortfolioPkBucketsGetWithResponse(ctx context.Context, portfolioPk string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosPortfolioPkBucketsGetResponse, error)
@@ -15120,6 +16248,113 @@ func (r DaikuAssetsIdCashflowsCfPkPatchResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuAssetsIdCashflowsCfPkPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *CashFlowCandidates
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *AssetCashFlow
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *AssetCashFlow
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -15335,6 +16570,60 @@ func (r DaikuBucketsBucketPkAssetsIdPatchResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuBucketsBucketPkAssetsIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuBucketsBucketPkAssetsIdArchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAsset
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuBucketsBucketPkAssetsIdArchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuBucketsBucketPkAssetsIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuBucketsBucketPkAssetsIdUnarchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAsset
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuBucketsBucketPkAssetsIdUnarchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuBucketsBucketPkAssetsIdUnarchivePostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -15770,6 +17059,33 @@ func (r DaikuHouseholdsHouseholdPkAccountsIdAdjustPostResponse) StatusCode() int
 	return 0
 }
 
+type DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicAccount
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -16032,6 +17348,60 @@ func (r DaikuHouseholdsHouseholdPkCategoriesIdPatchResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuHouseholdsHouseholdPkCategoriesIdPatchResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicCategory
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PublicCategory
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -17355,6 +18725,33 @@ func (r DaikuHouseholdsIdPatchResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuHouseholdsIdArchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *HouseholdWithRole
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsIdArchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuHouseholdsIdModePostResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17376,6 +18773,33 @@ func (r DaikuHouseholdsIdModePostResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuHouseholdsIdModePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuHouseholdsIdUnarchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *HouseholdWithRole
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuHouseholdsIdUnarchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuHouseholdsIdUnarchivePostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -17624,6 +19048,33 @@ func (r DaikuPortfoliosIdPatchResponse) StatusCode() int {
 	return 0
 }
 
+type DaikuPortfoliosIdArchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PortfolioList
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosIdArchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosIdArchivePostResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
 type DaikuPortfoliosIdHoldingsGetResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -17672,6 +19123,33 @@ func (r DaikuPortfoliosIdTotalsGetResponse) Status() string {
 
 // StatusCode returns HTTPResponse.StatusCode
 func (r DaikuPortfoliosIdTotalsGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+type DaikuPortfoliosIdUnarchivePostResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	JSON200      *PortfolioList
+	JSON400      *PublicError
+	JSON401      *PublicError
+	JSON403      *PublicError
+	JSON404      *PublicError
+	JSON429      *PublicError
+}
+
+// Status returns HTTPResponse.Status
+func (r DaikuPortfoliosIdUnarchivePostResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r DaikuPortfoliosIdUnarchivePostResponse) StatusCode() int {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.StatusCode
 	}
@@ -18132,6 +19610,58 @@ func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkPatchWithResponse(ctx co
 	return ParseDaikuAssetsIdCashflowsCfPkPatchResponse(rsp)
 }
 
+// DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse request returning *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionCandidatesGet(ctx, id, cfPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse(rsp)
+}
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse request returning *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse(ctx context.Context, id string, cfPk string, params *DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteParams, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionLinkDelete(ctx, id, cfPk, params, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse(rsp)
+}
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBodyWithResponse request with arbitrary body returning *DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBodyWithResponse(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithBody(ctx, id, cfPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPatchJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionLinkPatch(ctx, id, cfPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse(rsp)
+}
+
+// DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBodyWithResponse request with arbitrary body returning *DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBodyWithResponse(ctx context.Context, id string, cfPk string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithBody(ctx, id, cfPk, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse(rsp)
+}
+
+func (c *ClientWithResponses) DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithResponse(ctx context.Context, id string, cfPk string, body DaikuAssetsIdCashflowsCfPkTransactionLinkPostJSONRequestBody, reqEditors ...RequestEditorFn) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error) {
+	rsp, err := c.DaikuAssetsIdCashflowsCfPkTransactionLinkPost(ctx, id, cfPk, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse(rsp)
+}
+
 // DaikuAssetsIdValueHistoryGetWithResponse request returning *DaikuAssetsIdValueHistoryGetResponse
 func (c *ClientWithResponses) DaikuAssetsIdValueHistoryGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuAssetsIdValueHistoryGetResponse, error) {
 	rsp, err := c.DaikuAssetsIdValueHistoryGet(ctx, id, reqEditors...)
@@ -18185,8 +19715,8 @@ func (c *ClientWithResponses) DaikuAssetsIdValueHistoryVhPkPatchWithResponse(ctx
 }
 
 // DaikuBucketsBucketPkAssetsGetWithResponse request returning *DaikuBucketsBucketPkAssetsGetResponse
-func (c *ClientWithResponses) DaikuBucketsBucketPkAssetsGetWithResponse(ctx context.Context, bucketPk string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsGetResponse, error) {
-	rsp, err := c.DaikuBucketsBucketPkAssetsGet(ctx, bucketPk, reqEditors...)
+func (c *ClientWithResponses) DaikuBucketsBucketPkAssetsGetWithResponse(ctx context.Context, bucketPk string, params *DaikuBucketsBucketPkAssetsGetParams, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsGetResponse, error) {
+	rsp, err := c.DaikuBucketsBucketPkAssetsGet(ctx, bucketPk, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -18236,6 +19766,24 @@ func (c *ClientWithResponses) DaikuBucketsBucketPkAssetsIdPatchWithResponse(ctx 
 	return ParseDaikuBucketsBucketPkAssetsIdPatchResponse(rsp)
 }
 
+// DaikuBucketsBucketPkAssetsIdArchivePostWithResponse request returning *DaikuBucketsBucketPkAssetsIdArchivePostResponse
+func (c *ClientWithResponses) DaikuBucketsBucketPkAssetsIdArchivePostWithResponse(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsIdArchivePostResponse, error) {
+	rsp, err := c.DaikuBucketsBucketPkAssetsIdArchivePost(ctx, bucketPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuBucketsBucketPkAssetsIdArchivePostResponse(rsp)
+}
+
+// DaikuBucketsBucketPkAssetsIdUnarchivePostWithResponse request returning *DaikuBucketsBucketPkAssetsIdUnarchivePostResponse
+func (c *ClientWithResponses) DaikuBucketsBucketPkAssetsIdUnarchivePostWithResponse(ctx context.Context, bucketPk string, id string, reqEditors ...RequestEditorFn) (*DaikuBucketsBucketPkAssetsIdUnarchivePostResponse, error) {
+	rsp, err := c.DaikuBucketsBucketPkAssetsIdUnarchivePost(ctx, bucketPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuBucketsBucketPkAssetsIdUnarchivePostResponse(rsp)
+}
+
 // DaikuExchangeRatesGetWithResponse request returning *DaikuExchangeRatesGetResponse
 func (c *ClientWithResponses) DaikuExchangeRatesGetWithResponse(ctx context.Context, params *DaikuExchangeRatesGetParams, reqEditors ...RequestEditorFn) (*DaikuExchangeRatesGetResponse, error) {
 	rsp, err := c.DaikuExchangeRatesGet(ctx, params, reqEditors...)
@@ -18246,8 +19794,8 @@ func (c *ClientWithResponses) DaikuExchangeRatesGetWithResponse(ctx context.Cont
 }
 
 // DaikuHouseholdsGetWithResponse request returning *DaikuHouseholdsGetResponse
-func (c *ClientWithResponses) DaikuHouseholdsGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuHouseholdsGetResponse, error) {
-	rsp, err := c.DaikuHouseholdsGet(ctx, reqEditors...)
+func (c *ClientWithResponses) DaikuHouseholdsGetWithResponse(ctx context.Context, params *DaikuHouseholdsGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsGet(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -18460,6 +20008,15 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdAdjustPostWith
 	return ParseDaikuHouseholdsHouseholdPkAccountsIdAdjustPostResponse(rsp)
 }
 
+// DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdArchivePost(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse(rsp)
+}
+
 // DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse
 func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error) {
 	rsp, err := c.DaikuHouseholdsHouseholdPkAccountsIdUnarchivePost(ctx, householdPk, id, reqEditors...)
@@ -18497,8 +20054,8 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkBudgetsSummaryGetWithRes
 }
 
 // DaikuHouseholdsHouseholdPkCategoriesGetWithResponse request returning *DaikuHouseholdsHouseholdPkCategoriesGetResponse
-func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesGetWithResponse(ctx context.Context, householdPk string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesGetResponse, error) {
-	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesGet(ctx, householdPk, reqEditors...)
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesGetWithResponse(ctx context.Context, householdPk string, params *DaikuHouseholdsHouseholdPkCategoriesGetParams, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesGetResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesGet(ctx, householdPk, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -18580,6 +20137,24 @@ func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdPatchWithRes
 		return nil, err
 	}
 	return ParseDaikuHouseholdsHouseholdPkCategoriesIdPatchResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesIdArchivePost(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse(rsp)
+}
+
+// DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse request returning *DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse(ctx context.Context, householdPk string, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePost(ctx, householdPk, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse(rsp)
 }
 
 // DaikuHouseholdsHouseholdPkCategoryBudgetsGetWithResponse request returning *DaikuHouseholdsHouseholdPkCategoryBudgetsGetResponse
@@ -19199,6 +20774,15 @@ func (c *ClientWithResponses) DaikuHouseholdsIdPatchWithResponse(ctx context.Con
 	return ParseDaikuHouseholdsIdPatchResponse(rsp)
 }
 
+// DaikuHouseholdsIdArchivePostWithResponse request returning *DaikuHouseholdsIdArchivePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsIdArchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdArchivePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsIdArchivePost(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsIdArchivePostResponse(rsp)
+}
+
 // DaikuHouseholdsIdModePostWithBodyWithResponse request with arbitrary body returning *DaikuHouseholdsIdModePostResponse
 func (c *ClientWithResponses) DaikuHouseholdsIdModePostWithBodyWithResponse(ctx context.Context, id string, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdModePostResponse, error) {
 	rsp, err := c.DaikuHouseholdsIdModePostWithBody(ctx, id, contentType, body, reqEditors...)
@@ -19216,9 +20800,18 @@ func (c *ClientWithResponses) DaikuHouseholdsIdModePostWithResponse(ctx context.
 	return ParseDaikuHouseholdsIdModePostResponse(rsp)
 }
 
+// DaikuHouseholdsIdUnarchivePostWithResponse request returning *DaikuHouseholdsIdUnarchivePostResponse
+func (c *ClientWithResponses) DaikuHouseholdsIdUnarchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuHouseholdsIdUnarchivePostResponse, error) {
+	rsp, err := c.DaikuHouseholdsIdUnarchivePost(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuHouseholdsIdUnarchivePostResponse(rsp)
+}
+
 // DaikuPortfoliosGetWithResponse request returning *DaikuPortfoliosGetResponse
-func (c *ClientWithResponses) DaikuPortfoliosGetWithResponse(ctx context.Context, reqEditors ...RequestEditorFn) (*DaikuPortfoliosGetResponse, error) {
-	rsp, err := c.DaikuPortfoliosGet(ctx, reqEditors...)
+func (c *ClientWithResponses) DaikuPortfoliosGetWithResponse(ctx context.Context, params *DaikuPortfoliosGetParams, reqEditors ...RequestEditorFn) (*DaikuPortfoliosGetResponse, error) {
+	rsp, err := c.DaikuPortfoliosGet(ctx, params, reqEditors...)
 	if err != nil {
 		return nil, err
 	}
@@ -19313,6 +20906,15 @@ func (c *ClientWithResponses) DaikuPortfoliosIdPatchWithResponse(ctx context.Con
 	return ParseDaikuPortfoliosIdPatchResponse(rsp)
 }
 
+// DaikuPortfoliosIdArchivePostWithResponse request returning *DaikuPortfoliosIdArchivePostResponse
+func (c *ClientWithResponses) DaikuPortfoliosIdArchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdArchivePostResponse, error) {
+	rsp, err := c.DaikuPortfoliosIdArchivePost(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosIdArchivePostResponse(rsp)
+}
+
 // DaikuPortfoliosIdHoldingsGetWithResponse request returning *DaikuPortfoliosIdHoldingsGetResponse
 func (c *ClientWithResponses) DaikuPortfoliosIdHoldingsGetWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdHoldingsGetResponse, error) {
 	rsp, err := c.DaikuPortfoliosIdHoldingsGet(ctx, id, reqEditors...)
@@ -19329,6 +20931,15 @@ func (c *ClientWithResponses) DaikuPortfoliosIdTotalsGetWithResponse(ctx context
 		return nil, err
 	}
 	return ParseDaikuPortfoliosIdTotalsGetResponse(rsp)
+}
+
+// DaikuPortfoliosIdUnarchivePostWithResponse request returning *DaikuPortfoliosIdUnarchivePostResponse
+func (c *ClientWithResponses) DaikuPortfoliosIdUnarchivePostWithResponse(ctx context.Context, id string, reqEditors ...RequestEditorFn) (*DaikuPortfoliosIdUnarchivePostResponse, error) {
+	rsp, err := c.DaikuPortfoliosIdUnarchivePost(ctx, id, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseDaikuPortfoliosIdUnarchivePostResponse(rsp)
 }
 
 // DaikuPortfoliosPortfolioPkBucketsGetWithResponse request returning *DaikuPortfoliosPortfolioPkBucketsGetResponse
@@ -19699,6 +21310,243 @@ func ParseDaikuAssetsIdCashflowsCfPkPatchResponse(rsp *http.Response) (*DaikuAss
 	}
 
 	response := &DaikuAssetsIdCashflowsCfPkPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest AssetCashFlow
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse parses an HTTP response from a DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetWithResponse call
+func ParseDaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse(rsp *http.Response) (*DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdCashflowsCfPkTransactionCandidatesGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CashFlowCandidates
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse parses an HTTP response from a DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteWithResponse call
+func ParseDaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse(rsp *http.Response) (*DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdCashflowsCfPkTransactionLinkDeleteResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse parses an HTTP response from a DaikuAssetsIdCashflowsCfPkTransactionLinkPatchWithResponse call
+func ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse(rsp *http.Response) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdCashflowsCfPkTransactionLinkPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest AssetCashFlow
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse parses an HTTP response from a DaikuAssetsIdCashflowsCfPkTransactionLinkPostWithResponse call
+func ParseDaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse(rsp *http.Response) (*DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuAssetsIdCashflowsCfPkTransactionLinkPostResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -20180,6 +22028,128 @@ func ParseDaikuBucketsBucketPkAssetsIdPatchResponse(rsp *http.Response) (*DaikuB
 	}
 
 	response := &DaikuBucketsBucketPkAssetsIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAsset
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuBucketsBucketPkAssetsIdArchivePostResponse parses an HTTP response from a DaikuBucketsBucketPkAssetsIdArchivePostWithResponse call
+func ParseDaikuBucketsBucketPkAssetsIdArchivePostResponse(rsp *http.Response) (*DaikuBucketsBucketPkAssetsIdArchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuBucketsBucketPkAssetsIdArchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAsset
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuBucketsBucketPkAssetsIdUnarchivePostResponse parses an HTTP response from a DaikuBucketsBucketPkAssetsIdUnarchivePostWithResponse call
+func ParseDaikuBucketsBucketPkAssetsIdUnarchivePostResponse(rsp *http.Response) (*DaikuBucketsBucketPkAssetsIdUnarchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuBucketsBucketPkAssetsIdUnarchivePostResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -21187,6 +23157,67 @@ func ParseDaikuHouseholdsHouseholdPkAccountsIdAdjustPostResponse(rsp *http.Respo
 	return response, nil
 }
 
+// ParseDaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdArchivePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkAccountsIdArchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicAccount
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostWithResponse call
 func ParseDaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkAccountsIdUnarchivePostResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -21731,6 +23762,128 @@ func ParseDaikuHouseholdsHouseholdPkCategoriesIdPatchResponse(rsp *http.Response
 	}
 
 	response := &DaikuHouseholdsHouseholdPkCategoriesIdPatchResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicCategory
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCategoriesIdArchivePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCategoriesIdArchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PublicCategory
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse parses an HTTP response from a DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostWithResponse call
+func ParseDaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse(rsp *http.Response) (*DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsHouseholdPkCategoriesIdUnarchivePostResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -24730,6 +26883,67 @@ func ParseDaikuHouseholdsIdPatchResponse(rsp *http.Response) (*DaikuHouseholdsId
 	return response, nil
 }
 
+// ParseDaikuHouseholdsIdArchivePostResponse parses an HTTP response from a DaikuHouseholdsIdArchivePostWithResponse call
+func ParseDaikuHouseholdsIdArchivePostResponse(rsp *http.Response) (*DaikuHouseholdsIdArchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsIdArchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest HouseholdWithRole
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuHouseholdsIdModePostResponse parses an HTTP response from a DaikuHouseholdsIdModePostWithResponse call
 func ParseDaikuHouseholdsIdModePostResponse(rsp *http.Response) (*DaikuHouseholdsIdModePostResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -24739,6 +26953,67 @@ func ParseDaikuHouseholdsIdModePostResponse(rsp *http.Response) (*DaikuHousehold
 	}
 
 	response := &DaikuHouseholdsIdModePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest HouseholdWithRole
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuHouseholdsIdUnarchivePostResponse parses an HTTP response from a DaikuHouseholdsIdUnarchivePostWithResponse call
+func ParseDaikuHouseholdsIdUnarchivePostResponse(rsp *http.Response) (*DaikuHouseholdsIdUnarchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuHouseholdsIdUnarchivePostResponse{
 		Body:         bodyBytes,
 		HTTPResponse: rsp,
 	}
@@ -25333,6 +27608,67 @@ func ParseDaikuPortfoliosIdPatchResponse(rsp *http.Response) (*DaikuPortfoliosId
 	return response, nil
 }
 
+// ParseDaikuPortfoliosIdArchivePostResponse parses an HTTP response from a DaikuPortfoliosIdArchivePostWithResponse call
+func ParseDaikuPortfoliosIdArchivePostResponse(rsp *http.Response) (*DaikuPortfoliosIdArchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosIdArchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PortfolioList
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseDaikuPortfoliosIdHoldingsGetResponse parses an HTTP response from a DaikuPortfoliosIdHoldingsGetWithResponse call
 func ParseDaikuPortfoliosIdHoldingsGetResponse(rsp *http.Response) (*DaikuPortfoliosIdHoldingsGetResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -25410,6 +27746,67 @@ func ParseDaikuPortfoliosIdTotalsGetResponse(rsp *http.Response) (*DaikuPortfoli
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest PortfolioTotals
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest PublicError
+		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseDaikuPortfoliosIdUnarchivePostResponse parses an HTTP response from a DaikuPortfoliosIdUnarchivePostWithResponse call
+func ParseDaikuPortfoliosIdUnarchivePostResponse(rsp *http.Response) (*DaikuPortfoliosIdUnarchivePostResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &DaikuPortfoliosIdUnarchivePostResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PortfolioList
 		if err := json.Unmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}
