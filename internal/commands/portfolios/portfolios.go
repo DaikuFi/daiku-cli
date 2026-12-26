@@ -182,17 +182,24 @@ func validCurrency(v string) bool {
 }
 
 func (m Module) portfolioList() *cobra.Command {
-	return run("list", "List portfolios", cobra.NoArgs, func(c *cobra.Command, _ []string) error {
+	c := run("list", "List portfolios", cobra.NoArgs, func(c *cobra.Command, _ []string) error {
 		s, e := m.service(c)
 		if e != nil {
 			return e
 		}
-		v, e := s.PortfolioList(c.Context())
+		var params daikuv1.DaikuPortfoliosGetParams
+		if v, _ := c.Flags().GetString("archived"); v != "" {
+			x := daikuv1.DaikuPortfoliosGetParamsArchived(v)
+			params.Archived = &x
+		}
+		v, e := s.PortfolioList(c.Context(), &params)
 		if e != nil {
 			return e
 		}
 		return emit(c, v, "%d portfolios.\n", len(v))
 	})
+	c.Flags().String("archived", "", "true for archived, all for both")
+	return c
 }
 func (m Module) portfolioGet() *cobra.Command {
 	return run("get <id>", "Get a portfolio", cobra.ExactArgs(1), func(c *cobra.Command, a []string) error {
@@ -307,17 +314,24 @@ func (m Module) portfolioDelete() *cobra.Command {
 	return c
 }
 func (m Module) totals() *cobra.Command {
-	return run("totals <id>", "Show server-calculated assets, liabilities and net worth", cobra.ExactArgs(1), func(c *cobra.Command, a []string) error {
+	c := run("totals <id>", "Show server-calculated assets, liabilities and net worth", cobra.ExactArgs(1), func(c *cobra.Command, a []string) error {
 		s, e := m.service(c)
 		if e != nil {
 			return e
 		}
-		v, e := s.Totals(c.Context(), a[0])
+		var params daikuv1.DaikuPortfoliosIdTotalsGetParams
+		if v, _ := c.Flags().GetString("display-currency"); v != "" {
+			x := string(v)
+			params.DisplayCurrency = &x
+		}
+		v, e := s.Totals(c.Context(), a[0], &params)
 		if e != nil {
 			return e
 		}
 		return emitObject(c, v, "Portfolio totals (calculated by Daiku)")
 	})
+	c.Flags().String("display-currency", "", "display currency")
+	return c
 }
 func (m Module) holdings() *cobra.Command {
 	return run("holdings <id>", "Show server-calculated portfolio holdings", cobra.ExactArgs(1), func(c *cobra.Command, a []string) error {
@@ -532,13 +546,19 @@ func (m Module) assetList() *cobra.Command {
 		if e != nil {
 			return e
 		}
-		v, e := s.AssetList(c.Context(), b)
+		var params daikuv1.DaikuBucketsBucketPkAssetsGetParams
+		if v, _ := c.Flags().GetString("archived"); v != "" {
+			x := daikuv1.DaikuBucketsBucketPkAssetsGetParamsArchived(v)
+			params.Archived = &x
+		}
+		v, e := s.AssetList(c.Context(), b, &params)
 		if e != nil {
 			return e
 		}
 		return emitObject(c, map[string]any{"assets": v}, "Assets")
 	})
 	bucketFlag(c, &b)
+	c.Flags().String("archived", "", "true for archived, all for both")
 	return c
 }
 

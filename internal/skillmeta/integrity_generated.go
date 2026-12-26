@@ -4,8 +4,8 @@ package skillmeta
 var Digests = map[string]string{
 	"SKILL.md":                 "c19e088093a2a7c5d4daf10c2c039626320deea1d5500c5f4073b7b8023aa608",
 	"agents/openai.yaml":       "1f47c7f3a7f0cc44e67c9e5d7c9751620c0d736a456ba8cd5abd81d0b82bc932",
-	"references/commands.json": "d48e7fc46d014e4170737adc2b821a252124a94a1bcf62d335c07b1972f91c09",
-	"references/commands.md":   "b5dd4daf7d5f3046779947415990dcfdc7646fc22d48bf38167ac0ac9092f236",
+	"references/commands.json": "466dac544e8dc5b07d90f25f007c29ac389d015a338e99e119683de8e123c38a",
+	"references/commands.md":   "a994e60e22e376ef03c5358498a7c0db262ea66f8efca5eecdac42a7ba66ff93",
 	"references/safety.md":     "b47e2548078d809fce6950ec058b0d29879c781ff97e9b4205e119de9803c5f6",
 	"references/workflows.md":  "30ba52b3ba32eed8646286c2368c45e64fc7b334e134ac89f266fb93e0dc4634",
 }

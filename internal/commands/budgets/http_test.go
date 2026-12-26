@@ -42,7 +42,7 @@ func TestGeneratedAPIUsesExactBudgetURLsAndPatchNullSemantics(t *testing.T) {
 			w.WriteHeader(http.StatusNoContent)
 		}
 	})
-	if _, err := api.List(context.Background(), "hh_1"); err != nil {
+	if _, err := api.List(context.Background(), "hh_1", nil); err != nil {
 		t.Fatal(err)
 	}
 	if _, err := api.Update(context.Background(), "hh_1", "bud_1", Patch{"amount": "12.00", "month": nil}); err != nil {
@@ -74,7 +74,7 @@ func TestGeneratedBudgetAPIMapsHTTPStatuses(t *testing.T) {
 	}{{401, cli.ExitAuth, "unauthorized"}, {403, cli.ExitForbidden, "forbidden"}, {404, cli.ExitNotFound, "not_found"}} {
 		t.Run(tc.code, func(t *testing.T) {
 			api := testGeneratedAPI(t, func(w http.ResponseWriter, _ *http.Request) { w.WriteHeader(tc.status) })
-			_, err := api.List(context.Background(), "hh_1")
+			_, err := api.List(context.Background(), "hh_1", nil)
 			cliErr, ok := err.(*cli.Error)
 			if !ok || cliErr.ExitCode != tc.exit || cliErr.Code != tc.code {
 				t.Fatalf("error=%#v", err)

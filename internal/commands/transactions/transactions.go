@@ -263,6 +263,7 @@ func (m Module) list(search bool) *cobra.Command {
 	q := optionalString(cmd, "query", "search query")
 	from := optionalString(cmd, "from", "inclusive start date")
 	to := optionalString(cmd, "to", "inclusive end date")
+	card := optionalString(cmd, "credit-card", "credit card ID")
 	account := optionalString(cmd, "account", "account ID")
 	category := optionalString(cmd, "category", "category ID")
 	filterCurrency := optionalString(cmd, "currency", "transaction currency code")
@@ -341,6 +342,9 @@ func (m Module) list(search bool) *cobra.Command {
 		if *category != "" {
 			p.Category = category
 		}
+		if *card != "" {
+			p.CreditCard = card
+		}
 		if *kind != "" {
 			if *kind != "recurring" && *kind != "one-time" {
 				return usage("kind must be recurring or one-time")
@@ -415,6 +419,7 @@ func (m Module) create() *cobra.Command {
 	cmd := &cobra.Command{Use: "create", Short: "Create a transaction", Args: cli.UsageArgs(cobra.NoArgs)}
 	hh := requiredString(cmd, "household", "household ID")
 	amount, accountAmount, description, cur, date, account, category, tags := expenseFlags(cmd, true)
+	recurring := optionalString(cmd, "recurring", "recurring expense ID")
 	kind := optionalString(cmd, "type", "expense or income")
 	cmd.RunE = func(cmd *cobra.Command, _ []string) error {
 		a, e := expenseDecimal(*amount, true)
@@ -430,6 +435,9 @@ func (m Module) create() *cobra.Command {
 			return e
 		}
 		b := daikuv1.ExpenseRequest{Amount: *a, Description: *description, Account: nil, Category: nil, RecurringExpense: nil, Currency: c, ExpenseDate: d}
+		if *recurring != "" {
+			b.RecurringExpense = recurring
+		}
 		if *accountAmount != "" {
 			aa, err := expenseDecimal(*accountAmount, true)
 			if err != nil {
@@ -772,13 +780,15 @@ func (m Module) transferConvert() *cobra.Command {
 }
 func (m Module) transferCandidates() *cobra.Command {
 	cmd := &cobra.Command{Use: "candidates TRANSACTION_ID", Short: "List transfer candidates", Args: cli.UsageArgs(cobra.ExactArgs(1))}
+	cmd.Flags().Int("window-days", 7, "days around the transaction")
 	hh := requiredString(cmd, "household", "household ID")
 	cmd.RunE = func(cmd *cobra.Command, args []string) error {
 		s, e := service(cmd.Context(), m)
 		if e != nil {
 			return e
 		}
-		v, e := s.TransferCandidates(cmd.Context(), *hh, args[0])
+		window, _ := cmd.Flags().GetInt("window-days")
+		v, e := s.TransferCandidates(cmd.Context(), *hh, args[0], &daikuv1.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams{WindowDays: &window})
 		if e != nil {
 			return e
 		}

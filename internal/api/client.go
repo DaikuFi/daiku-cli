@@ -142,6 +142,9 @@ func (c *Client) doOnce(ctx context.Context, method string, requestURL *url.URL,
 		return newError("invalid_request", "the API request could not be created", 0, false, err)
 	}
 	req.Header.Set("Accept", "application/json")
+	if strings.Contains(req.URL.Path, "/api/v1/finance/events/") {
+		req.Header.Set("X-Requested-With", "XMLHttpRequest")
+	}
 	if payload != nil {
 		req.Header.Set("Content-Type", "application/json")
 	}

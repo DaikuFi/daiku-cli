@@ -25,7 +25,7 @@ type Service interface {
 	BulkDelete(context.Context, string, []string) (any, error)
 	CreateTransfer(context.Context, string, daikuv1.TransferCreateRequestRequest) (any, error)
 	ConvertTransfer(context.Context, string, string, daikuv1.TransferConvertRequestRequest) (any, error)
-	TransferCandidates(context.Context, string, string) (any, error)
+	TransferCandidates(context.Context, string, string, *daikuv1.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams) (any, error)
 	UnlinkTransfer(context.Context, string, string) (any, error)
 	CreateInstallments(context.Context, string, daikuv1.InstallmentCreateRequestRequest) (any, error)
 	ListInstallments(context.Context, string) (any, error)
@@ -348,8 +348,8 @@ func (s generatedService) ConvertTransfer(ctx context.Context, hh, id string, b 
 	}
 	return *r.JSON200, nil
 }
-func (s generatedService) TransferCandidates(ctx context.Context, hh, id string) (any, error) {
-	r, e := s.client.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx, hh, id)
+func (s generatedService) TransferCandidates(ctx context.Context, hh, id string, params *daikuv1.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetParams) (any, error) {
+	r, e := s.client.DaikuHouseholdsHouseholdPkExpensesIdTransferCandidatesGetWithResponse(ctx, hh, id, params)
 	if e != nil {
 		return nil, e
 	}

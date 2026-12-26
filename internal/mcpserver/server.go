@@ -80,6 +80,16 @@ func tool(command agent.Command) *mcp.Tool {
 	if len(required) != 0 {
 		schema["required"] = required
 	}
+	if command.InputSchema != "" {
+		schema = map[string]any{}
+		if err := json.Unmarshal([]byte(command.InputSchema), &schema); err != nil {
+			panic(err)
+		}
+		if !command.ReadOnly {
+			schema["properties"].(map[string]any)["confirm"] = properties["confirm"]
+			schema["required"] = append(schema["required"].([]any), "confirm")
+		}
+	}
 	destructive := !command.ReadOnly
 	return &mcp.Tool{
 		Name:        toolName(command.Path),
@@ -136,6 +146,35 @@ func handler(executor Executor, command agent.Command, allowWrites bool) mcp.Too
 
 func commandArgs(command agent.Command, input map[string]json.RawMessage) ([]string, error) {
 	args := strings.Fields(strings.TrimPrefix(command.Path, "daiku "))
+	if command.InputSchema != "" {
+		var spec struct {
+			Properties map[string]struct{ Type string }
+		}
+		if err := json.Unmarshal([]byte(command.InputSchema), &spec); err != nil {
+			return nil, err
+		}
+		if !command.ReadOnly {
+			args = append(args, "--yes")
+		}
+		for key, raw := range input {
+			prop, ok := spec.Properties[key]
+			if !ok {
+				return nil, errors.New("unknown finance argument")
+			}
+			flag := strings.ReplaceAll(strings.TrimSuffix(key, "_pk"), "_", "-")
+			value := string(raw)
+			if key != "body" {
+				kind := map[string]string{"integer": "int", "number": "float64", "boolean": "bool", "array": "stringSlice"}[prop.Type]
+				var err error
+				value, err = flagValue(kind, raw)
+				if err != nil {
+					return nil, err
+				}
+			}
+			args = append(args, "--"+flag+"="+value)
+		}
+		return append(args, "--agent", "--"), nil
+	}
 	var positional []string
 	if raw, ok := input["arguments"]; ok {
 		if err := json.Unmarshal(raw, &positional); err != nil {
@@ -277,7 +316,7 @@ func redact(value any) any {
 		out := make(map[string]any, len(typed))
 		for key, child := range typed {
 			lower := strings.ToLower(key)
-			if strings.Contains(lower, "token") || strings.Contains(lower, "secret") || strings.Contains(lower, "password") || lower == "authorization" {
+			if strings.Contains(lower, "token") || strings.Contains(lower, "secret") || strings.Contains(lower, "password") || lower == "authorization" || lower == "account_number" || lower == "account_holder" || lower == "api_key" {
 				continue
 			}
 			out[key] = redact(child)

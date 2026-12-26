@@ -92,8 +92,8 @@ func main() {
 				return ctx.Err()
 			}
 		},
-		SchemaCommit: "e998a92f4843a3ba34e829731d27fe250c6bb51c",
-		SchemaSHA256: "7475048a22c5ffec2c583752b1e2281db7b239c843a706c8b203c17402b2bc3c",
+		SchemaCommit: "2c9da375c0bb23d5f6c0b4ab9e9c1ef2d9b20606",
+		SchemaSHA256: "f6569b817aa3375090933a3c62d438c2ff7dc45c2d591587d78b8e6fdcfb54e5",
 	})
 	if err != nil {
 		fmt.Fprintln(os.Stderr, "Error: doctor could not be initialized")
@@ -119,6 +119,7 @@ func main() {
 			cli.WithModule(recurringcommand.New(profileStore, authManager)),
 			cli.WithModule(portfoliocommand.New(portfoliocommand.GeneratedFactory(profileStore, authManager, nil))),
 			cli.WithModule(projectioncommand.New(profileStore, authManager)),
+			cli.WithModule(catalogcommand.Finance{Module: catalogcommand.New(profileStore, authManager, nil)}),
 			cli.WithModule(mcpcommand.New(runMCP)),
 		)
 	}

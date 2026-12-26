@@ -11,6 +11,7 @@ import (
 	"github.com/spf13/pflag"
 )
 
+const FinanceSchema = "daiku.finance.schema"
 const requiresInputAnnotation = "daiku.agent.requires_input"
 const readOnlyAnnotation = "daiku.agent.read_only"
 const defaultableFlagAnnotation = "daiku.agent.defaultable"
@@ -37,6 +38,7 @@ type CommandSummary struct {
 
 // Command is the complete discoverable contract for one Cobra command.
 type Command struct {
+	InputSchema   string           `json:"-"`
 	Name          string           `json:"name"`
 	Path          string           `json:"path"`
 	Use           string           `json:"use"`
@@ -93,6 +95,7 @@ func Describe(command *cobra.Command) Command {
 	command.InitDefaultVersionFlag()
 
 	description := Command{
+		InputSchema:   command.Annotations[FinanceSchema],
 		Name:          command.Name(),
 		Path:          command.CommandPath(),
 		Use:           strings.TrimSuffix(command.UseLine(), " [flags]"),

@@ -21,18 +21,18 @@ type Service interface {
 	CashflowCandidates(context.Context, string, string, string, string) (*daikuv1.CashFlowCandidates, error)
 	CashflowLink(context.Context, string, string, daikuv1.CashFlowLinkCommandRequest, bool) (*daikuv1.AssetCashFlow, error)
 	CashflowUnlink(context.Context, string, string, string) error
-	PortfolioList(context.Context) ([]daikuv1.PortfolioList, error)
+	PortfolioList(context.Context, *daikuv1.DaikuPortfoliosGetParams) ([]daikuv1.PortfolioList, error)
 	PortfolioGet(context.Context, string) (*daikuv1.PublicPortfolio, error)
 	PortfolioCreate(context.Context, daikuv1.PortfolioListRequest) (*daikuv1.PortfolioList, error)
 	PortfolioUpdate(context.Context, string, map[string]any) (*daikuv1.PortfolioList, error)
 	PortfolioDelete(context.Context, string) error
-	Totals(context.Context, string) (*daikuv1.PortfolioTotals, error)
+	Totals(context.Context, string, *daikuv1.DaikuPortfoliosIdTotalsGetParams) (*daikuv1.PortfolioTotals, error)
 	Holdings(context.Context, string) (*daikuv1.PortfolioHoldings, error)
 	BucketList(context.Context, string) ([]daikuv1.BucketList, error)
 	BucketCreate(context.Context, string, daikuv1.BucketListRequest) (*daikuv1.BucketList, error)
 	BucketUpdate(context.Context, string, string, map[string]any) (*daikuv1.BucketList, error)
 	BucketDelete(context.Context, string, string) error
-	AssetList(context.Context, string) ([]daikuv1.PublicAsset, error)
+	AssetList(context.Context, string, *daikuv1.DaikuBucketsBucketPkAssetsGetParams) ([]daikuv1.PublicAsset, error)
 	AssetCreate(context.Context, string, daikuv1.PublicAssetRequest) (*daikuv1.PublicAsset, error)
 	AssetUpdate(context.Context, string, string, map[string]any) (*daikuv1.PublicAsset, error)
 	AssetDelete(context.Context, string, string) error
@@ -114,8 +114,8 @@ func apiError(status int, body []byte) error {
 	return commandError(code, message, exit)
 }
 
-func (s generatedService) PortfolioList(ctx context.Context) ([]daikuv1.PortfolioList, error) {
-	r, e := s.c.DaikuPortfoliosGetWithResponse(ctx, nil)
+func (s generatedService) PortfolioList(ctx context.Context, params *daikuv1.DaikuPortfoliosGetParams) ([]daikuv1.PortfolioList, error) {
+	r, e := s.c.DaikuPortfoliosGetWithResponse(ctx, params)
 	if e != nil {
 		return nil, e
 	}
@@ -168,8 +168,8 @@ func (s generatedService) PortfolioDelete(ctx context.Context, id string) error 
 	}
 	return nil
 }
-func (s generatedService) Totals(ctx context.Context, id string) (*daikuv1.PortfolioTotals, error) {
-	r, e := s.c.DaikuPortfoliosIdTotalsGetWithResponse(ctx, id)
+func (s generatedService) Totals(ctx context.Context, id string, params *daikuv1.DaikuPortfoliosIdTotalsGetParams) (*daikuv1.PortfolioTotals, error) {
+	r, e := s.c.DaikuPortfoliosIdTotalsGetWithResponse(ctx, id, params)
 	if e != nil {
 		return nil, e
 	}
@@ -232,8 +232,8 @@ func (s generatedService) BucketDelete(ctx context.Context, p, id string) error 
 	}
 	return nil
 }
-func (s generatedService) AssetList(ctx context.Context, b string) ([]daikuv1.PublicAsset, error) {
-	r, e := s.c.DaikuBucketsBucketPkAssetsGetWithResponse(ctx, b, nil)
+func (s generatedService) AssetList(ctx context.Context, b string, params *daikuv1.DaikuBucketsBucketPkAssetsGetParams) ([]daikuv1.PublicAsset, error) {
+	r, e := s.c.DaikuBucketsBucketPkAssetsGetWithResponse(ctx, b, params)
 	if e != nil {
 		return nil, e
 	}

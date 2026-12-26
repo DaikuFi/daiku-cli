@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/DaikuFi/Daiku",
-  "commit": "cc72c4ca73b0924b57b34b9a4b9e46970c5c205c",
+  "commit": "2c9da375c0bb23d5f6c0b4ab9e9c1ef2d9b20606",
   "schema": "openapi/daiku-v1.json",
-  "sha256": "b5fc62833b63d23d707a264fe1f10e7b74f80e1721c3f2a5c6c21c7b18d194cd",
+  "sha256": "f6569b817aa3375090933a3c62d438c2ff7dc45c2d591587d78b8e6fdcfb54e5",
   "export_command": "uv run python manage.py export_public_schema --output openapi/daiku-v1.json --server https://api.daiku.app",
   "server": "https://api.daiku.app"
 }

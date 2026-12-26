@@ -25,7 +25,7 @@ type fakeService struct {
 	lastPatch   map[string]any
 }
 
-func (f *fakeService) PortfolioList(context.Context) ([]daikuv1.PortfolioList, error) {
+func (f *fakeService) PortfolioList(context.Context, *daikuv1.DaikuPortfoliosGetParams) ([]daikuv1.PortfolioList, error) {
 	return f.portfolios, nil
 }
 func (f *fakeService) PortfolioGet(context.Context, string) (*daikuv1.PublicPortfolio, error) {
@@ -38,7 +38,7 @@ func (f *fakeService) PortfolioUpdate(context.Context, string, map[string]any) (
 	return &daikuv1.PortfolioList{}, nil
 }
 func (f *fakeService) PortfolioDelete(context.Context, string) error { return nil }
-func (f *fakeService) Totals(context.Context, string) (*daikuv1.PortfolioTotals, error) {
+func (f *fakeService) Totals(context.Context, string, *daikuv1.DaikuPortfoliosIdTotalsGetParams) (*daikuv1.PortfolioTotals, error) {
 	return f.totals, nil
 }
 func (f *fakeService) Holdings(context.Context, string) (*daikuv1.PortfolioHoldings, error) {
@@ -54,7 +54,7 @@ func (f *fakeService) BucketUpdate(context.Context, string, string, map[string]a
 	return &daikuv1.BucketList{}, nil
 }
 func (f *fakeService) BucketDelete(context.Context, string, string) error { return nil }
-func (f *fakeService) AssetList(context.Context, string) ([]daikuv1.PublicAsset, error) {
+func (f *fakeService) AssetList(context.Context, string, *daikuv1.DaikuBucketsBucketPkAssetsGetParams) ([]daikuv1.PublicAsset, error) {
 	return f.assets, nil
 }
 func (f *fakeService) AssetCreate(_ context.Context, _ string, v daikuv1.PublicAssetRequest) (*daikuv1.PublicAsset, error) {
