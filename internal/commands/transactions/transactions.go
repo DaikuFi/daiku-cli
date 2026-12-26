@@ -28,7 +28,7 @@ type Module struct{ Factory ServiceFactory }
 func New(factory ServiceFactory) Module { return Module{Factory: factory} }
 func (m Module) Register(root *cobra.Command) {
 	tx := &cobra.Command{Use: "transactions", Short: "Manage transactions", Args: cli.UsageArgs(cobra.NoArgs)}
-	tx.AddCommand(agent.ReadOnly(m.list(false)), agent.ReadOnly(m.list(true)), agent.ReadOnly(m.get()), m.create(), m.update(), m.delete(), m.bulkCreate(), m.bulkUpdate(), m.bulkDelete())
+	tx.AddCommand(agent.ReadOnly(m.list(false)), agent.ReadOnly(m.list(true)), agent.ReadOnly(m.get()), m.create(), m.update(), m.delete(), m.bulkCreate(), m.bulkUpdate(), agent.ReadOnly(m.deleteSelection(true)), m.deleteSelection(false))
 	tr := &cobra.Command{Use: "transfers", Short: "Manage transfers", Args: cli.UsageArgs(cobra.NoArgs)}
 	tr.AddCommand(m.transferCreate(), m.transferConvert(), agent.ReadOnly(m.transferCandidates()), m.transferUnlink())
 	ins := &cobra.Command{Use: "installments", Short: "Manage installment plans", Args: cli.UsageArgs(cobra.NoArgs)}
@@ -683,28 +683,6 @@ func (m Module) bulkUpdate() *cobra.Command {
 			return e
 		}
 		v, e := s.BulkUpdate(cmd.Context(), *hh, b)
-		if e != nil {
-			return e
-		}
-		return printResult(cmd, v)
-	}
-	return cmd
-}
-
-func (m Module) bulkDelete() *cobra.Command {
-	var yes bool
-	cmd := &cobra.Command{Use: "delete-all", Short: "Delete all transactions", Args: cli.UsageArgs(cobra.NoArgs)}
-	hh := requiredString(cmd, "household", "household ID")
-	cmd.Flags().BoolVar(&yes, "yes", false, "skip the interactive confirmation")
-	cmd.RunE = func(cmd *cobra.Command, _ []string) error {
-		if e := confirm(cmd, yes, humanText(cmd, "Delete every transaction in household "+*hh+".", "Eliminar todas las transacciones del hogar "+*hh+".")); e != nil {
-			return e
-		}
-		s, e := service(cmd.Context(), m)
-		if e != nil {
-			return e
-		}
-		v, e := s.BulkDelete(cmd.Context(), *hh)
 		if e != nil {
 			return e
 		}

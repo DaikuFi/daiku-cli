@@ -285,3 +285,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, architecture, mac
 ## License
 
 Daiku CLI is licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for attribution requirements.
+
+### Bulk deletion
+
+Run `daiku transactions preview-delete --household HH --json` and review the household, count and IDs. Deletion also removes the matching legs of transfers. After explicit approval, pass the returned fingerprint to `daiku transactions delete-all --household HH --selection FINGERPRINT --yes`. A changed or empty selection fails before DELETE. The local MCP equivalents are `transactions_preview_delete` and `transactions_delete_all` (writes also require `confirm: true`). The fingerprint checks the selection again immediately before sending explicit IDs. It is not a server lock.

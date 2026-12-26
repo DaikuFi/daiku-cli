@@ -1376,14 +1376,15 @@ Flags:
 
 ## `daiku transactions delete-all`
 
-Delete all transactions
+Delete the exact set returned by transactions preview-delete
 
 Usage: `daiku transactions delete-all`
 
 Flags:
 
 - `--household` (string): household ID (defaults to the selected household)
-- `--yes` (bool): skip the interactive confirmation
+- `--selection` (string): fingerprint returned by transactions preview-delete
+- `--yes` (bool): confirm the previewed deletion
 
 ## `daiku transactions get`
 
@@ -1419,6 +1420,16 @@ Flags:
 - `--to` (string): inclusive end date
 - `--type` (string): expense, income, or transfer (omit to include adjustments)
 - `--year` (int): four-digit year
+
+## `daiku transactions preview-delete`
+
+Preview all transactions to delete and return their selection fingerprint
+
+Usage: `daiku transactions preview-delete`
+
+Flags:
+
+- `--household` (string): household ID (defaults to the selected household)
 
 ## `daiku transactions search`
 
